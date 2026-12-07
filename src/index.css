@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+  body { @apply bg-ivory font-sans text-ink antialiased; font-size: 1.0625rem; line-height: 1.65; }
+  h1, h2, h3, h4 { @apply font-display text-navy; line-height: 1.15; }
+  :focus-visible { @apply outline-none ring-2 ring-sea ring-offset-2 ring-offset-ivory; }
+  .on-dark :focus-visible, .on-dark:focus-visible { @apply ring-turquoise ring-offset-navy; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .section-y { @apply py-16 sm:py-20 lg:py-24; }
+  .wave-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='20' viewBox='0 0 80 20'%3E%3Cpath d='M0 10q10-10 20 0t20 0 20 0 20 0' fill='none' stroke='%23277DA1' stroke-opacity='.12' stroke-width='1.5'/%3E%3C/svg%3E");
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
