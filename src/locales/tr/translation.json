@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
+    "short": "Boğaz'dan Napoli'ye",
+    "tagline": "Türkiye ve İtalya Arasında Kültürlerarası Bir Yolculuk"
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "journey": "Yolculuk",
+    "phases": "Proje aşamaları",
+    "gallery": "Öğrenci galerisi",
+    "library": "Dijital kütüphane",
+    "about": "Proje hakkında",
+    "explore": "Yolculuğu keşfet",
+    "main": "Ana gezinme",
+    "language": "Dil seçin",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "skip": "İçeriğe geç"
+  },
+  "hero": {
+    "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
+    "subtitle": "Odysseus, Truva ve Partenope ile yelken",
+    "description": "İki ülke. Dört dil. Tek bir Akdeniz yolculuğu. Türkiye ve İtalya'daki öğrencileri birleştiren mitleri, coğrafyayı, tarihi ve yaratıcılığı keşfedin.",
+    "cta1": "Yolculuğumuzu keşfedin",
+    "cta2": "Projeyi tanıyın",
+    "italy": "İtalya",
+    "turkiye": "Türkiye",
+    "languages": "İNGİLİZCE • İTALYANCA • TÜRKÇE • İSPANYOLCA"
+  },
+  "welcome": {
+    "title": "Hoş geldiniz, genç kâşifler!",
+    "text": "Birlikte mitolojide yolculuk edecek, yeni kültürler keşfedecek, diller öğrenecek ve Akdeniz dünyasını tanıyacağız."
+  },
+  "glance": {
+    "title": "Bir bakışta proje",
+    "countries": "Ortak ülke",
+    "languages": "Çalışma dili",
+    "groups": "Öğrenci grubu",
+    "students": "Katılımcı öğrenci (yaklaşık)"
+  },
+  "phases": {
+    "title": "Beş proje aşamamız",
+    "phase": "Aşama",
+    "explore": "Aşamayı keşfet"
+  },
+  "groups": {
+    "title": "Öğrenci gruplarımız"
+  },
+  "partners": {
+    "title": "Uluslararası ortaklarımız",
+    "teacher": "Sorumlu öğretmen",
+    "tbd": "Eklenecek",
+    "schoolName": "Okul adı",
+    "officialName": "Resmî okul adı"
+  },
+  "goals": {
+    "title": "Eğitim hedefleri"
+  },
+  "showcase": {
+    "title": "Final ürünleri önizlemesi",
+    "soon": "Yakında"
+  },
+  "footer": {
+    "shortcuts": "Keşfet",
+    "countries": "Ortak ülkeler",
+    "languages": "Diller",
+    "etwinning": "Bir eTwinning Uluslararası Eğitim İşbirliği Projesi"
+  },
+  "empty": {
+    "back": "Ana sayfaya dön"
+  }
+}
