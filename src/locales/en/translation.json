@@ -1,0 +1,185 @@
+{
+  "brand": {
+    "title": "From the Dardanelles to the Gulf of Naples",
+    "short": "Dardanelles to Naples",
+    "tagline": "An Intercultural Journey Between Türkiye and Italy"
+  },
+  "nav": {
+    "home": "Home",
+    "journey": "The Journey",
+    "phases": "Project Phases",
+    "gallery": "Student Gallery",
+    "library": "Digital Library",
+    "about": "About the Project",
+    "explore": "Explore Journey",
+    "main": "Main navigation",
+    "language": "Choose language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "title": "From the Dardanelles to the Gulf of Naples",
+    "subtitle": "Sailing with Ulysses, Troy and Partenope",
+    "description": "Two countries. Four languages. One Mediterranean journey. Discover the myths, geography, history, and creativity connecting students from Türkiye and Italy.",
+    "cta1": "Explore Our Journey",
+    "cta2": "Discover the Project",
+    "italy": "Italy",
+    "turkiye": "Türkiye",
+    "languages": "ENGLISH • ITALIAN • TURKISH • SPANISH",
+    "art": "Illustration of a sailing ship crossing the Mediterranean from the walls of Troy at the Dardanelles to Vesuvius and the Gulf of Naples, with a siren's tail in the waves."
+  },
+  "welcome": {
+    "title": "Welcome, Young Explorers!",
+    "text": "Together, we will travel through mythology, discover new cultures, learn languages, and explore the Mediterranean world."
+  },
+  "glance": {
+    "title": "Project at a Glance",
+    "countries": "Partner countries",
+    "languages": "Working languages",
+    "groups": "Student groups",
+    "students": "Participating students (approximately)"
+  },
+  "phases": {
+    "title": "Our Five Project Phases",
+    "intro": "Five stops on one voyage, from January to May.",
+    "phase": "Phase",
+    "explore": "Explore Phase",
+    "detailsSoon": "Activities and materials for this phase will be added here.",
+    "p1": {
+      "title": "Geography and Mythology",
+      "text": "Meet the partner schools, discover the geography of the Dardanelles and Naples, and explore the route of Ulysses."
+    },
+    "p2": {
+      "title": "Troy and the Wooden Horse",
+      "text": "Discover the Trojan story, build a multilingual audio vocabulary resource, and begin the physical Trojan Horse model and digital storyboard."
+    },
+    "p3": {
+      "title": "Siren Partenope and Naples",
+      "text": "Explore the legend of Partenope through drawings, artistic creations, storytelling, and role-play."
+    },
+    "p4": {
+      "title": "Competitions and Digital Animation",
+      "text": "Enjoy multilingual memory games and quizzes, and complete the Trojan Horse digital animation."
+    },
+    "p5": {
+      "title": "Final Celebration and E-Book",
+      "text": "Celebrate the collaborative journey, share the results, and prepare the final multimedia e-book."
+    }
+  },
+  "groups": {
+    "title": "Meet Our Student Groups",
+    "a": {
+      "label": "Group A",
+      "name": "Young Explorers",
+      "age": "Under 10 years",
+      "who": "Primary school students",
+      "text": "Illustrated vocabulary, simple English introductions, multilingual postcards, artistic activities, memory games, and storytelling."
+    },
+    "b": {
+      "label": "Group B",
+      "name": "Mediterranean Discoverers",
+      "age": "12–13 years",
+      "who": "Middle school students in Italy and 9th-grade students in Türkiye",
+      "text": "Geographical research, multilingual dictionaries, interactive maps, dialogues, quizzes, and collaborative digital storytelling."
+    },
+    "c": {
+      "label": "Group C",
+      "name": "Creative STEAM Team",
+      "age": "3–4 senior students",
+      "who": "A special group of senior students",
+      "text": "Responsible for the physical Trojan Horse model, the digital storyboard, and the digital animation."
+    }
+  },
+  "partners": {
+    "title": "Our International Partners",
+    "intro": "Schools in Naples and Çerkezköy working side by side.",
+    "italy": "Italy — Naples",
+    "turkiye": "Türkiye — Çerkezköy, Tekirdağ",
+    "founding": "Founding / Co-designing Partner School",
+    "partner1": "Partner School 1",
+    "partner2": "Partner School 2",
+    "schoolName": "School name",
+    "officialName": "Official school name",
+    "teacher": "Responsible teacher",
+    "tbd": "To be added"
+  },
+  "goals": {
+    "title": "Educational Goals",
+    "g1": {
+      "title": "Multilingual development",
+      "text": "Learning and playing with English, Italian, Turkish and Spanish."
+    },
+    "g2": {
+      "title": "Geographical and historical awareness",
+      "text": "Understanding the places and stories that link the Dardanelles and Naples."
+    },
+    "g3": {
+      "title": "Peer learning and STEAM creativity",
+      "text": "Older students guide younger ones while building, drawing and animating."
+    },
+    "g4": {
+      "title": "Intercultural collaboration",
+      "text": "Students and teachers from two countries working as one team."
+    }
+  },
+  "showcase": {
+    "title": "Final Project Showcase Preview",
+    "intro": "The outputs students will create together. They will appear here as they are completed.",
+    "soon": "Coming soon",
+    "s1": {
+      "title": "Interactive Ulysses Route Map",
+      "text": "Follow the voyage stop by stop."
+    },
+    "s2": {
+      "title": "Multilingual Audio Dictionary",
+      "text": "Hear key words in four languages."
+    },
+    "s3": {
+      "title": "Trojan Horse Physical Model",
+      "text": "A handmade horse built by the STEAM team."
+    },
+    "s4": {
+      "title": "Partenope Digital Comic",
+      "text": "The legend retold through student art."
+    },
+    "s5": {
+      "title": "Trojan Horse Animation",
+      "text": "A short film made by students."
+    },
+    "s6": {
+      "title": "Final Multimedia E-Book",
+      "text": "The whole journey in one shared book."
+    }
+  },
+  "footer": {
+    "description": "A cultural, geographical and mythological journey connecting students from Türkiye and Italy.",
+    "shortcuts": "Explore",
+    "countries": "Partner countries",
+    "languages": "Languages",
+    "etwinning": "An eTwinning International Educational Collaboration Project"
+  },
+  "empty": {
+    "back": "Back to home",
+    "notFoundTitle": "This page does not exist",
+    "notFoundText": "The link may be wrong or the page may have moved. Head back to the home page to continue the journey."
+  },
+  "pages": {
+    "journey": {
+      "title": "The interactive map is coming soon",
+      "text": "The Ulysses route map will be built in a later development phase. Until then, follow the five project phases on the home page."
+    },
+    "gallery": {
+      "title": "No student work yet",
+      "text": "Drawings, models and animations will appear here once students share them."
+    },
+    "library": {
+      "title": "The library is empty for now",
+      "text": "Audio vocabulary, storybooks and the final e-book will be collected here."
+    },
+    "about": {
+      "title": "Project description coming soon",
+      "text": "A full description of the project, its aims and the partner schools will be added here."
+    }
+  }
+}
