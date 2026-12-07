@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "title": "De los Dardanelos al Golfo de Nápoles",
+    "short": "De los Dardanelos a Nápoles",
+    "tagline": "Un viaje intercultural entre Türkiye e Italia"
+  },
+  "nav": {
+    "home": "Inicio",
+    "journey": "El viaje",
+    "phases": "Fases del proyecto",
+    "gallery": "Galería de estudiantes",
+    "library": "Biblioteca digital",
+    "about": "Sobre el proyecto",
+    "explore": "Explora el viaje",
+    "main": "Navegación principal",
+    "language": "Elegir idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "skip": "Saltar al contenido"
+  },
+  "hero": {
+    "title": "De los Dardanelos al Golfo de Nápoles",
+    "subtitle": "Navegando con Ulises, Troya y Partenope",
+    "description": "Dos países. Cuatro idiomas. Un viaje por el Mediterráneo. Descubre los mitos, la geografía, la historia y la creatividad que unen a estudiantes de Türkiye e Italia.",
+    "cta1": "Explora nuestro viaje",
+    "cta2": "Descubre el proyecto",
+    "italy": "Italia",
+    "turkiye": "Türkiye",
+    "languages": "INGLÉS • ITALIANO • TURCO • ESPAÑOL"
+  },
+  "welcome": {
+    "title": "¡Bienvenidos, jóvenes exploradores!",
+    "text": "Juntos viajaremos por la mitología, descubriremos nuevas culturas, aprenderemos idiomas y exploraremos el mundo mediterráneo."
+  },
+  "glance": {
+    "title": "El proyecto de un vistazo",
+    "countries": "Países socios",
+    "languages": "Idiomas de trabajo",
+    "groups": "Grupos de estudiantes",
+    "students": "Estudiantes participantes (aprox.)"
+  },
+  "phases": {
+    "title": "Nuestras cinco fases",
+    "phase": "Fase",
+    "explore": "Explorar la fase"
+  },
+  "groups": {
+    "title": "Nuestros grupos de estudiantes"
+  },
+  "partners": {
+    "title": "Nuestros socios internacionales",
+    "teacher": "Docente responsable",
+    "tbd": "Por añadir",
+    "schoolName": "Nombre del centro",
+    "officialName": "Nombre oficial del centro"
+  },
+  "goals": {
+    "title": "Objetivos educativos"
+  },
+  "showcase": {
+    "title": "Avance de los productos finales",
+    "soon": "Próximamente"
+  },
+  "footer": {
+    "shortcuts": "Explora",
+    "countries": "Países socios",
+    "languages": "Idiomas",
+    "etwinning": "Un proyecto internacional de colaboración educativa eTwinning"
+  },
+  "empty": {
+    "back": "Volver al inicio"
+  }
+}
