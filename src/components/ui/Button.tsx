@@ -1,29 +1,42 @@
-import type { ButtonHTMLAttributes, MouseEventHandler } from 'react'
-import { Link } from 'react-router-dom'
-import { cn } from '@/lib/utils'
+import { Link, type LinkProps } from 'react-router'
+import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { cn } from '../../lib/cn'
 
-type Variant = 'primary' | 'accent' | 'outline' | 'light' | 'ghostLight'
+type Variant = 'primary' | 'accent' | 'outline' | 'ghost' | 'light'
+type Size = 'sm' | 'md' | 'lg'
 
 const base =
-  'inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-200 focus-visible:outline-none'
+  'inline-flex items-center justify-center gap-2 rounded-full font-semibold whitespace-nowrap transition-all duration-200 ease-out disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98]'
+
 const variants: Record<Variant, string> = {
-  primary: 'bg-navy text-ivory hover:bg-navy-700',
-  accent: 'bg-terracotta text-white hover:bg-terracotta-700',
-  outline: 'border-2 border-navy text-navy hover:bg-navy hover:text-ivory',
-  light: 'bg-ivory text-navy hover:bg-sand',
-  ghostLight: 'border-2 border-ivory/60 text-ivory hover:bg-ivory/10',
+  primary: 'bg-navy text-ivory shadow-soft hover:bg-navy-deep hover:shadow-lift',
+  accent: 'bg-terracotta text-white shadow-soft hover:bg-[#b55f3c] hover:shadow-lift',
+  outline: 'border border-heading/20 text-heading hover:border-heading/40 hover:bg-heading/5',
+  ghost: 'text-heading hover:bg-heading/5',
+  light: 'border border-ivory/30 text-ivory hover:bg-ivory/10 hover:border-ivory/60',
 }
-const sizes = { md: 'px-5 py-2.5 text-base', lg: 'px-7 py-3.5 text-lg' }
 
-interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
+const sizes: Record<Size, string> = {
+  sm: 'h-9 px-4 text-sm',
+  md: 'h-11 px-5 text-[0.95rem]',
+  lg: 'h-13 px-7 text-base',
+}
+
+interface CommonProps {
   variant?: Variant
-  size?: keyof typeof sizes
-  /** When set, renders a router link instead of a <button>. Supports "/#anchor". */
-  to?: string
+  size?: Size
+  className?: string
+  children: ReactNode
 }
 
-export function Button({ variant = 'primary', size = 'md', to, className, children, ...rest }: Props) {
-  const cls = cn(base, variants[variant], sizes[size], className)
-  if (to) return <Link to={to} className={cls} onClick={rest.onClick as MouseEventHandler<HTMLAnchorElement> | undefined}>{children}</Link>
-  return <button type="button" className={cls} {...rest}>{children}</button>
+export function buttonClasses({ variant = 'primary', size = 'md', className }: Omit<CommonProps, 'children'>) {
+  return cn(base, variants[variant], sizes[size], className)
+}
+
+export function Button({ variant, size, className, ...props }: CommonProps & ButtonHTMLAttributes<HTMLButtonElement>) {
+  return <button className={buttonClasses({ variant, size, className })} {...props} />
+}
+
+export function ButtonLink({ variant, size, className, ...props }: CommonProps & LinkProps) {
+  return <Link className={buttonClasses({ variant, size, className })} {...props} />
 }
