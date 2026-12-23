@@ -1,18 +1,25 @@
-import type { PartnerCountry } from '@/types'
+import type { PartnerCountry } from '../types'
 
-/** Missing names are `null` on purpose: never invent school or teacher names. */
+/**
+ * Partner schools. Leave a value as `null` until it is officially confirmed:
+ * the interface then shows a "To be added" placeholder.
+ */
 export const partners: PartnerCountry[] = [
   {
-    id: 'it',
-    titleKey: 'italy',
-    schools: [{ id: 'it-naples', name: null, roleKey: 'founding', teacher: null }],
+    id: 'italy',
+    flag: 'it',
+    location: 'Naples',
+    schools: [
+      { id: 'it-1', roleKey: 'partners.founding', name: null, teacher: null },
+    ],
   },
   {
-    id: 'tr',
-    titleKey: 'turkiye',
+    id: 'turkiye',
+    flag: 'tr',
+    location: 'Çerkezköy, Tekirdağ',
     schools: [
-      { id: 'tr-lise', name: 'Kızılpınar Çok Programlı Anadolu Lisesi', roleKey: 'partner1', teacher: null },
-      { id: 'tr-primary', name: 'Kızılpınar Primary School', officialName: null, roleKey: 'partner2', teacher: null },
+      { id: 'tr-1', roleKey: 'partners.partner1', name: 'Kızılpınar Çok Programlı Anadolu Lisesi', teacher: null },
+      { id: 'tr-2', roleKey: 'partners.partner2', name: null, workingName: 'Kızılpınar Primary School', teacher: null },
     ],
   },
 ]
