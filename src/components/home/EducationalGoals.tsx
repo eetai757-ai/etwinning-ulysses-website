@@ -1,29 +1,39 @@
 import { useTranslation } from 'react-i18next'
-import { SectionHeading } from '@/components/ui/SectionHeading'
-import { project } from '@/data/project'
-import { icons } from '@/lib/icons'
+import { goals } from '../../data/project'
+import { Reveal } from '../ui/Reveal'
+import { Section } from '../ui/Section'
+import { SectionHeading } from '../ui/SectionHeading'
 
 export function EducationalGoals() {
   const { t } = useTranslation()
   return (
-    <section id="goals" aria-labelledby="goals-title" className="section-y bg-sand/40">
-      <div className="container-page">
-        <SectionHeading id="goals-title" title={t('goals.title')} />
-        <ul className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
-          {project.goals.map((g) => {
-            const Icon = icons[g.icon]
+    <Section id="goals" labelledBy="goals-title">
+      <div className="grid gap-12 lg:grid-cols-[0.9fr_1.4fr] lg:items-start">
+        <Reveal>
+          <SectionHeading id="goals-title" align="left" eyebrow={t('goals.eyebrow')} title={t('goals.title')} description={t('goals.description')} />
+        </Reveal>
+        <ol className="grid gap-4 sm:grid-cols-2">
+          {goals.map((g, i) => {
+            const Icon = g.icon
             return (
-              <li key={g.id} className="flex gap-4">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-turquoise/20 text-sea"><Icon className="h-6 w-6" aria-hidden="true" /></span>
-                <div>
-                  <h3 className="text-lg font-semibold">{t(`goals.${g.id}.title`)}</h3>
-                  <p className="mt-1 text-[0.97rem] text-ink/80">{t(`goals.${g.id}.text`)}</p>
-                </div>
+              <li key={g.key}>
+                <Reveal delay={i * 0.06} className="h-full">
+                  <div className="flex h-full gap-4 rounded-3xl border border-heading/8 bg-surface p-6 shadow-soft">
+                    <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-2xl bg-navy text-sand">
+                      <Icon className="size-5" aria-hidden />
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold text-terracotta">0{i + 1}</p>
+                      <h3 className="mt-0.5 font-sans text-base font-bold text-heading">{t(`goals.items.${g.key}.title`)}</h3>
+                      <p className="mt-1.5 text-sm leading-relaxed text-body/70">{t(`goals.items.${g.key}.desc`)}</p>
+                    </div>
+                  </div>
+                </Reveal>
               </li>
             )
           })}
-        </ul>
+        </ol>
       </div>
-    </section>
+    </Section>
   )
 }
