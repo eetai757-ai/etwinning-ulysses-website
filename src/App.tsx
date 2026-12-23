@@ -1,44 +1,61 @@
-import { useEffect } from 'react'
-import { Route, Routes, useLocation } from 'react-router-dom'
 import { MotionConfig } from 'motion/react'
-import Layout from '@/components/layout/Layout'
-import HomePage from '@/pages/HomePage'
-import JourneyPage from '@/pages/JourneyPage'
-import PhasesPage from '@/pages/PhasesPage'
-import GalleryPage from '@/pages/GalleryPage'
-import LibraryPage from '@/pages/LibraryPage'
-import AboutPage from '@/pages/AboutPage'
-import NotFoundPage from '@/pages/NotFoundPage'
+import { lazy, Suspense } from 'react'
+import { HashRouter, Route, Routes } from 'react-router'
+import { Layout } from './components/layout/Layout'
+import { AuthProvider } from './hooks/useAuth'
+import { ThemeProvider } from './hooks/useTheme'
+import HomePage from './pages/HomePage'
 
-/** Scrolls to #anchors after navigation, or to the top on a new page. */
-function ScrollManager() {
-  const { pathname, hash } = useLocation()
-  useEffect(() => {
-    if (hash) {
-      const id = decodeURIComponent(hash.slice(1))
-      const t = window.setTimeout(() => document.getElementById(id)?.scrollIntoView(), 60)
-      return () => window.clearTimeout(t)
-    }
-    window.scrollTo(0, 0)
-  }, [pathname, hash])
-  return null
-}
+const AboutPage = lazy(() => import('./pages/AboutPage'))
+const JourneyPage = lazy(() => import('./pages/JourneyPage'))
+const QuizPage = lazy(() => import('./pages/QuizPage'))
+const GalleryPage = lazy(() => import('./pages/GalleryPage'))
+const LibraryPage = lazy(() => import('./pages/LibraryPage'))
+const PhasesPage = lazy(() => import('./pages/PhasesPage'))
+
+// The admin panel is loaded only when someone opens it
+const AdminLayout = lazy(() => import('./admin/AdminLayout').then((m) => ({ default: m.AdminLayout })))
+const TeacherOnly = lazy(() => import('./admin/AdminLayout').then((m) => ({ default: m.TeacherOnly })))
+const LoginPage = lazy(() => import('./admin/pages/LoginPage'))
+const DashboardPage = lazy(() => import('./admin/pages/DashboardPage'))
+const ContentAdminPage = lazy(() => import('./admin/pages/ContentAdminPage'))
+const ReviewPage = lazy(() => import('./admin/pages/ReviewPage'))
+const UsersPage = lazy(() => import('./admin/pages/UsersPage'))
+const SettingsPage = lazy(() => import('./admin/pages/SettingsPage'))
 
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <ScrollManager />
-      <Routes>
-        <Route element={<Layout />}>
-          <Route index element={<HomePage />} />
-          <Route path="journey" element={<JourneyPage />} />
-          <Route path="phases" element={<PhasesPage />} />
-          <Route path="gallery" element={<GalleryPage />} />
-          <Route path="library" element={<LibraryPage />} />
-          <Route path="about" element={<AboutPage />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Route>
-      </Routes>
+      <ThemeProvider>
+        <AuthProvider>
+        <HashRouter>
+          <Suspense fallback={<div className="min-h-svh bg-page" />}>
+            <Routes>
+              <Route element={<Layout />}>
+                <Route index element={<HomePage />} />
+                <Route path="journey" element={<JourneyPage />} />
+                <Route path="phases" element={<PhasesPage />} />
+                <Route path="gallery" element={<GalleryPage />} />
+                <Route path="library" element={<LibraryPage />} />
+                <Route path="about" element={<AboutPage />} />
+                <Route path="quiz" element={<QuizPage />} />
+                <Route path="*" element={<HomePage />} />
+              </Route>
+              <Route path="admin/login" element={<LoginPage />} />
+              <Route path="admin" element={<AdminLayout />}>
+                <Route index element={<DashboardPage />} />
+                <Route path="gallery" element={<ContentAdminPage key="gallery" type="gallery" />} />
+                <Route path="posts" element={<ContentAdminPage key="post" type="post" />} />
+                <Route path="library" element={<ContentAdminPage key="library" type="library" />} />
+                <Route path="review" element={<TeacherOnly><ReviewPage /></TeacherOnly>} />
+                <Route path="users" element={<TeacherOnly><UsersPage /></TeacherOnly>} />
+                <Route path="settings" element={<TeacherOnly><SettingsPage /></TeacherOnly>} />
+              </Route>
+            </Routes>
+          </Suspense>
+        </HashRouter>
+      </AuthProvider>
+      </ThemeProvider>
     </MotionConfig>
   )
 }

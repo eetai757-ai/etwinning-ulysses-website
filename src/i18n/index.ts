@@ -1,14 +1,15 @@
 import i18n from 'i18next'
 import LanguageDetector from 'i18next-browser-languagedetector'
 import { initReactI18next } from 'react-i18next'
-import en from '@/locales/en/translation.json'
-import it from '@/locales/it/translation.json'
-import tr from '@/locales/tr/translation.json'
-import es from '@/locales/es/translation.json'
+import en from '../locales/en/translation.json'
+import es from '../locales/es/translation.json'
+import it from '../locales/it/translation.json'
+import tr from '../locales/tr/translation.json'
 
-export const STORAGE_KEY = 'etwinning-language'
+export const supportedLanguages = ['en', 'it', 'tr', 'es'] as const
+export const STORAGE_KEY = 'etwinning-lang'
 
-void i18n
+i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
@@ -18,20 +19,23 @@ void i18n
       tr: { translation: tr },
       es: { translation: es },
     },
-    supportedLngs: ['en', 'it', 'tr', 'es'],
-    fallbackLng: 'en', // anything not yet translated falls back to English
-    lng: undefined,
+    supportedLngs: supportedLanguages,
     nonExplicitSupportedLngs: true,
-    interpolation: { escapeValue: false },
+    // English is the default and the fallback for any missing key
+    fallbackLng: 'en',
     detection: {
-      // Only a saved choice is honoured; first-time visitors always start in English.
+      // Only a choice the visitor made counts; otherwise English is used
       order: ['localStorage'],
       lookupLocalStorage: STORAGE_KEY,
       caches: ['localStorage'],
     },
+    interpolation: { escapeValue: false },
+    returnNull: false,
   })
 
-const syncHtmlLang = (lng: string) => { document.documentElement.lang = lng.split('-')[0] }
+const syncHtmlLang = (lng: string) => {
+  document.documentElement.lang = lng
+}
 syncHtmlLang(i18n.resolvedLanguage ?? 'en')
 i18n.on('languageChanged', syncHtmlLang)
 

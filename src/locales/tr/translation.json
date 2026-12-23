@@ -1,73 +1,1609 @@
 {
   "brand": {
-    "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
-    "short": "Boğaz'dan Napoli'ye",
-    "tagline": "Türkiye ve İtalya Arasında Kültürlerarası Bir Yolculuk"
+    "short": "Ulysses ile Yelken Açmak",
+    "subtitle": "Türkiye ile İtalya Arasında Kültürlerarası Bir Yolculuk"
   },
   "nav": {
-    "home": "Ana sayfa",
+    "home": "Ana Sayfa",
     "journey": "Yolculuk",
-    "phases": "Proje aşamaları",
-    "gallery": "Öğrenci galerisi",
-    "library": "Dijital kütüphane",
-    "about": "Proje hakkında",
-    "explore": "Yolculuğu keşfet",
-    "main": "Ana gezinme",
-    "language": "Dil seçin",
+    "phases": "Proje Aşamaları",
+    "gallery": "Öğrenci Galerisi",
+    "library": "Dijital Kütüphane",
+    "about": "Proje Hakkında",
+    "explore": "Yolculuğu Keşfet",
+    "language": "Dil",
+    "main": "Ana menü",
+    "homeAria": "Ulysses ile Yelken Açmak — ana sayfa",
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
-    "skip": "İçeriğe geç"
+    "skip": "İçeriğe geç",
+    "login": "Öğretmen ve öğrenci girişi",
+    "quiz": "Sınav",
+    "quizAria": "Sınava ve liderlik tablosuna git"
+  },
+  "languages": {
+    "en": "İngilizce",
+    "it": "İtalyanca",
+    "tr": "Türkçe",
+    "es": "İspanyolca"
   },
   "hero": {
     "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
-    "subtitle": "Odysseus, Truva ve Partenope ile yelken",
-    "description": "İki ülke. Dört dil. Tek bir Akdeniz yolculuğu. Türkiye ve İtalya'daki öğrencileri birleştiren mitleri, coğrafyayı, tarihi ve yaratıcılığı keşfedin.",
-    "cta1": "Yolculuğumuzu keşfedin",
-    "cta2": "Projeyi tanıyın",
+    "subtitle": "Ulysses, Truva ve Partenope ile Yelken Açmak",
+    "description": "İki ülke. Dört dil. Tek bir Akdeniz yolculuğu. Türkiye ve İtalya'daki öğrencileri birbirine bağlayan mitleri, coğrafyayı, tarihi ve yaratıcılığı keşfedin.",
+    "ctaJourney": "Yolculuğumuzu Keşfedin",
+    "ctaProject": "Projeyi Tanıyın",
     "italy": "İtalya",
     "turkiye": "Türkiye",
-    "languages": "İNGİLİZCE • İTALYANCA • TÜRKÇE • İSPANYOLCA"
+    "languagesLabel": "Çalışma dilleri",
+    "naples": "Napoli Körfezi",
+    "troy": "Truva · Çanakkale",
+    "sea": "Akdeniz",
+    "illustrationAlt": "Ulysses'in gemisinin, Çanakkale Boğazı yakınındaki Truva surları ve tahta attan Vezüv Yanardağı'na ve Napoli Körfezi'ne uzanan noktalı bir rota boyunca Akdeniz'de yol aldığı illüstrasyon; körfezdeki deniz kabuğu Siren Partenope'yi hatırlatıyor."
   },
   "welcome": {
-    "title": "Hoş geldiniz, genç kâşifler!",
-    "text": "Birlikte mitolojide yolculuk edecek, yeni kültürler keşfedecek, diller öğrenecek ve Akdeniz dünyasını tanıyacağız."
+    "eyebrow": "Yolculuğumuza hoş geldiniz",
+    "title": "Hoş geldiniz, Genç Kâşifler!",
+    "description": "Birlikte mitolojinin içinden geçecek, yeni kültürler keşfedecek, diller öğrenecek ve Akdeniz dünyasını tanıyacağız.",
+    "slowSoft": "Yavaş ve Yumuşak öğrenme"
   },
-  "glance": {
+  "stats": {
     "title": "Bir bakışta proje",
     "countries": "Ortak ülke",
     "languages": "Çalışma dili",
     "groups": "Öğrenci grubu",
-    "students": "Katılımcı öğrenci (yaklaşık)"
+    "students": "Katılımcı öğrenci"
   },
   "phases": {
-    "title": "Beş proje aşamamız",
+    "eyebrow": "Rotamız",
+    "title": "Projemizin Beş Aşaması",
     "phase": "Aşama",
-    "explore": "Aşamayı keşfet"
+    "explore": "Aşamayı Keşfet",
+    "description": "Tek bir yolculukta beş durak: Truva kıyılarından Napoli Körfezi'ne, ve kendi kitabımızla eve dönüş.",
+    "items": {
+      "p1": {
+        "title": "Coğrafya ve Mitoloji",
+        "desc": "Ortak okullarla tanışın, Çanakkale Boğazı ve Napoli'nin coğrafyasını keşfedin ve Ulysses'in rotasını inceleyin."
+      },
+      "p2": {
+        "title": "Truva ve Tahta At",
+        "desc": "Truva hikâyesini keşfedin, çok dilli sesli bir kelime kaynağı oluşturun ve Truva Atı fiziksel modeline ve dijital hikâye taslağına başlayın."
+      },
+      "p3": {
+        "title": "Siren Partenope ve Napoli",
+        "desc": "Partenope efsanesini çizimler, sanatsal çalışmalar, hikâye anlatımı ve canlandırmalarla keşfedin."
+      },
+      "p4": {
+        "title": "Yarışmalar ve Dijital Animasyon",
+        "desc": "Çok dilli hafıza oyunları ve bilgi yarışmalarının tadını çıkarın, Truva Atı dijital animasyonunu tamamlayın."
+      },
+      "p5": {
+        "title": "Final Kutlaması ve E-Kitap",
+        "desc": "Ortak yolculuğumuzu kutlayın, sonuçları paylaşın ve son çoklu ortam e-kitabını hazırlayın."
+      }
+    }
   },
   "groups": {
-    "title": "Öğrenci gruplarımız"
+    "eyebrow": "Mürettebatımız",
+    "title": "Öğrenci Gruplarımızla Tanışın",
+    "group": "Grup",
+    "description": "Farklı yaşlardan üç grup birlikte yol alıyor; her birinin yolculukta kendine ait bir görevi var.",
+    "items": {
+      "a": {
+        "name": "Genç Kâşifler",
+        "age": "10 yaş altı",
+        "audience": "İlkokul öğrencileri.",
+        "listLabel": "Öğrenme etkinlikleri",
+        "activities": [
+          "Resimli kelime çalışmaları",
+          "Basit İngilizce tanışma cümleleri",
+          "Çok dilli kartpostallar",
+          "Sanat etkinlikleri",
+          "Hafıza oyunları",
+          "Hikâye anlatımı"
+        ]
+      },
+      "b": {
+        "name": "Akdeniz Kâşifleri",
+        "age": "12–13 yaş",
+        "audience": "İtalya'da ortaokul öğrencileri ve Türkiye'de 9. sınıf öğrencileri.",
+        "listLabel": "Öğrenme etkinlikleri",
+        "activities": [
+          "Coğrafi araştırma",
+          "Çok dilli sözlükler",
+          "Etkileşimli haritalar",
+          "Diyaloglar",
+          "Bilgi yarışmaları",
+          "Ortak dijital hikâye anlatımı"
+        ]
+      },
+      "c": {
+        "name": "Yaratıcı STEAM Ekibi",
+        "age": "3–4 son sınıf öğrencisi",
+        "audience": "Son sınıf öğrencilerinden oluşan özel bir grup.",
+        "listLabel": "Görevler",
+        "activities": [
+          "Truva Atı fiziksel modeli",
+          "Dijital hikâye taslağı (storyboard)",
+          "Dijital animasyon"
+        ]
+      }
+    }
   },
   "partners": {
-    "title": "Uluslararası ortaklarımız",
+    "eyebrow": "İki kıyı, tek proje",
+    "title": "Uluslararası Ortaklarımız",
+    "italy": "İtalya",
+    "turkiye": "Türkiye",
+    "founding": "Kurucu / Ortak Tasarımcı Okul",
+    "partner1": "Ortak Okul 1",
+    "partner2": "Ortak Okul 2",
+    "school": "Okul",
     "teacher": "Sorumlu öğretmen",
-    "tbd": "Eklenecek",
-    "schoolName": "Okul adı",
-    "officialName": "Resmî okul adı"
+    "officialPending": "Resmî okul adı: eklenecek",
+    "pendingNote": "ortak okullarca onaylanacak bilgiler",
+    "description": "Napoli ve Çerkezköy'deki okullar, Akdeniz üzerinden birbirine bağlanıyor.",
+    "partner3": "Ortak Okul 3"
   },
   "goals": {
-    "title": "Eğitim hedefleri"
+    "eyebrow": "Neden yola çıkıyoruz",
+    "title": "Eğitim Hedefleri",
+    "description": "Öğrencilerin ve öğretmenlerin bu yolculukta kazanacakları.",
+    "items": {
+      "multilingual": {
+        "title": "Çok dilli gelişim",
+        "desc": "İngilizce, İtalyanca, Türkçe ve İspanyolcayı gerçek iletişimde kullanmak."
+      },
+      "awareness": {
+        "title": "Coğrafi ve tarihî farkındalık",
+        "desc": "İki kıyıyı birbirine bağlayan yerleri, mitleri ve tarihi anlamak."
+      },
+      "steam": {
+        "title": "Akran öğrenmesi ve STEAM yaratıcılığı",
+        "desc": "Farklı yaşlardaki öğrencilerin üretirken birbirinden öğrenmesi."
+      },
+      "collaboration": {
+        "title": "Kültürlerarası iş birliği",
+        "desc": "Ortak okulların öğrencileri ve öğretmenleri arasında iş birliği."
+      }
+    }
   },
   "showcase": {
-    "title": "Final ürünleri önizlemesi",
-    "soon": "Yakında"
+    "eyebrow": "Ufukta",
+    "title": "Proje Ürünleri Vitrini",
+    "description": "Öğrencilerimizin proje boyunca hazırlayacağı ürünler. Her biri hazır olduğunda burada yer alacak.",
+    "items": {
+      "map": {
+        "title": "Etkileşimli Ulysses Rota Haritası",
+        "desc": "Çanakkale Boğazı'ndan Napoli'ye uzanan yolculuğun keşfedilebilir haritası."
+      },
+      "dictionary": {
+        "title": "Çok Dilli Sesli Sözlük",
+        "desc": "Öğrencilerin seslendirdiği, dört dilde anahtar kelimeler."
+      },
+      "model": {
+        "title": "Truva Atı Fiziksel Modeli",
+        "desc": "STEAM ekibinin yaptığı tahta at modeli."
+      },
+      "comic": {
+        "title": "Partenope Dijital Çizgi Romanı",
+        "desc": "Siren Partenope efsanesi, resimlerle anlatılıyor."
+      },
+      "animation": {
+        "title": "Truva Atı Animasyonu",
+        "desc": "Öğrencilerin hikâye taslağından üretilen dijital animasyon."
+      },
+      "ebook": {
+        "title": "Çoklu Ortam E-Kitabı",
+        "desc": "Tüm yolculuk, ortak bir kitapta bir araya geliyor."
+      }
+    }
+  },
+  "pages": {
+    "back": "Ana sayfaya dön",
+    "journey": {
+      "intro": "Çanakkale Boğazı'ndan Napoli Körfezi'ne uzanan etkileşimli yolculuk haritası."
+    },
+    "phases": {
+      "intro": "Beş proje aşamasının her biri için ayrıntılı sayfalar."
+    },
+    "gallery": {
+      "intro": "Öğrencilerimizin çizimleri, modelleri ve eserleri."
+    },
+    "library": {
+      "intro": "Sesli sözlük, hikâyeler ve final e-kitabı."
+    },
+    "about": {
+      "intro": "Bu eTwinning projesinin amaçları, ortakları ve hikâyesi."
+    }
+  },
+  "common": {
+    "toBeAdded": "Eklenecek"
   },
   "footer": {
-    "shortcuts": "Keşfet",
+    "explore": "Keşfet",
     "countries": "Ortak ülkeler",
-    "languages": "Diller",
-    "etwinning": "Bir eTwinning Uluslararası Eğitim İşbirliği Projesi"
+    "languages": "Çalışma dilleri",
+    "rights": "Proje ortakları",
+    "description": "Türkiye ve İtalya'daki öğrencileri birbirine bağlayan kültürel, coğrafi, tarihî ve mitolojik bir yolculuk."
   },
-  "empty": {
-    "back": "Ana sayfaya dön"
+  "content": {
+    "openImage": "Görseli aç: {{title}}",
+    "noCaption": "Açıklama yok",
+    "readMore": "Devamını oku",
+    "showLess": "Daha az göster",
+    "readStory": "Hikâyeyi oku",
+    "download": "Aç / indir",
+    "filterByPhase": "Aşamaya göre filtrele",
+    "allPhases": "Tüm aşamalar",
+    "galleryEmpty": "Henüz yayınlanmış çalışma yok",
+    "libraryEmpty": "Kütüphane henüz boş",
+    "emptyHint": "Öğrenci çalışmaları öğretmen onayından sonra burada görünecek.",
+    "phaseEmpty": "Bu aşama için henüz haber ya da çalışma yok.",
+    "latestEyebrow": "Yolculuktan",
+    "latestTitle": "Sınıflarımızdan Son Haberler",
+    "libraryGroups": {
+      "audio": "Sesli sözlük",
+      "story": "Hikâyeler",
+      "ebook": "E-kitaplar",
+      "document": "Belgeler ve kaynaklar"
+    }
+  },
+  "admin": {
+    "title": "Proje Paneli",
+    "viewSite": "Siteyi görüntüle",
+    "logout": "Çıkış yap",
+    "demoNotice": "Demo modu: içerikler yalnızca bu bilgisayardaki bu tarayıcıda saklanır. Diğer kişiler henüz göremez.",
+    "nav": {
+      "label": "Panel menüsü",
+      "dashboard": "Genel bakış",
+      "gallery": "Galeri",
+      "post": "Aşama haberleri",
+      "posts": "Aşama haberleri",
+      "library": "Kütüphane",
+      "review": "Onaylar",
+      "users": "Kullanıcılar",
+      "settings": "Site ayarları"
+    },
+    "status": {
+      "pending": "Onay bekliyor",
+      "approved": "Yayında",
+      "rejected": "Geri gönderildi"
+    },
+    "roles": {
+      "teacher": "Öğretmen",
+      "student": "Öğrenci"
+    },
+    "types": {
+      "gallery": "Galeri",
+      "post": "Aşama haberi",
+      "library": "Kütüphane"
+    },
+    "libraryKinds": {
+      "audio": "Ses kaydı",
+      "story": "Hikâye",
+      "ebook": "E-kitap",
+      "document": "Belge"
+    },
+    "common": {
+      "close": "Kapat",
+      "cancel": "Vazgeç",
+      "saving": "Kaydediliyor…",
+      "save": "Kaydet",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "confirmDelete": "“{{title}}” silinsin mi? Bu işlem geri alınamaz.",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı",
+      "done": "Tamam",
+      "actions": "İşlemler"
+    },
+    "errors": {
+      "invalid_credentials": "Kullanıcı adı veya şifre hatalı.",
+      "forbidden": "Bu işlem için yetkiniz yok.",
+      "username_taken": "Bu kullanıcı adı zaten kullanılıyor.",
+      "not_found": "Bu içerik artık mevcut değil.",
+      "file_too_large": "Dosya çok büyük.",
+      "weak_password": "Şifre en az 6 karakter olmalı.",
+      "generic": "Bir sorun oluştu. Lütfen tekrar deneyin."
+    },
+    "login": {
+      "title": "Giriş yap",
+      "description": "Ortak okulların öğretmen ve öğrencileri buradan giriş yaparak siteye içerik ekleyebilir.",
+      "setupTitle": "İlk öğretmen hesabını oluşturun",
+      "setupDescription": "Henüz hiç hesap yok. İlk hesap bir öğretmen hesabıdır; bu hesapla diğer öğretmen ve öğrenci hesapları oluşturulur.",
+      "setupSubmit": "Hesabı oluştur",
+      "submit": "Giriş yap",
+      "forgot": "Şifrenizi mi unuttunuz? Öğretmeninizden sıfırlamasını isteyin."
+    },
+    "users": {
+      "displayName": "Görünen ad",
+      "displayNameHint": "Sitede görünür. Öğrenciler için yalnızca adını yazın.",
+      "username": "Kullanıcı adı",
+      "usernameHint": "3–32 karakter: harf, rakam, nokta, tire.",
+      "password": "Şifre",
+      "passwordHint": "En az 6 karakter.",
+      "country": "Ülke",
+      "group": "Öğrenci grubu",
+      "groupCountry": "Grup / ülke",
+      "role": "Rol",
+      "generate": "Yeni şifre üret",
+      "create": "Hesabı oluştur",
+      "new": "Yeni hesap",
+      "description": "Öğrenci ve öğretmen hesapları oluşturun. Öğrencilerin e-posta adresine ihtiyacı yoktur.",
+      "empty": "Henüz hesap yok",
+      "you": "siz",
+      "resetPassword": "Şifreyi sıfırla",
+      "confirmReset": "{{name}} için yeni şifre oluşturulsun mu? Eski şifre artık çalışmaz.",
+      "confirmDelete": "{{name}} hesabı silinsin mi? Yayınlanmış çalışmaları sitede kalır.",
+      "issuedTitle": "Giriş bilgileri",
+      "issuedNotice": "Bu bilgileri {{name}} adlı kullanıcıya verin. Şifre yalnızca şimdi gösteriliyor."
+    },
+    "form": {
+      "studentNotice": "Çalışman, öğretmeninin onayından sonra sitede görünecek.",
+      "libraryKind": "Tür",
+      "title": "Başlık",
+      "body": {
+        "gallery": "Açıklama",
+        "post": "Metin",
+        "library": "Açıklama veya hikâye metni"
+      },
+      "bodyHint": {
+        "gallery": "Çalışmayı bir iki cümleyle anlat.",
+        "post": "Ne yaptık? Ne öğrendik?",
+        "library": "Hikâye ise metnin tamamını buraya yaz."
+      },
+      "phase": "Proje aşaması",
+      "noPhase": "Bir aşamaya bağlı değil",
+      "language": "Dil",
+      "multilingual": "Birden fazla dil",
+      "file": {
+        "gallery": "Görsel",
+        "post": "Kapak görseli (isteğe bağlı)",
+        "library": "Dosya"
+      },
+      "currentFile": "Mevcut dosya: {{name}}. Değiştirmek istersen yeni dosya seç.",
+      "fileHint": "En fazla {{mb}} MB.",
+      "chooseFile": "Dosya seç…",
+      "fileMissing": "Lütfen bir dosya seçin.",
+      "privacy": "Okulun aileden izni yoksa öğrencilerin yüzünün tanınabildiği fotoğrafları yüklemeyin.",
+      "publish": "Yayınla",
+      "submitForReview": "Onaya gönder"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Çizimler, model fotoğrafları ve diğer öğrenci çalışmaları. Sizin yüklediğiniz içerik hemen yayınlanır.",
+        "post": "Her proje aşaması için haberler ve etkinlik yazıları.",
+        "library": "Ses kayıtları, hikâyeler, e-kitaplar ve kaynaklar."
+      },
+      "studentIntro": {
+        "gallery": "Çizimlerini ve çalışmalarının fotoğraflarını yükle. Sitede görünmeden önce öğretmenin kontrol edecek.",
+        "post": "Projede yaptıklarını yaz. Yayınlanmadan önce öğretmenin kontrol edecek.",
+        "library": "Ses kayıtlarını ve hikâyelerini ekle. Yayınlanmadan önce öğretmenin kontrol edecek."
+      },
+      "new": {
+        "gallery": "Çalışma ekle",
+        "post": "Haber yaz",
+        "library": "Kütüphaneye ekle"
+      },
+      "filter": "Duruma göre filtrele",
+      "all": "Tümü",
+      "empty": "Burada henüz bir şey yok",
+      "emptyHint": {
+        "gallery": "İlk çizimi veya fotoğrafı ekle.",
+        "post": "İlk haberi yaz.",
+        "library": "İlk kaydı veya hikâyeyi ekle."
+      }
+    },
+    "review": {
+      "approve": "Onayla",
+      "reject": "Geri gönder",
+      "approvePublish": "Onayla ve yayınla",
+      "sendBack": "Öğrenciye geri gönder",
+      "feedback": "Öğretmen notu",
+      "feedbackHint": "Öğrenciye neyi değiştirmesi gerektiğini yazın. Bu notu görecek.",
+      "feedbackPrompt": "Öğrenciye not (neyi değiştirmeli?)",
+      "pendingCount_one": "{{count}} içerik onay bekliyor",
+      "pendingCount_other": "{{count}} içerik onay bekliyor",
+      "description": "Öğrenci çalışmaları öğretmen onaylayana kadar burada bekler.",
+      "emptyTitle": "Hepsi tamam!",
+      "emptyHint": "Onay bekleyen içerik yok.",
+      "noFile": "Dosya eklenmemiş"
+    },
+    "dashboard": {
+      "hello": "Merhaba, {{name}}!",
+      "teacherIntro": "Siteyi yönetin: öğrenci çalışmalarını onaylayın, haber ekleyin ve proje bilgilerini güncel tutun.",
+      "studentIntro": "Çalışmalarını Türkiye ve İtalya'daki ortaklarımızla paylaş.",
+      "all": {
+        "pending": "onay bekliyor",
+        "approved": "yayındaki içerik",
+        "rejected": "geri gönderildi"
+      },
+      "mine": {
+        "pending": "çalışmam onay bekliyor",
+        "approved": "çalışmam yayında",
+        "rejected": "çalışmam geri gönderildi"
+      },
+      "goReview": "Şimdi incele",
+      "feedbackTitle": "Öğretmeninden notlar",
+      "quick": "Hızlı işlemler",
+      "actions": {
+        "gallery": "Çizimler ve fotoğraflar",
+        "posts": "Her aşama için haberler",
+        "library": "Kayıtlar ve hikâyeler",
+        "users": "Öğrenci ve öğretmen hesapları",
+        "settings": "Okullar, öğretmenler ve tarihler"
+      },
+      "rightsTitle": "Neler yapabilirsiniz",
+      "rights": {
+        "teacher": [
+          "Hemen yayınlanan içerik eklemek",
+          "Öğrenci çalışmalarını onaylamak veya geri göndermek",
+          "Tüm içerikleri düzenlemek veya silmek",
+          "Hesap oluşturmak ve şifre sıfırlamak",
+          "Okul, öğretmen ve aşama tarihlerini düzenlemek"
+        ],
+        "student": [
+          "Çizim, fotoğraf, haber ve ses kaydı eklemek",
+          "Çalışman öğretmen onaylayınca yayınlanır",
+          "Onaylanana kadar çalışmanı düzenleyebilir veya silebilirsin",
+          "Öğretmeninin notlarını görmek"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Sitede gösterilen proje bilgileri. Yalnızca öğretmenler değiştirebilir.",
+      "saved": "Kaydedildi. Site güncellendi.",
+      "calendar": "Aşama tarihleri",
+      "calendarHint": "Bu tarihler ana sayfadaki zaman çizelgesinde görünür.",
+      "year": "Yıl (isteğe bağlı)",
+      "yearHint": "Boş bırakırsanız tarihler yılsız gösterilir.",
+      "day": "Gün",
+      "month": "Ay",
+      "location": "Şehir / bölge",
+      "schoolRole": "Rol",
+      "removeSchool": "Okulu kaldır",
+      "confirmRemoveSchool": "Bu okul listeden kaldırılsın mı?",
+      "schoolName": "Resmî okul adı",
+      "emptyHint": "Boş bırakırsanız “Eklenecek” yazar.",
+      "addSchool": "Okul ekle"
+    }
+  },
+  "demo": {
+    "badge": {
+      "demo": "Demo",
+      "prototype": "Prototip",
+      "sample": "Örnek içerik",
+      "example": "Örnek etkinlik",
+      "preview": "Önizleme"
+    },
+    "common": {
+      "close": "Kapat",
+      "prev": "Önceki",
+      "next": "Sonraki",
+      "clear": "Aramayı temizle",
+      "reset": "Filtreleri sıfırla",
+      "all": "Tümü",
+      "noResults": "Sonuç bulunamadı",
+      "noResultsText": "Başka bir sözcük deneyin ya da başka bir kategori seçin.",
+      "expandAll": "Tümünü aç",
+      "collapseAll": "Tümünü kapat",
+      "back": "Geri",
+      "related": "İlgili kaynaklar",
+      "levelAll": "Tüm düzeyler",
+      "minutes": "{{n}} dk okuma",
+      "phase": "Aşama",
+      "viewAll": "Tümünü gör",
+      "resetProgress": "Örnek ilerlemeyi sıfırla"
+    },
+    "journey": {
+      "title": "Yolculuğu aşama aşama izleyin",
+      "subtitle": "Çanakkale Boğazı'ndan Napoli Körfezi'ne yelken açın: haritadaki bir işarete dokunun ya da düğmelerle beş aşama arasında ilerleyin.",
+      "notice": "Etkileşimli prototip. Harita sadeleştirilmiş bir çizimdir, ölçekli değildir. Metinler sınıf kullanımı için kısa eğitici özetlerdir.",
+      "mapLabel": "Çanakkale Boğazı'ndan Truva ve Akdeniz üzerinden Napoli Körfezi'ne giden rotanın sadeleştirilmiş haritası",
+      "mapNote": "Şematik harita, ölçekli değildir",
+      "stageOf": "{{n}}. aşama / {{total}}",
+      "visitedCount": "{{total}} aşamadan {{n}} tanesi gezildi",
+      "progress": "Yolculuk ilerlemesi",
+      "tabsLabel": "Bu aşama hakkında bilgiler",
+      "tab": {
+        "history": "Tarih",
+        "myth": "Mit",
+        "facts": "Bilgiler"
+      },
+      "didYou": "Biliyor muydunuz?",
+      "prevStage": "Önceki aşama",
+      "nextStage": "Sonraki aşama",
+      "s1": {
+        "name": "Çanakkale Boğazı",
+        "tag": "Yolculuğun başladığı yer",
+        "intro": "Ege Denizi'ni Marmara Denizi'ne bağlayan ve Avrupa'yı Asya'dan ayıran dar bir boğaz.",
+        "history": "Antik Yunanlılar bu boğaza Hellespontos derdi. Binlerce yıldır denizcilerin, tüccarların ve orduların kavşağı olmuştur. MÖ 480'de Pers kralı Kserkses boğazın üzerine gemilerden bir köprü yaptırmıştır.",
+        "myth": "Mite göre Helle adlı bir kız, uçan altın bir koçun sırtından bu sulara düştü ve boğaz onun adını aldı. Başka bir efsane, Hero'ya kavuşmak için her gece boğazı yüzerek geçen Leandros'u anlatır.",
+        "f1": "Yaklaşık 61 km uzunluğunda ve yaklaşık 1,2 ile 6 km genişliğindedir.",
+        "f2": "Antik adı Hellespontos, \"Helle'nin Denizi\" anlamına gelir.",
+        "f3": "Gemiler bugün de her gün İstanbul'a gidip gelirken buradan geçer.",
+        "did": "1810'da şair Lord Byron, Leandros efsanesinden esinlenerek boğazı yüzerek geçti."
+      },
+      "s2": {
+        "name": "Truva",
+        "tag": "Efsane kent",
+        "intro": "Truva, Çanakkale Boğazı'nın girişine yakın, bugünkü Çanakkale'nin yakınında yer alır.",
+        "history": "Arkeologlar Truva'da yaklaşık 4.000 yıl boyunca üst üste kurulmuş dokuz ana yerleşim tabakası buldu. Kazılar 1870'lerde başladı ve alan 1998'den beri UNESCO Dünya Mirası Listesi'nde.",
+        "myth": "Efsaneye göre Yunanlılar Truva'yı on yıl kuşattı. Sonunda Odysseus akıllıca bir plan yaptı: içine asker saklanmış dev bir tahta at kent kapılarının önüne bırakıldı.",
+        "f1": "Truva, UNESCO Dünya Mirası alanıdır.",
+        "f2": "Kentin dokuz ana tabakası belirlenmiştir.",
+        "f3": "Alanda ziyaretçiler için büyük, modern bir tahta at bulunur.",
+        "did": "Tahta at İlyada'da anlatılmaz. Odysseia ve Vergilius'un Aeneis'i gibi sonraki anlatılarda yer alır."
+      },
+      "s3": {
+        "name": "Akdeniz'e doğru",
+        "tag": "On yıllık maceralar",
+        "intro": "Savaştan sonra Odysseus (Romalıların Ulysses dediği kahraman) Ege ve Akdeniz üzerinden batıya yelken açıp evi İthaka'ya dönmeye çalıştı.",
+        "history": "Geleneksel olarak Homeros'a atfedilen Yunan destanı Odysseia, onun yolculuğunu anlatır. Destandaki yerler yüzyıllardır okurları büyülüyor ve pek çok Akdeniz kıyısı hikâyeyle bağ kurduğunu söylüyor.",
+        "myth": "Yolda dev Polyphemos ile karşılaştı, Aiolos'tan rüzgârlarla dolu bir tulum aldı, büyücü Kirke'den kurtuldu ve peri Kalypso tarafından bir adada alıkondu.",
+        "f1": "Odysseia 24 bölümden oluşur.",
+        "f2": "Eve dönüş yolculuğu on yıl sürdü.",
+        "f3": "Romalılar kahramana Ulysses adını verdi.",
+        "did": "Araştırmacılar Odysseia'nın gerçek yerlerinin neresi olabileceğini hâlâ tartışıyor; bu yüzden harita biraz tarih, biraz hayal gücüdür."
+      },
+      "s4": {
+        "name": "Sirenler ve boğazlar",
+        "tag": "Sicilya ile Tiren Denizi arasında",
+        "intro": "Daha batıda Messina Boğazı ile Tiren Denizi'nin suları uzanır; burası Odysseia'nın en tehlikeli canavarlarından bazılarına ev sahipliği yapar.",
+        "history": "MÖ 8. yüzyıldan itibaren Yunan yerleşimciler güney İtalya kıyılarında kentler kurdu. Bölge, \"Büyük Yunanistan\" anlamına gelen Magna Graecia adıyla anıldı.",
+        "myth": "Odysseus, şarkısı denizcileri yıkıma çeken Sirenlerin yanından geçti. Mürettebatın kulaklarını balmumuyla tıkattı ve kendini direğe bağlattı. Yakında, geleneksel olarak Messina Boğazı'na yerleştirilen Skylla ve Kharybdis canavarları bekliyordu.",
+        "f1": "Messina Boğazı en dar yerinde yalnızca yaklaşık 3 km genişliğindedir.",
+        "f2": "Yunan yerleşimciler güney İtalya'ya \"Magna Graecia\" adını verdi.",
+        "f3": "Erken Yunan sanatında Sirenler yarı kuş, yarı kadın olarak gösterilirdi.",
+        "did": "Bugün hayal ettiğimiz balık kuyruklu deniz kızı sonraki dönemlerin bir imgesidir. Antik Yunan Sirenleri genellikle kuş bedeniyle gösterilirdi."
+      },
+      "s5": {
+        "name": "Napoli Körfezi",
+        "tag": "Partenope'nin yurdu",
+        "intro": "Mavi sular, canlı kentler ve Vezüv Yanardağı: yolculuğumuzun sonu ve İtalyan ortaklarımızın yurdu.",
+        "history": "Yunan yerleşimciler burada daha sonra \"yeni kent\" anlamına gelen Neapolis adıyla anılan bir kent kurdu; Napoli adı buradan gelir. Yakındaki Vezüv Yanardağı MS 79'da patlayarak Pompeii ve Herculaneum'u gömdü.",
+        "myth": "Efsaneye göre siren Partenope, Odysseus'u büyüleyemeyince kendini denize attı. Cesedi Megaride adacığının kıyısına vurdu ve oradaki ilk yerleşim onun anısına Parthenope adını aldı.",
+        "f1": "Neapolis, Yunancada \"yeni kent\" demektir.",
+        "f2": "Castel dell'Ovo, Megaride adacığı üzerinde yükselir.",
+        "f3": "Vezüv hâlâ etkin bir yanardağdır.",
+        "did": "Napolililer bazen şiirsel biçimde siren Partenope'ye atfen \"partenopei\" diye anılır."
+      },
+      "quizCta": "Bir meydan okumaya hazır mısınız?",
+      "quizCtaText": "Yolculuk sınavını çözün ve takma adınızı liderlik tablosunda görün."
+    },
+    "phasesDemo": {
+      "notice": "Aşağıdaki etkinlikler, öğrenme çıktıları, görevler ve ilerleme gösterim amaçlı ÖRNEK İÇERİKTİR. Gerçek etkinlikler bunların yerini alacak.",
+      "overall": "Tüm aşamalardaki demo ilerleme",
+      "tasksDone": "{{total}} örnek görevden {{done}} tanesi tamamlandı",
+      "hint": "Bir aşamayı açın ve tamamlanma göstergelerinin çalıştığını görmek için örnek görevleri işaretleyin.",
+      "done": "Tamamlandı (demo)",
+      "inProgress": "Devam ediyor (demo)",
+      "notStarted": "Başlanmadı",
+      "expand": "Aşama ayrıntılarını göster",
+      "collapse": "Aşama ayrıntılarını gizle",
+      "activities": "Örnek öğrenci etkinlikleri",
+      "outcomes": "Örnek öğrenme çıktıları",
+      "tasks": "Örnek proje görevleri",
+      "completeMsg": "Tüm örnek görevler tamamlandı: aşama bitti (demo).",
+      "p1": {
+        "a1": "Her sınıfı kısa bir selamlama videosu ve bir afişle tanıtmak.",
+        "a2": "Çanakkale Boğazı'nı ve Napoli Körfezi'ni haritada bulmak.",
+        "a3": "Odysseus'un hikâyesini dinleyip sınıfta konuşmak.",
+        "o1": "İki bölgeyi haritada göstermek.",
+        "o2": "Odysseia'dan üç karakterin adını söylemek.",
+        "o3": "Kendini basit İngilizceyle tanıtmak.",
+        "t1": "Ortak sınıfla bir sınıf selamlaması paylaşmak.",
+        "t2": "Odysseus'un rotasını boş bir haritada işaretlemek.",
+        "t3": "Sınıf gemisine bir ad seçmek."
+      },
+      "p2": {
+        "a1": "Truva hikâyesinin anahtar sözcüklerini resimli kartlarla öğrenmek.",
+        "a2": "Sözcükleri sesli sözlük için yüksek sesle kaydetmek.",
+        "a3": "At maketine başlamak ve ilk hikâye panosu karelerini çizmek.",
+        "o1": "Truva hikâyesini doğru sırayla anlatmak.",
+        "o2": "Anahtar sözcükleri dört dilde söylemek.",
+        "o3": "Yapmadan önce basit bir model planlamak.",
+        "t1": "Beş sözcüğü kaydetmek.",
+        "t2": "Hikâye panosundan bir kare çizmek.",
+        "t3": "At için geri dönüşüm malzemesi toplamak."
+      },
+      "p3": {
+        "a1": "Siren Partenope'yi kendi tarzında çizmek.",
+        "a2": "Efsaneyi kısa bir rol oyunuyla canlandırmak.",
+        "a3": "Çizimler için iki dilde alt yazılar yazmak.",
+        "o1": "Partenope efsanesini kendi sözleriyle anlatmak.",
+        "o2": "Fikirleri sanat ve hikâye anlatımıyla ifade etmek.",
+        "o3": "Ortak bir yaratıcı görevde birlikte çalışmak.",
+        "t1": "Bir siren çizimini bitirmek.",
+        "t2": "Rol oyununu prova etmek.",
+        "t3": "Çizimleri ortak sınıfla değiş tokuş etmek."
+      },
+      "p4": {
+        "a1": "Çok dilli bir hafıza oyunu oynamak.",
+        "a2": "Yolculuk hakkında takım sınavına katılmak.",
+        "a3": "Hikâye panosu karelerini dijital animasyonda birleştirmek.",
+        "o1": "Sözcükleri birden fazla dilde hatırlamak.",
+        "o2": "Karma takımlarda iş birliği yapmak.",
+        "o3": "Animasyon yapmak için basit bir dijital araç kullanmak.",
+        "t1": "Hafıza oyununun bir turunu oynamak.",
+        "t2": "Takım sınavını tamamlamak.",
+        "t3": "Bitmiş animasyonu dışa aktarmak."
+      },
+      "p5": {
+        "a1": "Sonuçları ortak okula çevrim içi sunmak.",
+        "a2": "Son e-kitap için sayfa ve resim seçmek.",
+        "a3": "Kısa bir geri bildirim formuyla yolculuk üzerine düşünmek.",
+        "o1": "Çalışmayı bir izleyiciye açıkça sunmak.",
+        "o2": "Öğrendiklerini değerlendirmek.",
+        "o3": "İki ülkenin birlikte yaptıklarını kutlamak.",
+        "t1": "Kısa bir sunum hazırlamak.",
+        "t2": "E-kitap sayfalarını seçmek.",
+        "t3": "Geri bildirim formunu doldurmak."
+      }
+    },
+    "groupsDemo": {
+      "notice": "Gösterim amaçlı örnek etkinlikler. Yanıtlar ve çıktılar uydurulmuş örneklerdir, gerçek öğrenci çalışması değildir.",
+      "pick": "Bir öğrenci grubu seçin",
+      "objectives": "Öğrenme hedefleri",
+      "progress": "Demo ilerleme",
+      "progressCount": "{{total}} örnek etkinlikten {{done}} tanesi tamamlandı",
+      "progressHint": "Bir etkinliği açın ve tamamlamak için sorusunu yanıtlayın.",
+      "allDone": "Tüm örnek etkinlikler tamamlandı (demo)!",
+      "activities": "Örnek etkinlikler",
+      "open": "Etkinliği dene",
+      "reopen": "Etkinliği gözden geçir",
+      "completed": "Tamamlandı (demo)",
+      "assignment": "Örnek görev",
+      "sampleOutput": "Örnek öğrenci çıktısı",
+      "sampleNote": "Gösterim için uydurulmuş örnektir. Gerçek bir öğrenci çalışması değildir.",
+      "feedbackOk": "Aferin! Doğru yanıt.",
+      "feedbackNo": "Tam değil. Bir daha bakıp yeniden deneyin.",
+      "tryAgain": "Yeniden dene",
+      "tryActivities": "Örnek etkinlikleri dene",
+      "a": {
+        "intro": "Küçük öğrenciler hikâyeyi resimler, şarkılar, basit sözcükler ve eğlenceli sanatla keşfeder.",
+        "o1": "Dört dilde birkaç basit sözcük öğrenmek.",
+        "o2": "Fikirleri çizimle ifade etmek.",
+        "o3": "Hikâyelerden ve takım çalışmasından keyif almak.",
+        "a1": {
+          "title": "Sözcük kartları: deniz ve gemi",
+          "text": "Resimleri farklı dillerdeki sözcüklerle eşleştirin.",
+          "assign": "Her resim kartını İtalyanca sözcüğüyle eşleştirin.",
+          "q": "\"Sea\" sözcüğünün İtalyancası nedir?",
+          "o0": "cielo",
+          "o1": "mare",
+          "o2": "isola",
+          "sample": "Mavi bir dalga ve şu sözcüklerin yer aldığı bir resim kartı: sea – mare – deniz – mar."
+        },
+        "a2": {
+          "title": "Kendi sirenini çiz",
+          "text": "Dost canlısı bir siren yaratın ve ona bir ad verin.",
+          "assign": "Bir siren çizin ve onun hakkında bir cümle yazın.",
+          "q": "Bunlardan hangisi bir siren çiziminde yer alır?",
+          "o0": "Balık kuyruğu",
+          "o1": "Bisiklet tekeri",
+          "o2": "Kardan adam",
+          "sample": "Şu alt yazılı renkli bir çizim: \"Sirenim denizi çok seviyor.\""
+        },
+        "a3": {
+          "title": "Hafıza oyunu: at ve gemi",
+          "text": "Hikâyedeki resimlerin eşlerini bulun.",
+          "assign": "Aynı anda iki kart çevirin ve eşleri bulun.",
+          "q": "Hangi resim Truva hikâyesiyle ilgilidir?",
+          "o0": "Bir deniz feneri",
+          "o1": "Bir yelkenli",
+          "o2": "Tahta at",
+          "sample": "Yolculukla ilgili altı eşten oluşan tamamlanmış bir hafıza oyunu."
+        }
+      },
+      "b": {
+        "intro": "Büyük öğrenciler yerleri araştırır, harita yapar, diyaloglar yazar ve çevrim içi birlikte hikâye anlatır.",
+        "o1": "Yerleri ve rotaları bulmak için harita kullanmak.",
+        "o2": "Birden fazla dilde kısa diyaloglar yazmak.",
+        "o3": "Dijital araçlarla hikâye anlatmak.",
+        "b1": {
+          "title": "Harita dedektifi",
+          "text": "Yolculuğun yerlerini boş bir haritada bulun.",
+          "assign": "Çanakkale Boğazı'nı ve Napoli Körfezi'ni boş bir haritada işaretleyin.",
+          "q": "Yunanistan ile Türkiye arasında hangi deniz bulunur?",
+          "o0": "Karadeniz",
+          "o1": "Kızıldeniz",
+          "o2": "Ege Denizi",
+          "sample": "İki işaretli yer ve rotayı gösteren noktalı bir çizgi içeren bir harita."
+        },
+        "b2": {
+          "title": "Dört dilli diyalog",
+          "text": "İki öğrenci arasında kısa bir selamlaşma diyaloğu yazın.",
+          "assign": "Bir Türk ve bir İtalyan öğrenci arasında dört satırlık bir diyalog yazın.",
+          "q": "Bunlardan hangisi İtalyanca bir selamlamadır?",
+          "o0": "Ciao",
+          "o1": "Merhaba",
+          "o2": "Hola",
+          "sample": "\"Ciao! – Merhaba! – Napoli'denim. – Çerkezköy'denim.\""
+        },
+        "b3": {
+          "title": "Hikâye zinciri",
+          "text": "Odysseus'un hikâyesini kişi başı bir cümleyle sürdürün.",
+          "assign": "Yolculuğun hikâyesine yeni bir cümle ekleyin.",
+          "q": "Odysseus Sirenleri güvenle nasıl dinledi?",
+          "o0": "Kendi kulaklarını balmumuyla tıkadı",
+          "o1": "Geminin direğine bağlandı",
+          "o2": "Gözlerini kapattı",
+          "sample": "Gemiyi Truva'dan Sirenlere götüren beş cümlelik bir zincir."
+        }
+      },
+      "c": {
+        "intro": "Son sınıf öğrencileri Truva Atı'nı planlar, yapar, canlandırır ve küçük arkadaşlarına rehberlik eder.",
+        "o1": "Basit bir model planlamak ve yapmak.",
+        "o2": "Hikâye panosu ve animasyon için dijital araçlar kullanmak.",
+        "o3": "Küçük öğrencilere akran öğretmeni olarak rehberlik etmek.",
+        "c1": {
+          "title": "Atı tasarla",
+          "text": "Geri dönüşüm malzemelerinden yapılabilecek bir at çizin.",
+          "assign": "Atın planını malzeme listesiyle birlikte çizin.",
+          "q": "Yapmaya başlamadan önce ne yapmalısınız?",
+          "o0": "Malzemeleri kesmek",
+          "o1": "Çizimle bir plan yapmak",
+          "o2": "Boyamak",
+          "sample": "Etiketli bir at çizimi ve kısa bir malzeme listesi."
+        },
+        "c2": {
+          "title": "Hikâye panosu kareleri",
+          "text": "Animasyonu bir resim dizisi olarak planlayın.",
+          "assign": "Atın hikâyesini anlatan altı kare çizin.",
+          "q": "Hikâye panosu nedir?",
+          "o0": "Bir tür tekne",
+          "o1": "Denizin haritası",
+          "o2": "Bir filmi planlayan çizim dizisi",
+          "sample": "Truva kapılarından tahta ata uzanan, numaralı altı kare."
+        },
+        "c3": {
+          "title": "Animasyon denemesi",
+          "text": "Basit fotoğraflarla kare kare hareketi deneyin.",
+          "assign": "Modeli her fotoğrafta biraz hareket ettirin ve fotoğrafları sırayla oynatın.",
+          "q": "Kare kare animasyon hareketi nasıl yaratır?",
+          "o0": "Biraz farklı birçok resmi hızla göstererek",
+          "o1": "Tek bir çok büyük resim çizerek",
+          "o2": "Harita kullanarak",
+          "sample": "Atın ileri doğru yuvarlandığı üç saniyelik bir deneme klibi."
+        }
+      },
+      "confirm": "İfade, proje ekibince doğrulanacak"
+    },
+    "gallery": {
+      "title": "Öğrenci galerisi ve dijital sergi",
+      "intro": "Resimlere temalarına göre göz atın, anahtar sözcükle arayın ve herhangi bir resmi büyük görmek için açın.",
+      "notice": "Buradaki tüm resimler bu prototip için hazırlanmış çizimlerdir. Öğrenci fotoğrafı ya da gerçek çalışma değildir.",
+      "filterLabel": "Kategoriye göre filtrele",
+      "searchPlaceholder": "Galeride ara",
+      "count": "{{total}} resimden {{n}} tanesi gösteriliyor",
+      "view": "Büyüt: {{title}}",
+      "imageOf": "Resim {{n}} / {{total}}",
+      "illustrationNote": "Prototip için çizim. Gerçek öğrenci çalışmaları bunun yerini alacak.",
+      "cat": {
+        "troy": "Truva ve antik tarih",
+        "ulysses": "Odysseus ve Yunan mitolojisi",
+        "sea": "Çanakkale Boğazı ve Akdeniz",
+        "naples": "Napoli ve Partenope",
+        "art": "Öğrenci eserleri",
+        "activities": "Proje etkinlikleri",
+        "digital": "Dijital yapımlar"
+      },
+      "i1": {
+        "title": "Truva surları",
+        "cap": "Ovanın üzerinde yükselen antik kent surlarının çizimi."
+      },
+      "i2": {
+        "title": "Tahta at",
+        "cap": "Ünlü at, kent kapılarının önünde bekliyor."
+      },
+      "i3": {
+        "title": "Odysseus'un gemisi",
+        "cap": "Eve uzun yolculuğunda bir yelkenli."
+      },
+      "i4": {
+        "title": "Sirenlerin şarkısı",
+        "cap": "Sirenlerin geçen denizcilere şarkı söylediği kayalar ve dalgalar."
+      },
+      "i5": {
+        "title": "Çanakkale Boğazı",
+        "cap": "İki kıyı arasındaki mavi sular; yolculuk burada başlar."
+      },
+      "i6": {
+        "title": "Akdeniz'i geçerken",
+        "cap": "Ufukta adaların göründüğü açık deniz."
+      },
+      "i7": {
+        "title": "Napoli Körfezi",
+        "cap": "Uzakta Vezüv Yanardağı'nın göründüğü bir koy."
+      },
+      "i8": {
+        "title": "Siren Partenope",
+        "cap": "Napoli'ye ilk adını veren efsanedeki siren."
+      },
+      "i9": {
+        "title": "Eser çerçevesi: deniz dalgaları",
+        "cap": "Öğrenci çizimlerinin nerede görüneceğini gösteren örnek bir çerçeve."
+      },
+      "i10": {
+        "title": "Mitoloji afişi taslağı",
+        "cap": "Kahramanlar hakkında öğrenci yapımı bir afiş için taslak yerleşim."
+      },
+      "i11": {
+        "title": "Etkinlik: harita günü",
+        "cap": "Haritalarla çalışan bir sınıfın çizimi."
+      },
+      "i12": {
+        "title": "Etkinlik: rota planlama",
+        "cap": "Yolculuğun rotasını planlayan öğrencilerin çizimi."
+      },
+      "i13": {
+        "title": "Dijital yapım: hikâye panosu",
+        "cap": "Truva Atı'nın dijital hikâye panosu için yer tutucu."
+      },
+      "i14": {
+        "title": "Dijital yapım: hikâye sayfası",
+        "cap": "Dijital hikâyenin bir sayfası için yer tutucu."
+      },
+      "realTitle": "Öğrenci çalışmaları",
+      "realEmptyHint": "Henüz yayımlanmış öğrenci çalışması yok. Aşağıdaki gösterim sergisi, ileride nasıl görüneceğini gösterir.",
+      "demoTitle": "Gösterim sergisi"
+    },
+    "showcaseDemo": {
+      "notice": "Gösterim amaçlı örnek projeler. Nihai sergi nasıl görünebilir, onu gösterir. Tamamlanmış öğrenci çalışması değildir.",
+      "filterLabel": "Projeleri filtrele",
+      "group": {
+        "digital": "Dijital",
+        "handmade": "El yapımı",
+        "story": "Hikâye anlatımı"
+      },
+      "planned": "Planlanan ürün",
+      "extra": "Ek örnek",
+      "open": "Önizlemeyi aç",
+      "position": "{{n}} / {{total}}",
+      "category": "Kategori",
+      "objectives": "Öğrenme hedefleri",
+      "example": "Örnek içerik",
+      "exampleOf": "Örnek {{n}} / {{total}}",
+      "nextExample": "Başka bir örnek göster",
+      "disclaimer": "DEMO İÇERİK: prototip için uydurulmuştur, gerçek bir öğrenci çalışması değildir.",
+      "s1": {
+        "title": "Etkileşimli Odysseus rota haritası",
+        "text": "Yolculuğu durak durak izleyin.",
+        "o1": "Yolculuğun ana yerlerini haritada bulmak.",
+        "o2": "Mitleri gerçek coğrafyayla ilişkilendirmek.",
+        "e1": "Truva üzerindeki bir işaret, bir bilgi ve bir çizim içeren kartı açar.",
+        "e2": "Noktalı bir çizgi Çanakkale Boğazı'ndan Napoli'ye rotayı gösterir."
+      },
+      "s2": {
+        "title": "Çok dilli sesli sözlük",
+        "text": "Anahtar sözcükleri dört dilde dinleyin.",
+        "o1": "Anahtar sözcükleri dört dilde söylemek.",
+        "o2": "Ortak bir sözcük dağarcığı oluşturmak.",
+        "e1": "\"Deniz\" sözcüğüne dokunun ve dinleyin: sea, mare, deniz, mar.",
+        "e2": "Dört dilli etiketiyle bir at resmi."
+      },
+      "s3": {
+        "title": "Truva Atı fiziksel modeli",
+        "text": "STEAM ekibinin elle yaptığı bir at.",
+        "o1": "Adım adım bir model planlayıp yapmak.",
+        "o2": "Takım olarak çalışıp görevleri paylaşmak.",
+        "e1": "Kullanılan geri dönüşüm malzemelerini sıralayan fotoğraf tarzı bir kart.",
+        "e2": "Dört kısa adımdan oluşan bir yapım günlüğü."
+      },
+      "s4": {
+        "title": "Partenope dijital çizgi romanı",
+        "text": "Efsane, öğrenci sanatıyla yeniden anlatılıyor.",
+        "o1": "Bir efsaneyi resim ve sözcüklerle yeniden anlatmak.",
+        "o2": "Sanatı kısa alt yazılarla birleştirmek.",
+        "e1": "Kare 1: Kayaların yanında bir siren şarkı söylüyor.",
+        "e2": "Kare 4: İlk evler kıyıda beliriyor."
+      },
+      "s5": {
+        "title": "Truva Atı animasyonu",
+        "text": "Öğrencilerin yaptığı kısa bir film.",
+        "o1": "Hikâye panosuyla bir hikâye planlamak.",
+        "o2": "Animasyon için basit dijital araçlar kullanmak.",
+        "e1": "Altı karelik bir hikâye panosu şeridi.",
+        "e2": "Atın kapılara doğru yuvarlandığı bir deneme klibi."
+      },
+      "s6": {
+        "title": "Son çok ortamlı e-kitap",
+        "text": "Tüm yolculuk tek bir ortak kitapta.",
+        "o1": "Projenin çalışmalarını toplayıp düzenlemek.",
+        "o2": "Sonuçları daha geniş bir kitleye sunmak.",
+        "e1": "Her aşama için bir bölüm içeren bir içindekiler sayfası.",
+        "e2": "Dört dilde bir çizim ve alt yazılar içeren bir sayfa."
+      },
+      "s7": {
+        "title": "Dijital Truva sergisi",
+        "text": "Antik Truva hakkında sanal bir müze salonu.",
+        "o1": "Tarihî bilgileri açıkça sunmak.",
+        "o2": "Resimleri ve kısa etiketleri seçip düzenlemek.",
+        "e1": "Salon 1: Truva surları ve üç nesne etiketi.",
+        "e2": "Salon 2: Tahta at hikâyesi, kısa panolarla."
+      },
+      "s8": {
+        "title": "Mitoloji afişleri",
+        "text": "Kahramanlar ve yaratıklar hakkında öğrencilerin tasarladığı afişler.",
+        "o1": "Bir miti görsel olarak özetlemek.",
+        "o2": "Okuyucuyu çekmek için renk ve yerleşimi kullanmak.",
+        "e1": "\"Odysseus ve Sirenler\" başlıklı, kısa alt yazılı bir afiş.",
+        "e2": "Üç deniz yaratığını karşılaştıran bir afiş."
+      },
+      "s9": {
+        "title": "Ortak proje zaman çizelgesi",
+        "text": "İki ülkenin birlikte oluşturduğu ortak bir zaman çizelgesi.",
+        "o1": "Olayları zaman içinde sıralamak.",
+        "o2": "Ortak bir dijital ürüne katkıda bulunmak.",
+        "e1": "Beş aşamalı ve her birinde bir öne çıkan an olan bir zaman çizelgesi.",
+        "e2": "İtalyan sınıfının Türk sınıfına not eklediği bir kart."
+      },
+      "s10": {
+        "title": "Napoli ve Partenope sunumu",
+        "text": "Kent ve efsanesi hakkında kısa bir sunum.",
+        "o1": "Bir yeri araştırıp sunmak.",
+        "o2": "Yabancı dilde konuşmak ya da yazmak.",
+        "e1": "Slayt 1: Napoli Körfezi'ne hoş geldiniz.",
+        "e2": "Slayt 4: Partenope efsanesi üç cümlede."
+      },
+      "s11": {
+        "title": "Odysseus yolculuğu sunumu",
+        "text": "Yolculuğu aşama aşama izleyen bir slayt sunumu.",
+        "o1": "Uzun bir hikâyeyi birkaç açık slaytta özetlemek.",
+        "o2": "Fikirleri bir izleyiciye sunmak.",
+        "e1": "Slayt 1: Yolculuk Çanakkale Boğazı'nda başlıyor.",
+        "e2": "Slayt 5: Sirenler ve gemi direği."
+      },
+      "phaseLabel": "İlgili aşama",
+      "demoLabel": "DEMO İÇERİK – ÖRNEK PROJE"
+    },
+    "goalsFull": {
+      "intro": "Tüm projeye yön veren on öğrenme hedefi. Pratikte nasıl görünebileceğini görmek için bir kartı açın.",
+      "inPractice": "Uygulamada (örnek açıklama)",
+      "h1": {
+        "title": "Avrupa kültürel mirası",
+        "text": "Avrupa'daki ortak hikâyeleri ve yerleri keşfetmek.",
+        "detail": "Öğrenciler Truva'nın, Çanakkale Boğazı'nın ve Napoli'nin birçok ülkeye ait bir mirasın parçası olduğunu karşılaştırır."
+      },
+      "h2": {
+        "title": "Antik tarih",
+        "text": "İnsanların çok eskiden nasıl yaşadığını anlamak.",
+        "detail": "Öğrenciler Truva'nın hikâyesini ve Yunan kolonilerini inceleyerek antik yerlerin sonraki tarihi nasıl şekillendirdiğini görür."
+      },
+      "h3": {
+        "title": "Yunan mitolojisi",
+        "text": "Kahramanlar, canavarlar ve tanrılarla tanışmak.",
+        "detail": "Öğrenciler Odysseia ve Partenope efsanesi gibi mitleri okur ve kendi sözcükleriyle yeniden anlatır."
+      },
+      "h4": {
+        "title": "Coğrafya",
+        "text": "Harita okumak ve bir rotayı izlemek.",
+        "detail": "Öğrenciler denizleri, boğazları ve kentleri bulur, Çanakkale Boğazı'ndan Napoli'ye yolculuğun izini sürer."
+      },
+      "h5": {
+        "title": "Dijital okuryazarlık",
+        "text": "Dijital araçları güvenli ve yaratıcı biçimde kullanmak.",
+        "detail": "Öğrenciler hikâye panoları, kayıtlar ve animasyonlar yapar; çalışmalarını çevrim içi sorumlulukla paylaşmayı öğrenir."
+      },
+      "h6": {
+        "title": "İş birliği",
+        "text": "Sınırların ötesinde tek bir takım olarak çalışmak.",
+        "detail": "Karma gruplar çizimleri, mesajları ve fikirleri değiş tokuş eder ve ortak ürünlerde birleştirir."
+      },
+      "h7": {
+        "title": "Yabancı dilde iletişim",
+        "text": "İngilizceyi ve ortak dilleri gerçek durumlarda kullanmak.",
+        "detail": "Öğrenciler basit cümlelerle selamlaşır, sorar, yanıtlar ve dört dilli bir sözcük dağarcığı oluşturur."
+      },
+      "h8": {
+        "title": "Yaratıcılık",
+        "text": "Hayal etmek, tasarlamak ve yapmak.",
+        "detail": "Öğrenciler çizim yapar, at modeli kurar, hikâyeler yazar ve öğrendiklerini sunmanın yollarını icat eder."
+      },
+      "h9": {
+        "title": "Eleştirel düşünme",
+        "text": "Soru sormak ve kaynakları karşılaştırmak.",
+        "detail": "Öğrenciler neyin efsane, neyin tarih olduğunu sorgular ve geçmişi nasıl bildiğimizi tartışır."
+      },
+      "h10": {
+        "title": "Kültürlerarası anlayış",
+        "text": "Farklılıklara saygı duymak ve onlardan keyif almak.",
+        "detail": "Öğrenciler birbirlerinin okullarını, geleneklerini ve dillerini tanır; ortak yönlerini keşfeder."
+      }
+    },
+    "about": {
+      "title": "Proje hakkında",
+      "subtitle": "Türkiye ve İtalya'daki öğrencileri birleştiren kültürel, coğrafi ve mitolojik bir yolculuk.",
+      "tabsLabel": "Proje hakkında bölümler",
+      "tab": {
+        "overview": "Genel bakış",
+        "goals": "Hedefler",
+        "groups": "Gruplar ve etkinlikler",
+        "team": "Ortaklar ve ekip"
+      },
+      "ov": {
+        "title": "Bu proje nedir?",
+        "p1": "\"Çanakkale Boğazı'ndan Napoli Körfezi'ne\", Türkiye ve İtalya'daki öğrencilerin Odysseus'un Truva'dan Napoli Körfezi'ne uzanan rotasını izleyerek mitlerde, coğrafyada ve tarihte birlikte yelken açtığı bir eTwinning projesidir.",
+        "p2": "Üç yaş grubundan yaklaşık elli öğrenci dört dilde çalışır: İngilizce, İtalyanca, Türkçe ve İspanyolca. Küçük çocuklar resim ve oyunla öğrenir, büyük öğrenciler araştırır ve yazar, son sınıflardan oluşan bir STEAM ekibi ise bir Truva Atı yapıp canlandırır.",
+        "p3": "Çalışma, Ocak'taki ilk buluşmadan Mayıs'taki final kutlamasına ve ortak çok ortamlı e-kitaba uzanan beş aşamada ilerler.",
+        "ctaJourney": "Yolculuğu keşfedin",
+        "ctaPhases": "Beş aşamayı görün"
+      },
+      "need": {
+        "title": "Proje ekibinden hâlâ beklenen bilgiler",
+        "intro": "Prototip, açıkça etiketlenmiş örnek içerik kullanır. Yayından önce şu bilgilerin gerçek projeden gelmesi gerekir:",
+        "n1": "İtalyan ortak okulun resmî adı",
+        "n2": "Sorumlu öğretmenlerin adları (yalnızca izinle)",
+        "n3": "Türkiye'deki ilkokulun resmî adı",
+        "n4": "Okul logoları ve fotoğrafları (izinle)",
+        "n5": "Yayın izni alınmış gerçek öğrenci çalışmaları",
+        "n6": "Projenin kesin tarihleri ve yılı"
+      }
+    },
+    "team": {
+      "title": "Ortak okullar ve ekip",
+      "intro": "Birlikte yelken açan okullar. Eksik bilgiler sağlanana kadar etiketli yer tutucular olarak görünür.",
+      "notice": "Logolar, öğretmen profilleri ve açıklamalar yer tutucu ve örnek metindir. Burada henüz resmî bilgi yoktur.",
+      "logo": "Logo yer tutucusu",
+      "logoShort": "Logo",
+      "teacher": "Öğretmen profili",
+      "teacherTbd": "Eklenecek",
+      "placeholderIt": "Ortak okul – İtalya",
+      "placeholderTr": "Ortak okul – Türkiye",
+      "country": {
+        "it": "İtalya",
+        "tr": "Türkiye"
+      },
+      "contribution": "Projeye katkısı",
+      "desc": {
+        "it-1": "Napoli'de, projeyi birlikte tasarlayan ve Partenope efsanesini ile Napoli Körfezi'ni yolculuğa taşıyan bir okul.",
+        "tr-1": "Çerkezköy'de, son sınıf öğrencilerinin STEAM ekibinde yer aldığı ve küçük öğrencilere rehberlik ettiği bir lise.",
+        "tr-2": "Çerkezköy'de, genç kâşiflerinin sözcükleri, hikâyeleri ve sanatı keşfettiği bir ilkokul."
+      },
+      "contrib": {
+        "it-1": {
+          "c1": "Partenope efsanesini ve yerel hikâyeleri paylaşır.",
+          "c2": "Etkinlikleri ve materyalleri birlikte tasarlar.",
+          "c3": "Çizimler ve rol oyunu fikirleriyle katkı verir."
+        },
+        "tr-1": {
+          "c1": "Truva Atı modelini ve hikâye panosunu yapar.",
+          "c2": "Dijital animasyonu hazırlar.",
+          "c3": "Küçük öğrencilere akran öğretmeni olarak rehberlik eder."
+        },
+        "tr-2": {
+          "c1": "Resimli sözlükler ve kartpostallar hazırlar.",
+          "c2": "Çok dilli hafıza oyunları oynar.",
+          "c3": "Çizimleri ortak sınıfla paylaşır."
+        }
+      }
+    },
+    "milestones": {
+      "label": "Gösterim amaçlı hedef",
+      "m1": "Ocak – Projenin tanıtımı ve hazırlık",
+      "m2": "Şubat – Truva'yı ve Çanakkale Boğazı'nı keşfetmek",
+      "m3": "Mart – Odysseus'u ve Akdeniz'i keşfetmek",
+      "m4": "Nisan – Napoli'yi ve Partenope'yi keşfetmek",
+      "m5": "Mayıs – Final ürünleri, sunumlar ve proje değerlendirmesi"
+    },
+    "quizUi": {
+      "teaserTitle": "Bilginizi sınayın ve liderlik tablosuna katılın",
+      "teaserText": "Truva, Odysseus, mitler, Akdeniz ve Napoli hakkında; düzeyler, kategoriler ve isteğe bağlı süreyle karışık sorulardan oluşan bir sınav.",
+      "teaserCta": "Sınava başla",
+      "intro": "Neyi çalışmak istediğinizi seçin. Her turda sorular karışır, bu yüzden her deneme farklıdır.",
+      "categoryLabel": "Kategori",
+      "allCategories": "Tüm kategoriler",
+      "difficultyLabel": "Zorluk",
+      "allLevels": "Tüm düzeyler",
+      "countLabel": "Soru sayısı",
+      "timedLabel": "Süreli meydan okuma (soru başına {{s}} saniye)",
+      "start": "Sınava başla",
+      "poolInfo": "Seçiminize uyan {{n}} soru var",
+      "notEnough": "Bu seçime uyan soru yok. Başka bir kategori ya da düzey deneyin.",
+      "cat": {
+        "history": "Tarih",
+        "mythology": "Mitoloji",
+        "geography": "Coğrafya",
+        "culture": "Kültür",
+        "project": "Proje bilgisi",
+        "discoveries": "Eğitici keşifler"
+      },
+      "level": {
+        "beginner": "Başlangıç",
+        "intermediate": "Orta",
+        "advanced": "İleri"
+      },
+      "type": {
+        "mc": "Çoktan seçmeli",
+        "tf": "Doğru ya da yanlış",
+        "image": "Resimli soru"
+      },
+      "true": "Doğru",
+      "false": "Yanlış",
+      "imageAlt": "Bu soru için çizim",
+      "questionOf": "{{n}}. soru / {{total}}",
+      "score": "Puan: {{score}}",
+      "progress": "Sınav ilerlemesi",
+      "streak": "Üst üste {{n}}!",
+      "timeLeft": "{{s}} sn kaldı",
+      "timeUp": "Süre doldu. Doğru yanıt aşağıda gösteriliyor.",
+      "correct": "Doğru!",
+      "wrong": "Tam değil.",
+      "answerWas": "Doğru yanıt: {{answer}}",
+      "next": "Sonraki soru",
+      "seeResults": "Sonucumu gör",
+      "quit": "Durdur ve geri dön",
+      "cheerOk": [
+        "Aferin!",
+        "Harika yanıt!",
+        "Rotayı biliyorsun!",
+        "Mükemmel!"
+      ],
+      "cheerNo": [
+        "İyi deneme, artık biliyorsun!",
+        "Keşfetmeye devam et, öğreniyorsun.",
+        "Her yolculukta birkaç dalga olur."
+      ],
+      "half": "Yolun yarısındayız. Yelken açmaya devam!",
+      "resultTitle": "Sonucunuz",
+      "scoreLine": "{{total}} sorudan {{correct}} doğru",
+      "accuracy": "Doğruluk",
+      "correctLabel": "Doğru",
+      "incorrectLabel": "Yanlış",
+      "totalLabel": "Soru",
+      "completed": "Sınav tamamlandı",
+      "byCategory": "Kategoriye göre başarı",
+      "personalBest": "Kişisel rekor: %{{p}}",
+      "newBest": "Yeni kişisel rekor!",
+      "previous": "Bu cihazdaki önceki denemeler",
+      "noPrevious": "Bu cihazdaki ilk denemeniz.",
+      "tier": {
+        "top": "Mükemmel! Gerçek bir Akdeniz kaptanısınız.",
+        "mid": "Aferin! Rotayı iyi biliyorsunuz. Son yanıtları bulmak için yeniden deneyin.",
+        "low": "İyi bir başlangıç! Yolculuk aşamalarını ve kütüphaneyi okuyun, sonra yeniden deneyin."
+      },
+      "restart": "Yeniden oyna",
+      "changeSettings": "Ayarları değiştir",
+      "submitTitle": "Sonucunuzu liderlik tablosuna ekleyin",
+      "nickname": "Takma ad",
+      "nicknameHint": "Uydurma bir takma ad kullanın. Gerçek adınızı, okulunuzu ya da kişisel bilgilerinizi asla yazmayın.",
+      "nicknameInvalid": "3 ile 20 arasında harf, rakam, boşluk ya da tire kullanın.",
+      "submit": "Sonucumu gönder",
+      "submitted": "Sonuç {{mode}} tabloya eklendi.",
+      "submitError": "Sonuç gönderilemedi. Bunun yerine bu cihaza kaydedildi.",
+      "lbLive": "çevrim içi",
+      "lbLocal": "yerel gösterim",
+      "statEasy": "Genellikle doğru yanıtlanır",
+      "statHard": "Çoğu zaman zorlayıcı",
+      "statNone": "Henüz yeterli yanıt yok",
+      "statScope": "{{n}} yanıta göre ({{scope}})",
+      "scopeLive": "tüm oyuncular",
+      "scopeLocal": "bu cihaz",
+      "bank": {
+        "q7": {
+          "q": "Truva, günümüz Türkiye'sinde bulunan gerçek bir arkeolojik alandır.",
+          "e": "Truva kalıntıları Çanakkale yakınındadır ve UNESCO Dünya Mirası alanıdır."
+        },
+        "q8": {
+          "q": "Arkeologlar Truva'da kaç ana yerleşim tabakası belirledi?",
+          "o0": "Üç",
+          "o1": "Dokuz",
+          "o2": "Yirmi",
+          "e": "Binlerce yıl boyunca üst üste kurulmuş dokuz ana tabaka belirlenmiştir."
+        },
+        "q9": {
+          "q": "MÖ 480'de Hellespontos'un üzerine gemilerden köprü yaptıran Pers kralı kimdir?",
+          "o0": "Kserkses",
+          "o1": "İskender",
+          "o2": "Perikles",
+          "e": "Kserkses, Hellespontos'u (bugünkü Çanakkale Boğazı) gemilerden yapılmış bir köprüyle geçti."
+        },
+        "q10": {
+          "q": "Vezüv Yanardağı MS 79'da patladı ve Pompeii ile Herculaneum'u gömdü.",
+          "e": "MS 79 patlaması iki Roma kentini de kül ve volkanik malzemenin altına gömdü."
+        },
+        "q11": {
+          "q": "Hikâyede Truva Atı'nın içi saklanmış Yunan askerleriyle doluydu.",
+          "e": "Yunan savaşçılar tahta atın içine saklandı, gece Truva'nın kapılarını açtı."
+        },
+        "q12": {
+          "q": "Odysseus Odysseia'da tek gözlü hangi devle karşılaştı?",
+          "o0": "Polyphemos",
+          "o1": "Skylla",
+          "o2": "Kirke",
+          "e": "Polyphemos tek gözlü bir devdi, bir Kiklop'tu; Odysseus'u ve arkadaşlarını mağarasına hapsetti."
+        },
+        "q13": {
+          "q": "Odysseus Sirenlerin şarkısını tehlikesiz nasıl dinledi?",
+          "o0": "Kendi kulaklarını balmumuyla tıkadı",
+          "o1": "Geminin direğine bağlandı",
+          "o2": "Gözlerini kapattı",
+          "e": "Kendini direğe bağlattı; mürettebat ise kulaklarını balmumuyla tıkadı."
+        },
+        "q14": {
+          "q": "Bu resim hangi yeri çağrıştırıyor?",
+          "o0": "Napoli Körfezi",
+          "o1": "Çanakkale Boğazı",
+          "o2": "Antik Truva",
+          "e": "Uzakta Vezüv'ün göründüğü bir koy, Napoli Körfezi'nin tipik manzarasıdır."
+        },
+        "q15": {
+          "q": "Sicilya ile İtalya anakarası arasında hangi boğaz bulunur?",
+          "o0": "Messina Boğazı",
+          "o1": "Çanakkale Boğazı",
+          "o2": "İstanbul Boğazı",
+          "e": "Messina Boğazı Sicilya'yı Calabria'dan ayırır."
+        },
+        "q16": {
+          "q": "Yunanistan ile Türkiye arasında hangi deniz bulunur?",
+          "o0": "Ege Denizi",
+          "o1": "Karadeniz",
+          "o2": "Kızıldeniz",
+          "e": "Ege Denizi, Yunanistan anakarası ile Anadolu kıyısı arasında yer alır."
+        },
+        "q17": {
+          "q": "Çanakkale Boğazı, Karadeniz'i doğrudan Ege Denizi'ne bağlar.",
+          "e": "Yanlış. Çanakkale Boğazı Ege Denizi'ni Marmara Denizi'ne bağlar; İstanbul Boğazı ise Karadeniz'e açılır."
+        },
+        "q18": {
+          "q": "Bir sirenin adından dolayı başlangıçta Parthenope diye anılan kent hangisidir?",
+          "o0": "Napoli",
+          "o1": "Atina",
+          "o2": "İstanbul",
+          "e": "Efsaneye göre Napoli'nin ilk yerleşimi siren Partenope'nin adını aldı."
+        },
+        "q19": {
+          "q": "Bu surlar hangi antik kenti çağrıştırıyor?",
+          "o0": "Truva",
+          "o1": "Napoli",
+          "o2": "Atina",
+          "e": "Bir ovanın üzerindeki surlar, Truva'nın ve uzun kuşatmasının klasik imgesidir."
+        },
+        "q20": {
+          "q": "Napolililer bazen siren Partenope'ye atfen şiirsel biçimde \"partenopei\" diye anılır.",
+          "e": "\"Partenopeo\" sözcüğü Partenope efsanesini hatırlatır."
+        },
+        "q21": {
+          "q": "Yunanlılar güney İtalya'daki kolonilerine ne ad verdi?",
+          "o0": "Magna Graecia",
+          "o1": "Küçük Asya",
+          "o2": "Hellespontos",
+          "e": "Magna Graecia, \"Büyük Yunanistan\" anlamına gelir."
+        },
+        "q22": {
+          "q": "eTwinning projemiz hangi iki ülkeyi birbirine bağlıyor?",
+          "o0": "Türkiye ve İtalya",
+          "o1": "İspanya ve Yunanistan",
+          "o2": "Fransa ve Mısır",
+          "e": "Projede Türkiye ve İtalya'daki öğrenciler birlikte çalışıyor."
+        },
+        "q23": {
+          "q": "Proje hangi dört dili kullanıyor?",
+          "o0": "İngilizce, İtalyanca, Türkçe ve İspanyolca",
+          "o1": "İngilizce, Fransızca, Almanca ve Yunanca",
+          "o2": "İtalyanca, Latince, Arapça ve Rusça",
+          "e": "Site İngilizce, İtalyanca, Türkçe ve İspanyolca olarak çalışır."
+        },
+        "q24": {
+          "q": "STEAM ekibi ne yapacak?",
+          "o0": "Bir Truva Atı modeli",
+          "o1": "Bir piramit",
+          "o2": "Bir deniz feneri",
+          "e": "Yaratıcı STEAM ekibi fiziksel Truva Atı modelini yapar."
+        },
+        "q25": {
+          "q": "Proje beş aşamadan oluşur.",
+          "e": "Coğrafya ve mitolojiden final kutlamasına ve e-kitaba uzanan beş aşama vardır."
+        },
+        "q26": {
+          "q": "Projenin son ürünü nedir?",
+          "o0": "Çok ortamlı bir e-kitap",
+          "o1": "Basılı bir gazete",
+          "o2": "Bir kutu oyunu",
+          "e": "Tüm yolculuk son çok ortamlı e-kitapta toplanır."
+        },
+        "q27": {
+          "q": "İtalyancada \"mare\" ne demektir?",
+          "o0": "Deniz",
+          "o1": "At",
+          "o2": "Gemi",
+          "e": "Mare, denizdir. Türkçesi deniz, İspanyolcası mar'dır."
+        },
+        "q28": {
+          "q": "\"Gemi\" sözcüğünün Türkçesi nedir?",
+          "o0": "Gemi",
+          "o1": "Deniz",
+          "o2": "At",
+          "e": "Gemi, geminin kendisidir. Deniz denizdir, at ise attır."
+        },
+        "q29": {
+          "q": "Hangi İspanyolca sözcük \"at\" demektir?",
+          "o0": "Caballo",
+          "o1": "Barco",
+          "o2": "Mar",
+          "e": "Caballo attır, barco gemidir, mar denizdir."
+        },
+        "q30": {
+          "q": "Hikâye panosu, bir animasyonu ya da filmi planlayan çizim dizisidir.",
+          "e": "Hikâye panosu, bir hikâyeyi canlandırılmadan önce kare kare gösterir."
+        },
+        "q31": {
+          "q": "Odysseia geleneksel olarak kime atfedilir?",
+          "o0": "Homeros",
+          "o1": "Vergilius",
+          "o2": "Herodotos",
+          "e": "Gelenek Odysseia'yı Homeros'a atfeder; Vergilius Latince Aeneis'i yazmıştır."
+        },
+        "q1": {
+          "q": "Ege Denizi'ni Marmara Denizi'ne hangi boğaz bağlar?",
+          "o0": "Çanakkale Boğazı",
+          "o1": "İstanbul Boğazı",
+          "o2": "Messina Boğazı",
+          "e": "Antik çağda Hellespontos denen Çanakkale Boğazı, yolculuğumuzun başladığı boğazdır."
+        },
+        "q2": {
+          "q": "Tahta atı kimin düşündüğü anlatılır?",
+          "o0": "Akhilleus",
+          "o1": "Odysseus",
+          "o2": "Hektor",
+          "e": "Hikâyede kurnaz Odysseus tahta atı tasarlar."
+        },
+        "q3": {
+          "q": "Eve dönüşün on yıllık yolculuğunu hangi antik destan anlatır?",
+          "o0": "İlyada",
+          "o1": "Aeneis",
+          "o2": "Odysseia",
+          "e": "Odysseia, Odysseus'u İthaka'ya uzun dönüş yolunda izler."
+        },
+        "q4": {
+          "q": "Napoli efsanesinde Partenope kimdir?",
+          "o0": "Bir siren",
+          "o1": "Bir Kiklop",
+          "o2": "Bir centaur",
+          "e": "Partenope, adı Napoli'nin kökenine bağlanan bir sirendir."
+        },
+        "q5": {
+          "q": "Napoli Körfezi'ne hangi yanardağ bakar?",
+          "o0": "Etna",
+          "o1": "Stromboli",
+          "o2": "Vezüv",
+          "e": "Vezüv, Napoli Körfezi'nin üzerinde yükselir."
+        },
+        "q6": {
+          "q": "Yunanca \"Neapolis\" adı ne anlama gelir?",
+          "o0": "Altın koy",
+          "o1": "Yeni kent",
+          "o2": "Güvenli liman",
+          "e": "Neapolis, Yunancada \"yeni\" ve \"kent\" sözcüklerinin birleşimidir."
+        }
+      },
+      "title": "Yolculuk sınavı",
+      "pageIntro": "Truva, Odysseus, mitler, Akdeniz ve Napoli hakkında bildiklerinizi sınayın. Sorular her denemede karıştırılır."
+    },
+    "leaderboard": {
+      "title": "Liderlik tablosu",
+      "subtitle": "Oyuncular doğruluğa göre sıralanır: doğru yanıtlar bölü yanıtlanan sorular.",
+      "modeLive": "CANLI ÇEVRİM İÇİ LİDERLİK TABLOSU",
+      "modeLocal": "YEREL GÖSTERİM LİDERLİK TABLOSU",
+      "noteLive": "Ortak çevrim içi veri tabanına bağlı. Sonuçlar, gönderen tüm oyunculardan gelir.",
+      "noteLocal": "Sonuçlar yalnızca bu tarayıcıda saklanır. Diğer ziyaretçiler, bilgisayarlar ya da okullar bunları göremez. Çevrim içi bir arka uç bağlanmamıştır.",
+      "connecting": "Bağlanıyor…",
+      "fallback": "Çevrim içi hizmete ulaşılamadı, bu yüzden yerel gösterim tablosu gösteriliyor.",
+      "rank": "Sıra",
+      "nickname": "Takma ad",
+      "accuracy": "Doğruluk",
+      "correct": "Doğru",
+      "quizzes": "Sınav",
+      "answered": "Yanıtlanan",
+      "updated": "Son sonuç",
+      "empty": "Henüz sonuç yok",
+      "emptyHint": "Bir sınavı bitirin ve tabloyu başlatmak için sonucunuzu gönderin.",
+      "refresh": "Yenile",
+      "rules": "Doğruluğa göre sıralanır. Eşitlikte: önce daha çok yanıtlanan soru, sonra en yeni sonuç.",
+      "you": "sen",
+      "category": "En iyi kategori",
+      "privacy": "Yalnızca anonim takma adlar gösterilir. Gerçek ad kullanmayın."
+    },
+    "library": {
+      "title": "Dijital kütüphane",
+      "intro": "Truva, Odysseus, Akdeniz ve Napoli hakkında kısa, okunaklı öğrenme kaynakları. Bir kartı açarak bu sayfada okuyabilirsiniz.",
+      "notice": "Bu eğitici metinler prototip için yazılmıştır ve resmî proje belgeleri değildir. İndirilebilir dosyalar, yalnızca öğretmenler gerçek dosya yüklediğinde aşağıda görünür.",
+      "searchPlaceholder": "Kaynaklarda ara",
+      "catLabel": "Kategori",
+      "typeLabel": "Tür",
+      "levelLabel": "Düzey",
+      "count": "{{total}} kaynaktan {{n}} tanesi gösteriliyor",
+      "preview": "Önizlemeyi oku",
+      "languages": "Diller",
+      "level": "Düzey",
+      "cat": {
+        "history": "Tarih",
+        "mythology": "Mitoloji",
+        "geography": "Coğrafya",
+        "classroom": "Sınıf"
+      },
+      "type": {
+        "guide": "Rehber",
+        "worksheet": "Çalışma kâğıdı",
+        "activity": "Etkinlik kâğıdı",
+        "glossary": "Sözlük",
+        "story": "Hikâye"
+      },
+      "levels": {
+        "beginner": "Başlangıç",
+        "intermediate": "Orta",
+        "advanced": "İleri"
+      },
+      "tag": {
+        "history": "Tarih",
+        "myth": "Mit ve efsane",
+        "practical": "Sınıfta"
+      },
+      "tagNote": {
+        "history": "Tarihî ve arkeolojik bilgiye dayanır.",
+        "myth": "Gelenekten bir hikâye; olayların kaydı değildir.",
+        "practical": "Uygulamalı bir sınıf fikri."
+      },
+      "objectives": "Öğrenme hedefleri",
+      "facts": "Önemli bilgiler",
+      "uploaded": "Projeden yüklenen dosyalar",
+      "uploadedHint": "Öğretmenlerin ve öğrencilerin yayımladığı gerçek belgeler, hikâyeler ve ses kayıtları burada görünür.",
+      "glossaryHead": "Sözcük",
+      "r1": {
+        "title": "Odysseus'a giriş",
+        "text": "Odysseia'nın kurnaz kahramanıyla ve eve uzun yolculuğuyla tanışın.",
+        "h1": "Odysseus kimdir?",
+        "b1": "Ulysses, Yunan geleneğinde İthaka kralı olan Odysseus'un Latince adıdır. Hikâyelerde Truva'da savaşır, sonra eve dönmek için on yıl yelken açar; yolda devlerle, büyücülerle ve şarkı söyleyen Sirenlerle karşılaşır.",
+        "h2": "İnsanlar hikâyesini neden hâlâ anlatıyor?",
+        "b2": "Odysseia, geleneksel olarak Homeros'a atfedilen, Avrupa edebiyatının en eski ve en sevilen şiirlerinden biridir. Kahramanı cesurdur ama her şeyden önce yaratıcıdır; okurlar yaklaşık üç bin yıldır onun kurnazlığından keyif alıyor.",
+        "f1": "Odysseia 24 bölümden oluşur.",
+        "f2": "Romalılar kahramana Ulysses adını verdi.",
+        "o1": "Odysseus'un üç macerasını sırayla anlatmak.",
+        "o2": "Neden kurnaz sayıldığını açıklamak."
+      },
+      "r2": {
+        "title": "Truva Savaşı",
+        "text": "Tarih, şiir ve efsane arasında Truva kuşatması.",
+        "h1": "Tarih ve arkeoloji bize ne söylüyor",
+        "b1": "Truva, Çanakkale Boğazı'nın girişine yakın gerçek bir kentti. Arkeologlar kentin birçok kez yıkılıp yeniden kurulduğunu buldu. Şiirlerdeki gibi büyük bir savaşın gerçekten olup olmadığı hâlâ araştırmacılar arasında tartışılıyor.",
+        "h2": "Efsane",
+        "b2": "Şiirlerde Yunanlılar Truva'yı on yıl kuşatır. Sonunda kapıların önüne devasa bir tahta at bırakırlar. Saklanan askerler gece dışarı çıkar, kapıları açar ve kent düşer.",
+        "f1": "Tahta at İlyada'da anlatılmaz.",
+        "f2": "Savaş, olası olaylardan çok sonra yazılmış şiirlerde anlatılır.",
+        "o1": "Bildiklerimizi efsanenin söylediklerinden ayırmak.",
+        "o2": "Tahta at hikâyesini kendi sözcüklerinizle anlatmak."
+      },
+      "r3": {
+        "title": "Antik Truva",
+        "text": "Kendi kalıntılarının altına tabaka tabaka gömülmüş bir kent.",
+        "h1": "Defalarca yeniden kurulan bir kent",
+        "b1": "Truva'da yeni yerleşimler eskilerin üzerine kuruldu ve tepe zamanla yükseldi. Arkeologlar Erken Tunç Çağı'ndan Roma dönemine uzanan dokuz ana tabaka belirler.",
+        "h2": "Bugünkü Truva",
+        "b2": "Çanakkale yakınındaki alan 1998'den beri UNESCO Dünya Mirası'dır. Ziyaretçiler antik surların yanında yürüyebilir ve büyük, modern bir tahta atı görebilir.",
+        "f1": "Dokuz ana tabaka bulunmuştur.",
+        "f2": "Kazılar 1870'lerde başladı.",
+        "o1": "Bir kalıntı tepesinin tabaka tabaka nasıl büyüdüğünü açıklamak.",
+        "o2": "Truva'yı Türkiye haritasında bulmak."
+      },
+      "r4": {
+        "title": "Çanakkale Boğazı",
+        "text": "Yolculuğumuzun başladığı dar boğaz.",
+        "h1": "Coğrafya ve tarih",
+        "b1": "Çanakkale Boğazı, Ege Denizi'ni Marmara Denizi'ne bağlayan yaklaşık 61 km uzunluğunda bir boğazdır. Avrupa'yı Asya'dan ayırır. Antik yazarlar ona Hellespontos derdi; ordular, tüccarlar ve denizciler binlerce yıldır buradan geçer.",
+        "h2": "Boğazın efsaneleri",
+        "b2": "Bir mite göre Helle adlı bir kız altın bir koçtan suya düştü ve boğaza adını verdi. Bir başkası, Hero'ya kavuşmak için her gece yüzerek karşıya geçen Leandros'u anlatır.",
+        "f1": "Genişliği yaklaşık 1,2 ile 6 km arasındadır.",
+        "f2": "Hellespontos, \"Helle'nin Denizi\" demektir.",
+        "o1": "Boğazın bağladığı iki denizi söylemek.",
+        "o2": "Adıyla ilgili bir efsaneyi anlatmak."
+      },
+      "r5": {
+        "title": "Yunan mitolojisinde kim kim?",
+        "text": "Kahramanlar, canavarlar ve deniz yaratıklarından oluşan küçük bir sözlük.",
+        "h1": "Kahramanlar ve yardımcılar",
+        "b1": "Odysseus kurnaz kahramandır. Penelope onu İthaka'da bekler. Bilgelik tanrıçası Athena birçok hikâyede ona yardım eder. Deniz tanrısı Poseidon yolculuğunu zorlaştırır.",
+        "h2": "Canavarlar ve büyülü varlıklar",
+        "b2": "Polyphemos tek gözlü bir devdir. Kirke bir büyücüdür. Skylla ile Kharybdis deniz tehlikeleridir. Sirenler, denizcileri kayalara çeken şarkılar söyler.",
+        "f1": "Poseidon deniz tanrısıydı.",
+        "f2": "Sirenler ilk başta kuş bedenli hayal edildi.",
+        "o1": "Beş karakteri hikâyeleriyle eşleştirmek.",
+        "o2": "Hangi karakterlerin yardım ettiğini, hangilerinin dert çıkardığını söylemek."
+      },
+      "r6": {
+        "title": "Akdeniz",
+        "text": "Odysseus'un rotası boyunca denizler, boğazlar ve kıyılar.",
+        "h1": "Kıtalar arasında bir deniz",
+        "b1": "Akdeniz; Avrupa, Afrika ve Asya arasında uzanır. Rotamız Napoli Körfezi'ne varmadan önce Ege Denizi'nden, açık Akdeniz'den, Messina Boğazı'ndan ve Tiren Denizi'nden geçer.",
+        "h2": "Bağlantılar denizi",
+        "b2": "Binlerce yıl boyunca gemiler kıyıları arasında mal, dil ve fikir taşıdı. Yunan yerleşimciler güney İtalya'da kentler kurdu; bu bölge sonradan Magna Graecia diye anıldı.",
+        "f1": "Magna Graecia, \"Büyük Yunanistan\" demektir.",
+        "f2": "Messina Boğazı en dar yerinde yalnızca yaklaşık 3 km genişliğindedir.",
+        "o1": "Rotadaki dört deniz ya da boğazı söylemek.",
+        "o2": "Denizin insanları neden birbirine bağladığını açıklamak."
+      },
+      "r7": {
+        "title": "Napoli ve kültür tarihi",
+        "text": "Yunan yerleşimcilerin kurduğu, birçok halkın biçimlendirdiği bir kent.",
+        "h1": "Yunan kolonisinden modern kente",
+        "b1": "Yunan yerleşimciler burada daha sonra Neapolis, yani \"yeni kent\" denen bir kent kurdu. Romalılar, Normanlar, İspanyol yöneticiler ve daha birçoğu Napoli'de iz bıraktı; bu yüzden kent tarih katmanlarıyla doludur.",
+        "h2": "Yaşayan kültür",
+        "b2": "Napoli müziği, tiyatrosu, mutfağı ve canlı sokaklarıyla tanınır. Kentin yakınında Vezüv MS 79'da patlayıp Pompeii ve Herculaneum'u gömdü; ikisini de bugün hâlâ gezebiliriz.",
+        "f1": "Neapolis, Yunancada \"yeni kent\" demektir.",
+        "f2": "Pompeii MS 79'da gömüldü.",
+        "o1": "Napoli adının kökenini açıklamak.",
+        "o2": "Kentteki geçmişin iki izini söylemek."
+      },
+      "r8": {
+        "title": "Partenope efsanesi",
+        "text": "Napoli'ye ilk adını veren siren.",
+        "h1": "Efsane",
+        "b1": "Partenope, şarkısıyla Odysseus'u büyüleyemeyen bir sirendi. Efsaneye göre kendini denize attı ve cesedi Megaride adacığına vurdu. Oradaki ilk yerleşim onun anısına Parthenope adını aldı.",
+        "h2": "Efsaneden kent kimliğine",
+        "b2": "Megaride bugün Castel dell'Ovo'nun bulunduğu yerdir. Efsane tarih değildir ama Napolililerin kentlerinin hikâyesini anlatmasına yardımcı olur; onlara bazen \"partenopei\" denir.",
+        "f1": "Castel dell'Ovo, Megaride üzerinde yükselir.",
+        "f2": "Erken Yunan sanatında Sirenler kuş bedenliydi.",
+        "o1": "Efsaneyi dört cümleyle yeniden anlatmak.",
+        "o2": "Kentlerin efsaneleri neden yaşattığını açıklamak."
+      },
+      "r9": {
+        "title": "Tarihî haritaları okumak",
+        "text": "Eski bir haritayı okuma ve bugünkü haritayla karşılaştırma.",
+        "h1": "Eski haritalar neyi gösterir",
+        "b1": "Eski haritalar çoğu zaman dünyayı harita yapımcılarının anladığı biçimde gösterir. Kıyılar ve kentler beklenmedik yerlerde olabilir, okyanuslar deniz canavarlarıyla süslenebilir. Bize kendi dönemlerinin bilgisini ve hayal gücünü anlatırlar.",
+        "h2": "Sınıfta deneyin",
+        "b2": "Akdeniz'in eski bir haritasını modern bir haritayla karşılaştırın. Çanakkale Boğazı'nı, Truva'yı, Messina'yı ve Napoli'yi ikisinde de bulun; bir farkı ve bir benzerliği not edin.",
+        "f1": "Eski haritalar bilgiyle hayal gücünü karıştırır.",
+        "f2": "Eski haritalarda kuzey her zaman yukarıda değildir.",
+        "o1": "Üç yeri eski ve modern haritada bulmak.",
+        "o2": "İki haritanın iki farkını anlatmak."
+      },
+      "r10": {
+        "title": "Proje çalışma kâğıtları ve etkinlik kâğıtları",
+        "text": "Çalışma kâğıdı fikirleri: yolculuk günlüğü, siren çizimi ve at planı.",
+        "h1": "Yolculuk günlüğüm",
+        "b1": "Yolculuğun her aşaması için yerin adını, öğrendiğiniz bir bilgiyi ve hâlâ merak ettiğiniz bir soruyu yazın. Sonunda en sevdiğiniz aşamayı seçin ve nedenini açıklayın.",
+        "h2": "Çizin ve planlayın",
+        "b2": "Kısa bir alt yazıyla bir siren çizin ya da bir at modeli planlayın: yandan çizin, malzemeleri sıralayın, işleri paylaşın. Makas ve yapıştırıcı için bir yetişkinden yardım isteyin.",
+        "f1": "Çalışma kâğıtları üç öğrenci grubu için de uygundur.",
+        "f2": "Kısa alt yazılar iki dilde yazılabilir.",
+        "o1": "İki aşama için yolculuk günlüğü doldurmak.",
+        "o2": "Yapmadan önce bir model planlamak."
+      },
+      "r11": {
+        "title": "Sözcük dağarcığı: dört dilli mini sözlük",
+        "text": "Yolculuğun günlük sözcükleri; İngilizce, İtalyanca, Türkçe ve İspanyolca.",
+        "h1": "Sözlük nasıl kullanılır",
+        "b1": "Her sözcüğü bir arkadaşınızla yüksek sesle söyleyin, sonra kartpostalda, diyalogda ya da hafıza oyununda kullanın. Hangi sözcüklerin diller arasında benzediğine dikkat edin.",
+        "h2": "Listeyi genişletin",
+        "b2": "Listeye kendi seçtiğiniz iki sözcük ekleyin ve ortak sınıfa nasıl söylendiğini sorun. Hangi sözcüğü söylemek en zor?",
+        "f1": "Projede dört dil kullanılır.",
+        "f2": "Benzer sözcükler daha hızlı öğrenmemize yardım eder.",
+        "o1": "On sözcüğü iki dilde söylemek.",
+        "o2": "Dört dilli alt yazılı bir kartpostal hazırlamak."
+      },
+      "r12": {
+        "title": "Dijital hikâye anlatımı ve sunum materyalleri",
+        "text": "Hikâye panosu, çizgi roman ya da kısa bir sunum planlayın.",
+        "h1": "Yapmadan önce planlayın",
+        "b1": "Bir hikâye panosuyla başlayın: her biri bir çizim ve kısa bir cümle içeren altı kare. Dijital bir araç kullanmadan önce başlangıcı, ortayı ve sonu belirleyin.",
+        "h2": "Güvenle sunun",
+        "b2": "Her slayda tek bir fikir koyun, büyük resimler ve kısa cümleler kullanın, yüksek sesle prova yapın. Kaynaklarınızı belirtin ve yalnızca öğretmenlerinizin onayladığı çalışmaları paylaşın.",
+        "f1": "Hikâye panosu bir hikâyeyi kare kare planlar.",
+        "f2": "Slayt başına tek fikir daha kolay izlenir.",
+        "o1": "Altı karelik bir hikâye panosu hazırlamak.",
+        "o2": "İki dakikada sunmak."
+      }
+    }
+  },
+  "theme": {
+    "cordLabel": "Açık ve koyu tema arasında geçiş yapmak için ipi çekin",
+    "hintToDark": "Işığı söndürmek için çekin (koyu tema)",
+    "hintToLight": "Işığı yakmak için çekin (açık tema)",
+    "switchToDark": "Koyu tema",
+    "switchToLight": "Açık tema",
+    "announceDark": "Koyu tema açıldı",
+    "announceLight": "Açık tema açıldı"
   }
 }

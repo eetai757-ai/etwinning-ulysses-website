@@ -1,47 +1,81 @@
-import type { icons } from '@/lib/icons'
+import type { LucideIcon } from 'lucide-react'
 
-export type IconName = keyof typeof icons
-export type LangCode = 'en' | 'it' | 'tr' | 'es'
+export type LanguageCode = 'en' | 'it' | 'tr' | 'es'
 
 export interface Language {
-  code: LangCode
+  code: LanguageCode
   label: string
-  native: string
-  hello: string
+  nativeName: string
+  greeting: string
+  flag: FlagCode
+}
+
+export type FlagCode = 'gb' | 'it' | 'tr' | 'es'
+
+/** A date without a year; the year is configured once in project.ts. */
+export interface PhaseDate {
+  day: number
+  month: number
 }
 
 export interface Phase {
-  id: 'p1' | 'p2' | 'p3' | 'p4' | 'p5'
+  id: string
   number: number
-  icon: IconName
-  /** Month (1-12) and day. The year is intentionally not stored. */
-  month: number
-  day: number
-  accent: string
+  /** i18n key under `phases.items` */
+  key: string
+  date: PhaseDate
+  icon: LucideIcon
+  secondaryIcon: LucideIcon
+  accent: Accent
 }
+
+export type Accent = 'turquoise' | 'terracotta' | 'sea' | 'sand' | 'navy'
 
 export interface StudentGroup {
-  id: 'a' | 'b' | 'c'
-  icon: IconName
-  accent: string
+  id: string
+  letter: string
+  key: string
+  icon: LucideIcon
+  accent: Accent
 }
 
-export interface School {
+export interface PartnerSchool {
   id: string
-  /** null = not supplied yet; the UI shows a "To be added" placeholder */
+  /** Official name. `null` means not yet provided. */
   name: string | null
-  roleKey: 'founding' | 'partner1' | 'partner2'
-  officialName?: string | null
+  /** i18n key for the role label, e.g. partners.founding */
+  roleKey: string
+  /** Optional working name shown when the official name is pending. */
+  workingName?: string
   teacher: string | null
 }
 
 export interface PartnerCountry {
-  id: 'it' | 'tr'
-  titleKey: 'italy' | 'turkiye'
-  schools: School[]
+  id: 'italy' | 'turkiye'
+  flag: FlagCode
+  location: string
+  schools: PartnerSchool[]
+}
+
+export interface NavItem {
+  key: string
+  to: string
+}
+
+export interface StatItem {
+  key: string
+  value: string
+  icon: LucideIcon
 }
 
 export interface ShowcaseItem {
-  id: 's1' | 's2' | 's3' | 's4' | 's5' | 's6'
-  icon: IconName
+  key: string
+  icon: LucideIcon
+  phase: number
+  accent: Accent
+}
+
+export interface GoalItem {
+  key: string
+  icon: LucideIcon
 }

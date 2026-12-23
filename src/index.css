@@ -1,24 +1,147 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-@layer base {
-  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
-  body { @apply bg-ivory font-sans text-ink antialiased; font-size: 1.0625rem; line-height: 1.65; }
-  h1, h2, h3, h4 { @apply font-display text-navy; line-height: 1.15; }
-  :focus-visible { @apply outline-none ring-2 ring-sea ring-offset-2 ring-offset-ivory; }
-  .on-dark :focus-visible, .on-dark:focus-visible { @apply ring-turquoise ring-offset-navy; }
+@theme {
+  --color-navy: #123b5d;
+  --color-navy-deep: #0c2a44;
+  --color-sea: #277da1;
+  --color-turquoise: #48b8b0;
+  --color-sand: #e9d5b3;
+  --color-sand-light: #f3e9d7;
+  --color-ivory: #faf8f2;
+  --color-terracotta: #c96f4a;
+  --color-ink: #243447;
+
+  /* Semantic tokens: the light values equal the original palette, the dark values live in :root[data-theme='dark'] below. */
+  --color-page: #faf8f2;
+  --color-surface: #ffffff;
+  --color-soft: #f3e9d7;
+  --color-heading: #123b5d;
+  --color-body: #243447;
+  --color-navy-ink: #123b5d;
+  --color-sandtint: #f6ecd9;
+  --color-turq-ink: #2a8a83;
+  --color-terra-ink: #a9552f;
+  --color-sand-ink: #8a6a33;
+  --color-danger: #8f2c22;
+  --color-danger-soft: #fbeceb;
+  --color-danger-line: #e7a39b;
+  --color-warn: #6b4510;
+  --color-warn-soft: #fdf3e2;
+  --color-warn-line: #e9c27a;
+  --color-ok: #1f5f59;
+  --color-ok-soft: #e8f6f3;
+  --color-tint-1: #eef4f8;
+  --color-tint-2: #eef7f4;
+  --color-tint-3: #fbefe9;
+  --color-tint-4: #fbf3e4;
+  --color-glow: #ffd98a;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(18 59 93 / 0.04), 0 8px 24px -8px rgb(18 59 93 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(18 59 93 / 0.05), 0 18px 40px -12px rgb(18 59 93 / 0.22);
 }
 
-@layer components {
-  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
-  .section-y { @apply py-16 sm:py-20 lg:py-24; }
-  .wave-pattern {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='20' viewBox='0 0 80 20'%3E%3Cpath d='M0 10q10-10 20 0t20 0 20 0 20 0' fill='none' stroke='%23277DA1' stroke-opacity='.12' stroke-width='1.5'/%3E%3C/svg%3E");
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
   }
+  body {
+    @apply bg-page font-sans text-body antialiased;
+    transition: background-color 0.5s ease, color 0.5s ease;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-heading;
+    letter-spacing: -0.015em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-turquoise);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-navy);
+  }
+}
+
+/* ---- Dark theme: a designed palette, not an inversion -------------------------- */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-page: #0a1622;
+  --color-surface: #112437;
+  --color-soft: #0e2031;
+  --color-heading: #e9f0f6;
+  --color-body: #c3d1de;
+  --color-sandtint: #15304a;
+  --color-navy: #1b5780;
+  --color-navy-deep: #06101b;
+  --color-sea: #5aa9cc;
+  --color-turq-ink: #6fd3cb;
+  --color-terra-ink: #f0a27f;
+  --color-sand-ink: #e3c585;
+  --color-danger: #ffb3aa;
+  --color-danger-soft: #3a1a1a;
+  --color-danger-line: #8a3b36;
+  --color-warn: #f2d59a;
+  --color-warn-soft: #33270f;
+  --color-warn-line: #7b5a1d;
+  --color-ok: #9be0d6;
+  --color-ok-soft: #10302d;
+  --color-tint-1: #112a3f;
+  --color-tint-2: #11302f;
+  --color-tint-3: #2f1f1b;
+  --color-tint-4: #2c2615;
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -8px rgb(0 0 0 / 0.55);
+  --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.35), 0 18px 40px -12px rgb(0 0 0 / 0.7);
+}
+:root[data-theme='dark'] .wave-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23FAF8F2' stroke-opacity='0.05' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+/* smooth colour change when the cord is pulled (not applied for reduced motion) */
+html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
+  transition: background-color 0.45s ease, border-color 0.45s ease, color 0.35s ease, fill 0.35s ease, box-shadow 0.45s ease !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
+
+/* Subtle Mediterranean wave pattern used as a section texture */
+.wave-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23123B5D' stroke-opacity='0.06' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.wave-pattern-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23FAF8F2' stroke-opacity='0.07' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+/* Greek key (meander) border strip */
+.meander {
+  height: 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10' viewBox='0 0 20 10'%3E%3Cpath d='M0 9h6V1h12v6h-8V4h4' fill='none' stroke='%23C96F4A' stroke-opacity='0.55' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-4px) rotate(1deg); }
+}
+@keyframes dash {
+  to { stroke-dashoffset: -40; }
+}
+@keyframes drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-12px); }
+}
+.animate-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.animate-dash { animation: dash 3s linear infinite; }
+.animate-drift { animation: drift 9s ease-in-out infinite; }

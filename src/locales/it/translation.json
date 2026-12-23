@@ -1,73 +1,1609 @@
 {
   "brand": {
-    "title": "Dai Dardanelli al Golfo di Napoli",
-    "short": "Dai Dardanelli a Napoli",
-    "tagline": "Un viaggio interculturale tra Türkiye e Italia"
+    "short": "In viaggio con Ulisse",
+    "subtitle": "Un viaggio interculturale tra Türkiye e Italia"
   },
   "nav": {
     "home": "Home",
-    "journey": "Il viaggio",
-    "phases": "Fasi del progetto",
-    "gallery": "Galleria degli studenti",
-    "library": "Biblioteca digitale",
-    "about": "Il progetto",
-    "explore": "Esplora il viaggio",
+    "journey": "Il Viaggio",
+    "phases": "Fasi del Progetto",
+    "gallery": "Galleria degli Studenti",
+    "library": "Biblioteca Digitale",
+    "about": "Il Progetto",
+    "explore": "Esplora il Viaggio",
+    "language": "Lingua",
     "main": "Navigazione principale",
-    "language": "Scegli la lingua",
+    "homeAria": "In viaggio con Ulisse — home",
     "openMenu": "Apri il menu",
     "closeMenu": "Chiudi il menu",
-    "skip": "Vai al contenuto"
+    "skip": "Vai al contenuto",
+    "login": "Accesso docenti e studenti",
+    "quiz": "Quiz",
+    "quizAria": "Vai al quiz e alla classifica"
+  },
+  "languages": {
+    "en": "Inglese",
+    "it": "Italiano",
+    "tr": "Turco",
+    "es": "Spagnolo"
   },
   "hero": {
     "title": "Dai Dardanelli al Golfo di Napoli",
-    "subtitle": "Navigando con Ulisse, Troia e Partenope",
-    "description": "Due paesi. Quattro lingue. Un viaggio nel Mediterraneo. Scopri i miti, la geografia, la storia e la creatività che uniscono gli studenti di Türkiye e Italia.",
-    "cta1": "Esplora il nostro viaggio",
-    "cta2": "Scopri il progetto",
+    "subtitle": "In viaggio con Ulisse, Troia e Partenope",
+    "description": "Due paesi. Quattro lingue. Un unico viaggio nel Mediterraneo. Scopri i miti, la geografia, la storia e la creatività che uniscono gli studenti della Türkiye e dell'Italia.",
+    "ctaJourney": "Esplora il nostro viaggio",
+    "ctaProject": "Scopri il progetto",
     "italy": "Italia",
     "turkiye": "Türkiye",
-    "languages": "INGLESE • ITALIANO • TURCO • SPAGNOLO"
+    "languagesLabel": "Lingue di lavoro",
+    "naples": "Golfo di Napoli",
+    "troy": "Troia · Dardanelli",
+    "sea": "Mar Mediterraneo",
+    "illustrationAlt": "Illustrazione della nave di Ulisse che naviga lungo una rotta tratteggiata nel Mediterraneo, dalle mura di Troia e dal cavallo di legno vicino ai Dardanelli fino al Vesuvio e al Golfo di Napoli, dove una conchiglia ricorda la Sirena Partenope."
   },
   "welcome": {
+    "eyebrow": "Benvenuti nel nostro viaggio",
     "title": "Benvenuti, giovani esploratori!",
-    "text": "Insieme viaggeremo attraverso la mitologia, scopriremo nuove culture, impareremo lingue ed esploreremo il mondo mediterraneo."
+    "description": "Insieme viaggeremo attraverso la mitologia, scopriremo nuove culture, impareremo le lingue ed esploreremo il mondo del Mediterraneo.",
+    "slowSoft": "Apprendimento Slow & Soft"
   },
-  "glance": {
+  "stats": {
     "title": "Il progetto in breve",
     "countries": "Paesi partner",
     "languages": "Lingue di lavoro",
     "groups": "Gruppi di studenti",
-    "students": "Studenti partecipanti (circa)"
+    "students": "Studenti partecipanti"
   },
   "phases": {
-    "title": "Le nostre cinque fasi",
+    "eyebrow": "La nostra rotta",
+    "title": "Le cinque fasi del progetto",
     "phase": "Fase",
-    "explore": "Esplora la fase"
+    "explore": "Esplora la fase",
+    "description": "Cinque tappe di un unico viaggio: dalle coste di Troia al Golfo di Napoli, e di nuovo a casa con un libro tutto nostro.",
+    "items": {
+      "p1": {
+        "title": "Geografia e mitologia",
+        "desc": "Conoscere le scuole partner, scoprire la geografia dei Dardanelli e di Napoli ed esplorare la rotta di Ulisse."
+      },
+      "p2": {
+        "title": "Troia e il cavallo di legno",
+        "desc": "Scoprire la storia di Troia, creare una risorsa audio di vocaboli multilingue e avviare il modello fisico del cavallo di Troia e lo storyboard digitale."
+      },
+      "p3": {
+        "title": "La Sirena Partenope e Napoli",
+        "desc": "Esplorare la leggenda di Partenope attraverso disegni, creazioni artistiche, narrazione e giochi di ruolo."
+      },
+      "p4": {
+        "title": "Gare e animazione digitale",
+        "desc": "Divertirsi con giochi di memoria e quiz multilingue e completare l'animazione digitale del cavallo di Troia."
+      },
+      "p5": {
+        "title": "Festa finale ed e-book",
+        "desc": "Celebrare il viaggio condiviso, presentare i risultati e preparare l'e-book multimediale finale."
+      }
+    }
   },
   "groups": {
-    "title": "I nostri gruppi di studenti"
+    "eyebrow": "Il nostro equipaggio",
+    "title": "I nostri gruppi di studenti",
+    "group": "Gruppo",
+    "description": "Tre gruppi di età diverse navigano insieme, ciascuno con il proprio ruolo nel viaggio.",
+    "items": {
+      "a": {
+        "name": "Giovani Esploratori",
+        "age": "Meno di 10 anni",
+        "audience": "Alunni della scuola primaria.",
+        "listLabel": "Attività di apprendimento",
+        "activities": [
+          "Vocaboli illustrati",
+          "Semplici presentazioni in inglese",
+          "Cartoline multilingue",
+          "Attività artistiche",
+          "Giochi di memoria",
+          "Narrazione"
+        ]
+      },
+      "b": {
+        "name": "Scopritori del Mediterraneo",
+        "age": "12–13 anni",
+        "audience": "Studenti della scuola secondaria di primo grado in Italia e del 9° anno in Türkiye.",
+        "listLabel": "Attività di apprendimento",
+        "activities": [
+          "Ricerca geografica",
+          "Dizionari multilingue",
+          "Mappe interattive",
+          "Dialoghi",
+          "Quiz",
+          "Storytelling digitale collaborativo"
+        ]
+      },
+      "c": {
+        "name": "Squadra creativa STEAM",
+        "age": "3–4 studenti degli ultimi anni",
+        "audience": "Un gruppo speciale di studenti degli ultimi anni.",
+        "listLabel": "Compiti",
+        "activities": [
+          "Modello fisico del cavallo di Troia",
+          "Storyboard digitale",
+          "Animazione digitale"
+        ]
+      }
+    }
   },
   "partners": {
+    "eyebrow": "Due sponde, un progetto",
     "title": "I nostri partner internazionali",
-    "teacher": "Docente responsabile",
-    "tbd": "Da aggiungere",
-    "schoolName": "Nome della scuola",
-    "officialName": "Nome ufficiale della scuola"
+    "italy": "Italia",
+    "turkiye": "Türkiye",
+    "founding": "Scuola fondatrice / co-progettista",
+    "partner1": "Scuola partner 1",
+    "partner2": "Scuola partner 2",
+    "school": "Scuola",
+    "teacher": "Docente referente",
+    "officialPending": "Nome ufficiale della scuola: da aggiungere",
+    "pendingNote": "informazioni da confermare da parte delle scuole partner",
+    "description": "Scuole di Napoli e di Çerkezköy, unite attraverso il Mediterraneo.",
+    "partner3": "Scuola partner 3"
   },
   "goals": {
-    "title": "Obiettivi educativi"
+    "eyebrow": "Perché navighiamo",
+    "title": "Obiettivi educativi",
+    "description": "Ciò che studenti e docenti porteranno con sé lungo il viaggio.",
+    "items": {
+      "multilingual": {
+        "title": "Sviluppo plurilingue",
+        "desc": "Usare inglese, italiano, turco e spagnolo in una comunicazione reale."
+      },
+      "awareness": {
+        "title": "Consapevolezza geografica e storica",
+        "desc": "Comprendere i luoghi, i miti e la storia che uniscono le due sponde."
+      },
+      "steam": {
+        "title": "Apprendimento tra pari e creatività STEAM",
+        "desc": "Studenti di età diverse che imparano gli uni dagli altri costruendo e creando."
+      },
+      "collaboration": {
+        "title": "Collaborazione interculturale",
+        "desc": "Cooperazione tra studenti e docenti delle scuole partner."
+      }
+    }
   },
   "showcase": {
-    "title": "Anteprima dei prodotti finali",
-    "soon": "In arrivo"
+    "eyebrow": "All'orizzonte",
+    "title": "Vetrina finale del progetto",
+    "description": "I prodotti che i nostri studenti realizzeranno durante il progetto. Ognuno apparirà qui quando sarà pronto.",
+    "items": {
+      "map": {
+        "title": "Mappa interattiva della rotta di Ulisse",
+        "desc": "Una mappa esplorabile del viaggio dai Dardanelli a Napoli."
+      },
+      "dictionary": {
+        "title": "Dizionario audio multilingue",
+        "desc": "Parole chiave in quattro lingue, registrate dagli studenti."
+      },
+      "model": {
+        "title": "Modello fisico del cavallo di Troia",
+        "desc": "Un modello del cavallo di legno costruito dalla squadra STEAM."
+      },
+      "comic": {
+        "title": "Fumetto digitale di Partenope",
+        "desc": "La leggenda della Sirena Partenope raccontata per immagini."
+      },
+      "animation": {
+        "title": "Animazione del cavallo di Troia",
+        "desc": "Un'animazione digitale creata dallo storyboard degli studenti."
+      },
+      "ebook": {
+        "title": "E-book multimediale finale",
+        "desc": "L'intero viaggio raccolto in un unico libro condiviso."
+      }
+    }
+  },
+  "pages": {
+    "back": "Torna alla home",
+    "journey": {
+      "intro": "La mappa interattiva del viaggio dai Dardanelli al Golfo di Napoli."
+    },
+    "phases": {
+      "intro": "Pagine dettagliate per ciascuna delle cinque fasi del progetto."
+    },
+    "gallery": {
+      "intro": "Disegni, modelli e creazioni dei nostri studenti."
+    },
+    "library": {
+      "intro": "Il dizionario audio, le storie e l'e-book finale."
+    },
+    "about": {
+      "intro": "Gli obiettivi, i partner e la storia di questo progetto eTwinning."
+    }
+  },
+  "common": {
+    "toBeAdded": "Da aggiungere"
   },
   "footer": {
-    "shortcuts": "Esplora",
+    "explore": "Esplora",
     "countries": "Paesi partner",
-    "languages": "Lingue",
-    "etwinning": "Un progetto di collaborazione educativa internazionale eTwinning"
+    "languages": "Lingue di lavoro",
+    "rights": "Partner del progetto",
+    "description": "Un viaggio culturale, geografico, storico e mitologico che unisce studenti della Türkiye e dell'Italia."
   },
-  "empty": {
-    "back": "Torna alla home"
+  "content": {
+    "openImage": "Apri l'immagine: {{title}}",
+    "noCaption": "Nessuna didascalia",
+    "readMore": "Leggi tutto",
+    "showLess": "Mostra meno",
+    "readStory": "Leggi la storia",
+    "download": "Apri / scarica",
+    "filterByPhase": "Filtra per fase",
+    "allPhases": "Tutte le fasi",
+    "galleryEmpty": "Nessun lavoro ancora pubblicato",
+    "libraryEmpty": "La biblioteca è ancora vuota",
+    "emptyHint": "I lavori degli studenti appariranno qui dopo l'approvazione di un docente.",
+    "phaseEmpty": "Ancora nessuna notizia o lavoro per questa fase.",
+    "latestEyebrow": "Dal viaggio",
+    "latestTitle": "Le ultime dalle nostre classi",
+    "libraryGroups": {
+      "audio": "Dizionario audio",
+      "story": "Storie",
+      "ebook": "E-book",
+      "document": "Documenti e risorse"
+    }
+  },
+  "admin": {
+    "title": "Pannello del progetto",
+    "viewSite": "Vai al sito",
+    "logout": "Esci",
+    "demoNotice": "Modalità demo: i contenuti sono salvati solo in questo browser su questo computer. Gli altri non possono ancora vederli.",
+    "nav": {
+      "label": "Menu del pannello",
+      "dashboard": "Panoramica",
+      "gallery": "Galleria",
+      "post": "Notizie delle fasi",
+      "posts": "Notizie delle fasi",
+      "library": "Biblioteca",
+      "review": "Approvazioni",
+      "users": "Utenti",
+      "settings": "Impostazioni del sito"
+    },
+    "status": {
+      "pending": "In attesa di approvazione",
+      "approved": "Pubblicato",
+      "rejected": "Rimandato indietro"
+    },
+    "roles": {
+      "teacher": "Docente",
+      "student": "Studente"
+    },
+    "types": {
+      "gallery": "Galleria",
+      "post": "Notizia di fase",
+      "library": "Biblioteca"
+    },
+    "libraryKinds": {
+      "audio": "Registrazione audio",
+      "story": "Storia",
+      "ebook": "E-book",
+      "document": "Documento"
+    },
+    "common": {
+      "close": "Chiudi",
+      "cancel": "Annulla",
+      "saving": "Salvataggio…",
+      "save": "Salva",
+      "edit": "Modifica",
+      "delete": "Elimina",
+      "confirmDelete": "Eliminare “{{title}}”? L'operazione non può essere annullata.",
+      "copy": "Copia",
+      "copied": "Copiato",
+      "done": "Fatto",
+      "actions": "Azioni"
+    },
+    "errors": {
+      "invalid_credentials": "Nome utente o password non corretti.",
+      "forbidden": "Non hai i permessi per questa operazione.",
+      "username_taken": "Questo nome utente è già in uso.",
+      "not_found": "Questo contenuto non esiste più.",
+      "file_too_large": "Il file è troppo grande.",
+      "weak_password": "La password deve avere almeno 6 caratteri.",
+      "generic": "Si è verificato un problema. Riprova."
+    },
+    "login": {
+      "title": "Accedi",
+      "description": "Docenti e studenti delle scuole partner possono accedere qui per aggiungere contenuti al sito.",
+      "setupTitle": "Crea il primo account docente",
+      "setupDescription": "Non esiste ancora nessun account. Il primo è un account docente, che potrà poi creare gli account di altri docenti e degli studenti.",
+      "setupSubmit": "Crea account",
+      "submit": "Accedi",
+      "forgot": "Hai dimenticato la password? Chiedi al tuo docente di reimpostarla."
+    },
+    "users": {
+      "displayName": "Nome visualizzato",
+      "displayNameHint": "Appare sul sito. Per gli studenti usa solo il nome di battesimo.",
+      "username": "Nome utente",
+      "usernameHint": "3–32 caratteri: lettere, numeri, punto, trattino.",
+      "password": "Password",
+      "passwordHint": "Almeno 6 caratteri.",
+      "country": "Paese",
+      "group": "Gruppo di studenti",
+      "groupCountry": "Gruppo / paese",
+      "role": "Ruolo",
+      "generate": "Genera una nuova password",
+      "create": "Crea account",
+      "new": "Nuovo account",
+      "description": "Crea gli account di studenti e docenti. Gli studenti non hanno bisogno di un indirizzo email.",
+      "empty": "Ancora nessun account",
+      "you": "tu",
+      "resetPassword": "Reimposta password",
+      "confirmReset": "Creare una nuova password per {{name}}? La vecchia password non funzionerà più.",
+      "confirmDelete": "Eliminare l'account di {{name}}? I lavori pubblicati restano sul sito.",
+      "issuedTitle": "Dati di accesso",
+      "issuedNotice": "Consegna questi dati a {{name}}. La password viene mostrata solo ora."
+    },
+    "form": {
+      "studentNotice": "Il tuo lavoro apparirà sul sito dopo l'approvazione del docente.",
+      "libraryKind": "Tipo",
+      "title": "Titolo",
+      "body": {
+        "gallery": "Didascalia",
+        "post": "Testo",
+        "library": "Descrizione o testo della storia"
+      },
+      "bodyHint": {
+        "gallery": "Descrivi il lavoro in una o due frasi.",
+        "post": "Che cosa abbiamo fatto? Che cosa abbiamo imparato?",
+        "library": "Se è una storia, scrivi qui il testo completo."
+      },
+      "phase": "Fase del progetto",
+      "noPhase": "Non legato a una fase",
+      "language": "Lingua",
+      "multilingual": "Più lingue",
+      "file": {
+        "gallery": "Immagine",
+        "post": "Immagine di copertina (facoltativa)",
+        "library": "File"
+      },
+      "currentFile": "File attuale: {{name}}. Scegli un nuovo file solo per sostituirlo.",
+      "fileHint": "Fino a {{mb}} MB.",
+      "chooseFile": "Scegli un file…",
+      "fileMissing": "Scegli un file.",
+      "privacy": "Non caricare foto in cui i volti degli studenti siano riconoscibili senza il consenso delle famiglie raccolto dalla scuola.",
+      "publish": "Pubblica",
+      "submitForReview": "Invia per l'approvazione"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Disegni, foto dei modelli e altri lavori degli studenti. I tuoi caricamenti vengono pubblicati subito.",
+        "post": "Notizie e resoconti delle attività per ogni fase del progetto.",
+        "library": "Registrazioni audio, storie, e-book e risorse."
+      },
+      "studentIntro": {
+        "gallery": "Carica i tuoi disegni e le foto dei tuoi lavori. Il docente li controllerà prima che appaiano sul sito.",
+        "post": "Racconta che cosa hai fatto nel progetto. Il docente controllerà il testo prima della pubblicazione.",
+        "library": "Aggiungi le tue registrazioni e le tue storie. Il docente le controllerà prima della pubblicazione."
+      },
+      "new": {
+        "gallery": "Aggiungi un lavoro",
+        "post": "Scrivi una notizia",
+        "library": "Aggiungi alla biblioteca"
+      },
+      "filter": "Filtra per stato",
+      "all": "Tutti",
+      "empty": "Ancora niente qui",
+      "emptyHint": {
+        "gallery": "Aggiungi il primo disegno o la prima foto.",
+        "post": "Scrivi la prima notizia.",
+        "library": "Aggiungi la prima registrazione o storia."
+      }
+    },
+    "review": {
+      "approve": "Approva",
+      "reject": "Rimanda indietro",
+      "approvePublish": "Approva e pubblica",
+      "sendBack": "Rimanda allo studente",
+      "feedback": "Nota del docente",
+      "feedbackHint": "Spiega allo studente che cosa cambiare. Vedrà questa nota.",
+      "feedbackPrompt": "Nota per lo studente (che cosa deve cambiare?)",
+      "pendingCount_one": "{{count}} contenuto in attesa di approvazione",
+      "pendingCount_other": "{{count}} contenuti in attesa di approvazione",
+      "description": "I lavori degli studenti restano qui finché un docente non li approva.",
+      "emptyTitle": "Tutto in ordine!",
+      "emptyHint": "Non ci sono contenuti in attesa di approvazione.",
+      "noFile": "Nessun file allegato"
+    },
+    "dashboard": {
+      "hello": "Ciao, {{name}}!",
+      "teacherIntro": "Gestisci il sito: approva i lavori degli studenti, aggiungi notizie e tieni aggiornate le informazioni del progetto.",
+      "studentIntro": "Condividi i tuoi lavori con i nostri partner in Türkiye e in Italia.",
+      "all": {
+        "pending": "in attesa di approvazione",
+        "approved": "contenuti pubblicati",
+        "rejected": "rimandati indietro"
+      },
+      "mine": {
+        "pending": "miei lavori in attesa",
+        "approved": "miei lavori pubblicati",
+        "rejected": "miei lavori rimandati indietro"
+      },
+      "goReview": "Controlla ora",
+      "feedbackTitle": "Note del tuo docente",
+      "quick": "Azioni rapide",
+      "actions": {
+        "gallery": "Disegni e foto",
+        "posts": "Notizie per ogni fase",
+        "library": "Registrazioni e storie",
+        "users": "Account di studenti e docenti",
+        "settings": "Scuole, docenti e date"
+      },
+      "rightsTitle": "Che cosa puoi fare",
+      "rights": {
+        "teacher": [
+          "Aggiungere contenuti pubblicati subito",
+          "Approvare o rimandare indietro i lavori degli studenti",
+          "Modificare o eliminare qualsiasi contenuto",
+          "Creare account e reimpostare password",
+          "Modificare scuole, docenti e date delle fasi"
+        ],
+        "student": [
+          "Aggiungere disegni, foto, notizie e registrazioni",
+          "Il tuo lavoro viene pubblicato dopo l'approvazione del docente",
+          "Puoi modificare o eliminare il tuo lavoro finché non è approvato",
+          "Vedere le note del tuo docente"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Informazioni del progetto mostrate sul sito. Solo i docenti possono modificarle.",
+      "saved": "Salvato. Il sito è aggiornato.",
+      "calendar": "Date delle fasi",
+      "calendarHint": "Queste date appaiono nella linea del tempo della home.",
+      "year": "Anno (facoltativo)",
+      "yearHint": "Lascia vuoto per mostrare le date senza anno.",
+      "day": "Giorno",
+      "month": "Mese",
+      "location": "Città / regione",
+      "schoolRole": "Ruolo",
+      "removeSchool": "Rimuovi scuola",
+      "confirmRemoveSchool": "Rimuovere questa scuola dall'elenco?",
+      "schoolName": "Nome ufficiale della scuola",
+      "emptyHint": "Lascia vuoto per mostrare “Da aggiungere”.",
+      "addSchool": "Aggiungi scuola"
+    }
+  },
+  "demo": {
+    "badge": {
+      "demo": "Demo",
+      "prototype": "Prototipo",
+      "sample": "Contenuto di esempio",
+      "example": "Attività di esempio",
+      "preview": "Anteprima"
+    },
+    "common": {
+      "close": "Chiudi",
+      "prev": "Precedente",
+      "next": "Successivo",
+      "clear": "Cancella ricerca",
+      "reset": "Azzera i filtri",
+      "all": "Tutti",
+      "noResults": "Nessun risultato",
+      "noResultsText": "Prova con un'altra parola o scegli un'altra categoria.",
+      "expandAll": "Espandi tutto",
+      "collapseAll": "Comprimi tutto",
+      "back": "Indietro",
+      "related": "Risorse correlate",
+      "levelAll": "Tutti i livelli",
+      "minutes": "{{n}} min di lettura",
+      "phase": "Fase",
+      "viewAll": "Vedi tutto",
+      "resetProgress": "Azzera l'avanzamento di esempio"
+    },
+    "journey": {
+      "title": "Segui il viaggio, tappa dopo tappa",
+      "subtitle": "Naviga dai Dardanelli al Golfo di Napoli: tocca un segnaposto sulla mappa o usa i pulsanti per spostarti tra le cinque tappe.",
+      "notice": "Prototipo interattivo. La mappa è uno schema semplificato, non in scala. I testi sono brevi sintesi didattiche per la classe.",
+      "mapLabel": "Mappa semplificata del percorso dai Dardanelli, passando per Troia e il Mediterraneo, fino al Golfo di Napoli",
+      "mapNote": "Mappa schematica, non in scala",
+      "stageOf": "Tappa {{n}} di {{total}}",
+      "visitedCount": "{{n}} tappe visitate su {{total}}",
+      "progress": "Avanzamento del viaggio",
+      "tabsLabel": "Informazioni su questa tappa",
+      "tab": {
+        "history": "Storia",
+        "myth": "Mito",
+        "facts": "Curiosità"
+      },
+      "didYou": "Lo sapevi?",
+      "prevStage": "Tappa precedente",
+      "nextStage": "Tappa successiva",
+      "s1": {
+        "name": "I Dardanelli",
+        "tag": "Dove inizia il viaggio",
+        "intro": "Uno stretto che collega il Mar Egeo al Mar di Marmara e separa l'Europa dall'Asia.",
+        "history": "Gli antichi Greci lo chiamavano Ellesponto. Da migliaia di anni è un crocevia di marinai, mercanti ed eserciti. Nel 480 a.C. il re persiano Serse fece costruire un ponte di barche per attraversarlo.",
+        "myth": "Secondo il mito, una fanciulla di nome Elle cadde in queste acque da un ariete d'oro volante e lo stretto prese il suo nome. Un'altra leggenda racconta di Leandro, che ogni notte attraversava a nuoto lo stretto per incontrare Ero.",
+        "f1": "È lungo circa 61 km e largo da circa 1,2 a 6 km.",
+        "f2": "Il suo nome antico, Ellesponto, significa \"Mare di Elle\".",
+        "f3": "Ancora oggi le navi lo attraversano ogni giorno, dirette a Istanbul o in partenza da lì.",
+        "did": "Nel 1810 il poeta Lord Byron attraversò a nuoto lo stretto, ispirato dalla leggenda di Leandro."
+      },
+      "s2": {
+        "name": "Troia",
+        "tag": "La città della leggenda",
+        "intro": "Troia (Truva in turco) sorge vicino all'ingresso dei Dardanelli, non lontano dall'attuale Çanakkale.",
+        "history": "Gli archeologi hanno individuato nove strati principali di insediamento a Troia, costruiti uno sull'altro nell'arco di circa 4.000 anni. Gli scavi iniziarono negli anni Settanta dell'Ottocento e il sito è Patrimonio dell'Umanità UNESCO dal 1998.",
+        "myth": "Nella leggenda i Greci assediarono Troia per dieci anni. Alla fine Ulisse ebbe un'idea geniale: un enorme cavallo di legno, pieno di soldati nascosti, fu lasciato davanti alle porte della città.",
+        "f1": "Troia è Patrimonio dell'Umanità UNESCO.",
+        "f2": "Sono stati individuati nove strati principali della città.",
+        "f3": "Nel sito c'è un grande cavallo di legno moderno per i visitatori.",
+        "did": "Il cavallo di legno non è descritto nell'Iliade. Compare in racconti successivi, come l'Odissea e l'Eneide di Virgilio."
+      },
+      "s3": {
+        "name": "Nel Mediterraneo",
+        "tag": "Dieci anni di avventure",
+        "intro": "Dopo la guerra, Ulisse (Odisseo per i Greci) navigò verso ovest attraverso l'Egeo e il Mediterraneo, cercando di tornare a casa, a Itaca.",
+        "history": "L'Odissea, poema epico greco tradizionalmente attribuito a Omero, racconta il suo viaggio. I suoi luoghi affascinano i lettori da secoli e molte coste del Mediterraneo rivendicano un legame con il racconto.",
+        "myth": "Lungo la strada incontrò il gigante Polifemo, ricevette da Eolo un otre pieno di venti, sfuggì alla maga Circe e fu trattenuto su un'isola dalla ninfa Calipso.",
+        "f1": "L'Odissea è divisa in 24 libri.",
+        "f2": "Il viaggio di ritorno durò dieci anni.",
+        "f3": "I Romani chiamavano l'eroe Ulisse.",
+        "did": "Gli studiosi discutono ancora su dove si trovino i veri luoghi dell'Odissea: la mappa è in parte storia e in parte immaginazione."
+      },
+      "s4": {
+        "name": "Sirene e stretti",
+        "tag": "Tra la Sicilia e il Mar Tirreno",
+        "intro": "Più a ovest si trovano le acque dello Stretto di Messina e del Mar Tirreno, dimora di alcuni dei mostri più pericolosi dell'Odissea.",
+        "history": "Dall'VIII secolo a.C. i coloni greci fondarono città lungo le coste dell'Italia meridionale. La regione fu chiamata Magna Grecia, la \"Grande Grecia\".",
+        "myth": "Ulisse passò accanto alle Sirene, il cui canto attirava i marinai verso la rovina. Fece tappare le orecchie dell'equipaggio con la cera e si fece legare all'albero della nave. Lì vicino attendevano i mostri Scilla e Cariddi, tradizionalmente collocati nello Stretto di Messina.",
+        "f1": "Lo Stretto di Messina è largo solo circa 3 km nel punto più stretto.",
+        "f2": "I coloni greci chiamavano l'Italia meridionale \"Magna Grecia\".",
+        "f3": "Nell'arte greca antica le Sirene erano in parte uccello e in parte donna.",
+        "did": "La sirena con la coda di pesce che immaginiamo oggi è un'immagine più tarda. Le Sirene dell'antica Grecia erano di solito raffigurate con il corpo di uccello."
+      },
+      "s5": {
+        "name": "Il Golfo di Napoli",
+        "tag": "La casa di Partenope",
+        "intro": "Una baia di acque azzurre, città vivaci e il Vesuvio: la fine del nostro viaggio e la casa dei nostri partner italiani.",
+        "history": "I coloni greci fondarono qui una città che in seguito fu chiamata Neapolis, \"città nuova\", da cui deriva il nome Napoli. Il vicino vulcano Vesuvio eruttò nel 79 d.C. e seppellì Pompei ed Ercolano.",
+        "myth": "Secondo la leggenda, la sirena Partenope, incapace di incantare Ulisse, si gettò in mare. Il suo corpo fu portato a riva sull'isolotto di Megaride e il primo insediamento fu chiamato Parthenope in sua memoria.",
+        "f1": "Neapolis in greco significa \"città nuova\".",
+        "f2": "Castel dell'Ovo sorge sull'isolotto di Megaride.",
+        "f3": "Il Vesuvio è ancora un vulcano attivo.",
+        "did": "Gli abitanti di Napoli sono talvolta chiamati poeticamente \"partenopei\", dal nome della sirena Partenope."
+      },
+      "quizCta": "Pronto per una sfida?",
+      "quizCtaText": "Fai il quiz del viaggio e guarda il tuo soprannome in classifica."
+    },
+    "phasesDemo": {
+      "notice": "Attività, risultati di apprendimento, compiti e avanzamento qui sotto sono CONTENUTI DI ESEMPIO a scopo dimostrativo. Le attività reali li sostituiranno.",
+      "overall": "Avanzamento dimostrativo di tutte le fasi",
+      "tasksDone": "{{done}} compiti di esempio su {{total}} completati",
+      "hint": "Apri una fase e spunta i compiti di esempio per vedere funzionare gli indicatori di completamento.",
+      "done": "Completata (demo)",
+      "inProgress": "In corso (demo)",
+      "notStarted": "Non iniziata",
+      "expand": "Mostra i dettagli della fase",
+      "collapse": "Nascondi i dettagli della fase",
+      "activities": "Attività di esempio per gli studenti",
+      "outcomes": "Risultati di apprendimento di esempio",
+      "tasks": "Compiti di esempio del progetto",
+      "completeMsg": "Tutti i compiti di esempio completati: fase conclusa (demo).",
+      "p1": {
+        "a1": "Presentare ogni classe con un breve video di saluto e un poster.",
+        "a2": "Trovare i Dardanelli e il Golfo di Napoli su una mappa.",
+        "a3": "Ascoltare la storia di Ulisse e parlarne in classe.",
+        "o1": "Localizzare le due regioni su una mappa.",
+        "o2": "Nominare tre personaggi dell'Odissea.",
+        "o3": "Presentarsi in inglese semplice.",
+        "t1": "Condividere un saluto di classe con la classe partner.",
+        "t2": "Segnare la rotta di Ulisse su una mappa muta.",
+        "t3": "Scegliere un nome per la nave della classe."
+      },
+      "p2": {
+        "a1": "Imparare le parole chiave della storia di Troia con le carte illustrate.",
+        "a2": "Registrare le parole ad alta voce per il vocabolario audio.",
+        "a3": "Iniziare il modello del cavallo e disegnare i primi riquadri dello storyboard.",
+        "o1": "Raccontare la storia di Troia nell'ordine giusto.",
+        "o2": "Pronunciare parole chiave in quattro lingue.",
+        "o3": "Progettare un semplice modello prima di costruirlo.",
+        "t1": "Registrare cinque parole del vocabolario.",
+        "t2": "Disegnare un riquadro dello storyboard.",
+        "t3": "Raccogliere materiali di riciclo per il cavallo."
+      },
+      "p3": {
+        "a1": "Disegnare la sirena Partenope con il proprio stile.",
+        "a2": "Mettere in scena la leggenda con un breve gioco di ruolo.",
+        "a3": "Scrivere le didascalie dei disegni in due lingue.",
+        "o1": "Descrivere con parole proprie la leggenda di Partenope.",
+        "o2": "Esprimere idee con l'arte e il racconto.",
+        "o3": "Collaborare a un compito creativo comune.",
+        "t1": "Finire un disegno della sirena.",
+        "t2": "Provare il gioco di ruolo.",
+        "t3": "Scambiare i disegni con la classe partner."
+      },
+      "p4": {
+        "a1": "Giocare a un memory multilingue.",
+        "a2": "Partecipare a un quiz a squadre sul viaggio.",
+        "a3": "Unire i riquadri dello storyboard in un'animazione digitale.",
+        "o1": "Ricordare il vocabolario in più di una lingua.",
+        "o2": "Cooperare in squadre miste.",
+        "o3": "Usare un semplice strumento digitale per creare un'animazione.",
+        "t1": "Giocare un turno di memory.",
+        "t2": "Completare il quiz a squadre.",
+        "t3": "Esportare l'animazione finita."
+      },
+      "p5": {
+        "a1": "Presentare i risultati alla scuola partner online.",
+        "a2": "Scegliere pagine e immagini per l'e-book finale.",
+        "a3": "Riflettere sul viaggio con un breve modulo di feedback.",
+        "o1": "Presentare il lavoro in modo chiaro a un pubblico.",
+        "o2": "Riflettere su ciò che si è imparato.",
+        "o3": "Festeggiare ciò che due paesi hanno realizzato insieme.",
+        "t1": "Preparare una breve presentazione.",
+        "t2": "Selezionare le pagine dell'e-book.",
+        "t3": "Compilare il modulo di feedback."
+      }
+    },
+    "groupsDemo": {
+      "notice": "Attività di esempio a scopo dimostrativo. Risposte e prodotti sono esempi inventati, non lavori reali degli studenti.",
+      "pick": "Scegli un gruppo di studenti",
+      "objectives": "Obiettivi di apprendimento",
+      "progress": "Avanzamento demo",
+      "progressCount": "{{done}} attività di esempio su {{total}} completate",
+      "progressHint": "Apri un'attività e rispondi alla domanda per completarla.",
+      "allDone": "Tutte le attività di esempio completate (demo)!",
+      "activities": "Attività di esempio",
+      "open": "Prova l'attività",
+      "reopen": "Rivedi l'attività",
+      "completed": "Completata (demo)",
+      "assignment": "Consegna di esempio",
+      "sampleOutput": "Esempio di prodotto degli studenti",
+      "sampleNote": "Esempio inventato a scopo dimostrativo. Non è un lavoro reale degli studenti.",
+      "feedbackOk": "Bravo! È la risposta giusta.",
+      "feedbackNo": "Non proprio. Guarda ancora e riprova.",
+      "tryAgain": "Riprova",
+      "tryActivities": "Prova le attività di esempio",
+      "a": {
+        "intro": "I più piccoli esplorano la storia con immagini, canzoni, parole semplici e arte giocosa.",
+        "o1": "Imparare alcune parole semplici in quattro lingue.",
+        "o2": "Esprimere idee attraverso il disegno.",
+        "o3": "Divertirsi con storie e lavoro di squadra.",
+        "a1": {
+          "title": "Carte delle parole: mare e nave",
+          "text": "Abbina immagini e parole in lingue diverse.",
+          "assign": "Abbina ogni carta illustrata alla sua parola in italiano.",
+          "q": "Qual è la parola italiana per \"sea\"?",
+          "o0": "cielo",
+          "o1": "mare",
+          "o2": "isola",
+          "sample": "Una carta illustrata con un'onda blu e le parole: sea – mare – deniz – mar."
+        },
+        "a2": {
+          "title": "Disegna la tua sirena",
+          "text": "Crea una sirena amichevole e dalle un nome.",
+          "assign": "Disegna una sirena e scrivi una frase su di lei.",
+          "q": "Quale di questi elementi appartiene al disegno di una sirena?",
+          "o0": "Una coda di pesce",
+          "o1": "Una ruota di bicicletta",
+          "o2": "Un pupazzo di neve",
+          "sample": "Un disegno colorato con la didascalia: \"La mia sirena ama il mare.\""
+        },
+        "a3": {
+          "title": "Memory: cavallo e nave",
+          "text": "Trova le coppie di immagini della storia.",
+          "assign": "Gira due carte alla volta e trova le coppie.",
+          "q": "Quale immagine appartiene alla storia di Troia?",
+          "o0": "Un faro",
+          "o1": "Una barca a vela",
+          "o2": "Il cavallo di legno",
+          "sample": "Un set finito di sei coppie di memory, tutte sul viaggio."
+        }
+      },
+      "b": {
+        "intro": "I più grandi cercano informazioni sui luoghi, costruiscono mappe, scrivono dialoghi e raccontano storie insieme online.",
+        "o1": "Usare le mappe per localizzare luoghi e rotte.",
+        "o2": "Scrivere brevi dialoghi in più lingue.",
+        "o3": "Raccontare una storia con strumenti digitali.",
+        "b1": {
+          "title": "Detective delle mappe",
+          "text": "Trova i luoghi del viaggio su una mappa muta.",
+          "assign": "Segna i Dardanelli e il Golfo di Napoli su una mappa muta.",
+          "q": "Quale mare si trova tra la Grecia e la Turchia?",
+          "o0": "Il Mar Nero",
+          "o1": "Il Mar Rosso",
+          "o2": "Il Mar Egeo",
+          "sample": "Una mappa con due luoghi segnati e una linea tratteggiata che mostra la rotta."
+        },
+        "b2": {
+          "title": "Dialogo in quattro lingue",
+          "text": "Scrivi un breve dialogo di saluto tra due studenti.",
+          "assign": "Scrivi un dialogo di quattro battute tra uno studente turco e uno italiano.",
+          "q": "Quale di queste è un saluto italiano?",
+          "o0": "Ciao",
+          "o1": "Merhaba",
+          "o2": "Hola",
+          "sample": "\"Ciao! – Merhaba! – Vengo da Napoli. – Vengo da Çerkezköy.\""
+        },
+        "b3": {
+          "title": "Catena di storia",
+          "text": "Continua la storia di Ulisse, una frase a testa.",
+          "assign": "Aggiungi una nuova frase alla storia del viaggio.",
+          "q": "Come ascoltò Ulisse le Sirene in sicurezza?",
+          "o0": "Si tappò le orecchie con la cera",
+          "o1": "Si fece legare all'albero della nave",
+          "o2": "Chiuse gli occhi",
+          "sample": "Una catena di cinque frasi che porta la nave da Troia alle Sirene."
+        }
+      },
+      "c": {
+        "intro": "Gli studenti più grandi progettano, costruiscono e animano il Cavallo di Troia e guidano i compagni più piccoli.",
+        "o1": "Progettare e costruire un semplice modello.",
+        "o2": "Usare strumenti digitali per storyboard e animazione.",
+        "o3": "Guidare i più piccoli come tutor tra pari.",
+        "c1": {
+          "title": "Progetta il cavallo",
+          "text": "Disegna un cavallo realizzabile con materiali di riciclo.",
+          "assign": "Disegna il progetto del cavallo con l'elenco dei materiali.",
+          "q": "Che cosa devi fare prima di iniziare a costruire?",
+          "o0": "Tagliare i materiali",
+          "o1": "Fare un progetto con uno schizzo",
+          "o2": "Dipingerlo",
+          "sample": "Uno schizzo con le etichette di un cavallo e un breve elenco di materiali."
+        },
+        "c2": {
+          "title": "Riquadri dello storyboard",
+          "text": "Pianifica l'animazione come una fila di immagini.",
+          "assign": "Disegna sei riquadri che raccontano la storia del cavallo.",
+          "q": "Che cos'è uno storyboard?",
+          "o0": "Un tipo di barca",
+          "o1": "Una mappa del mare",
+          "o2": "Una sequenza di disegni che pianifica un film",
+          "sample": "Sei riquadri numerati, dalle porte di Troia al cavallo di legno."
+        },
+        "c3": {
+          "title": "Prova di animazione",
+          "text": "Prova il movimento fotogramma per fotogramma con semplici foto.",
+          "assign": "Sposta un po' il modello in ogni foto e riproduci le foto in ordine.",
+          "q": "Come crea il movimento l'animazione fotogramma per fotogramma?",
+          "o0": "Mostrando rapidamente molte immagini leggermente diverse",
+          "o1": "Disegnando un'unica immagine molto grande",
+          "o2": "Usando una mappa",
+          "sample": "Un breve filmato di prova di tre secondi con il cavallo che avanza."
+        }
+      },
+      "confirm": "Dicitura da confermare dal gruppo di progetto"
+    },
+    "gallery": {
+      "title": "Galleria degli studenti e mostra digitale",
+      "intro": "Sfoglia le immagini per tema, cerca per parola chiave e apri ogni immagine per vederla più grande.",
+      "notice": "Tutte le immagini qui sono illustrazioni create per questo prototipo. Non sono fotografie di studenti né lavori reali.",
+      "filterLabel": "Filtra per categoria",
+      "searchPlaceholder": "Cerca nella galleria",
+      "count": "{{n}} immagini su {{total}}",
+      "view": "Ingrandisci: {{title}}",
+      "imageOf": "Immagine {{n}} di {{total}}",
+      "illustrationNote": "Illustrazione per il prototipo. I lavori reali degli studenti la sostituiranno.",
+      "cat": {
+        "troy": "Troia e storia antica",
+        "ulysses": "Ulisse e mitologia greca",
+        "sea": "Dardanelli e Mediterraneo",
+        "naples": "Napoli e Partenope",
+        "art": "Opere degli studenti",
+        "activities": "Attività del progetto",
+        "digital": "Creazioni digitali"
+      },
+      "i1": {
+        "title": "Le mura di Troia",
+        "cap": "Un'illustrazione delle antiche mura della città sopra la pianura."
+      },
+      "i2": {
+        "title": "Il cavallo di legno",
+        "cap": "Il celebre cavallo in attesa davanti alle porte della città."
+      },
+      "i3": {
+        "title": "La nave di Ulisse",
+        "cap": "Una nave a vela nel suo lungo viaggio verso casa."
+      },
+      "i4": {
+        "title": "Il canto delle Sirene",
+        "cap": "Scogli e onde dove le Sirene cantavano ai marinai di passaggio."
+      },
+      "i5": {
+        "title": "Lo stretto dei Dardanelli",
+        "cap": "Acque azzurre tra due rive, dove inizia il viaggio."
+      },
+      "i6": {
+        "title": "Attraverso il Mediterraneo",
+        "cap": "Un mare aperto con isole all'orizzonte."
+      },
+      "i7": {
+        "title": "Il Golfo di Napoli",
+        "cap": "Una baia con il Vesuvio in lontananza."
+      },
+      "i8": {
+        "title": "Partenope la sirena",
+        "cap": "La sirena della leggenda che diede a Napoli il suo primo nome."
+      },
+      "i9": {
+        "title": "Cornice d'artista: onde del mare",
+        "cap": "Una cornice segnaposto che mostra dove appariranno i disegni degli studenti."
+      },
+      "i10": {
+        "title": "Idea per un poster di mitologia",
+        "cap": "Un'idea di impaginazione per un poster realizzato dagli studenti sugli eroi."
+      },
+      "i11": {
+        "title": "Attività: il giorno delle mappe",
+        "cap": "Un'illustrazione di una classe al lavoro con le mappe."
+      },
+      "i12": {
+        "title": "Attività: pianificare la rotta",
+        "cap": "Un'illustrazione di studenti che pianificano la rotta del viaggio."
+      },
+      "i13": {
+        "title": "Creazione digitale: storyboard",
+        "cap": "Un segnaposto per lo storyboard digitale del Cavallo di Troia."
+      },
+      "i14": {
+        "title": "Creazione digitale: pagina della storia",
+        "cap": "Un segnaposto per una pagina della storia digitale."
+      },
+      "realTitle": "Lavori degli studenti",
+      "realEmptyHint": "Non è ancora stato pubblicato nessun lavoro degli studenti. La mostra dimostrativa qui sotto ne mostra l'aspetto futuro.",
+      "demoTitle": "Mostra dimostrativa"
+    },
+    "showcaseDemo": {
+      "notice": "Progetti di esempio a scopo dimostrativo. Mostrano come potrebbe essere la mostra finale. Non sono lavori completati degli studenti.",
+      "filterLabel": "Filtra i progetti",
+      "group": {
+        "digital": "Digitali",
+        "handmade": "Fatti a mano",
+        "story": "Narrazione"
+      },
+      "planned": "Prodotto previsto",
+      "extra": "Esempio aggiuntivo",
+      "open": "Apri l'anteprima",
+      "position": "{{n}} di {{total}}",
+      "category": "Categoria",
+      "objectives": "Obiettivi di apprendimento",
+      "example": "Contenuto di esempio",
+      "exampleOf": "Esempio {{n}} di {{total}}",
+      "nextExample": "Mostra un altro esempio",
+      "disclaimer": "CONTENUTO DEMO: inventato per il prototipo, non è un lavoro reale degli studenti.",
+      "s1": {
+        "title": "Mappa interattiva del viaggio di Ulisse",
+        "text": "Segui il viaggio tappa dopo tappa.",
+        "o1": "Localizzare i luoghi principali del viaggio.",
+        "o2": "Collegare i miti alla geografia reale.",
+        "e1": "Un segnaposto su Troia apre una scheda con una curiosità e un disegno.",
+        "e2": "Una linea tratteggiata mostra la rotta dai Dardanelli a Napoli."
+      },
+      "s2": {
+        "title": "Dizionario audio multilingue",
+        "text": "Ascolta le parole chiave in quattro lingue.",
+        "o1": "Pronunciare parole chiave in quattro lingue.",
+        "o2": "Costruire un vocabolario condiviso.",
+        "e1": "Tocca la parola \"mare\" per ascoltare: sea, mare, deniz, mar.",
+        "e2": "Il disegno di un cavallo con la sua etichetta in quattro lingue."
+      },
+      "s3": {
+        "title": "Modello fisico del Cavallo di Troia",
+        "text": "Un cavallo fatto a mano dal gruppo STEAM.",
+        "o1": "Progettare e costruire un modello passo dopo passo.",
+        "o2": "Lavorare in squadra e dividersi i compiti.",
+        "e1": "Una scheda in stile fotografico con i materiali di riciclo usati.",
+        "e2": "Un diario di costruzione in quattro brevi passaggi."
+      },
+      "s4": {
+        "title": "Fumetto digitale su Partenope",
+        "text": "La leggenda raccontata attraverso l'arte degli studenti.",
+        "o1": "Raccontare una leggenda con immagini e parole.",
+        "o2": "Unire arte e brevi didascalie.",
+        "e1": "Vignetta 1: una sirena canta vicino agli scogli.",
+        "e2": "Vignetta 4: le prime case compaiono sulla riva."
+      },
+      "s5": {
+        "title": "Animazione del Cavallo di Troia",
+        "text": "Un breve film realizzato dagli studenti.",
+        "o1": "Pianificare una storia con uno storyboard.",
+        "o2": "Usare semplici strumenti digitali per l'animazione.",
+        "e1": "Una striscia di storyboard di sei riquadri.",
+        "e2": "Un filmato di prova in cui il cavallo rotola verso le porte."
+      },
+      "s6": {
+        "title": "E-book multimediale finale",
+        "text": "L'intero viaggio in un unico libro condiviso.",
+        "o1": "Raccogliere e organizzare il lavoro del progetto.",
+        "o2": "Presentare i risultati a un pubblico più ampio.",
+        "e1": "Un indice con un capitolo per ogni fase.",
+        "e2": "Una pagina con un disegno e didascalie in quattro lingue."
+      },
+      "s7": {
+        "title": "Mostra digitale su Troia",
+        "text": "Una sala virtuale di museo sull'antica Troia.",
+        "o1": "Presentare con chiarezza fatti storici.",
+        "o2": "Curare immagini e brevi didascalie.",
+        "e1": "Sala 1: le mura di Troia, con tre etichette di oggetti.",
+        "e2": "Sala 2: la storia del cavallo di legno in brevi pannelli."
+      },
+      "s8": {
+        "title": "Poster di mitologia",
+        "text": "Poster ideati dagli studenti su eroi e creature.",
+        "o1": "Riassumere un mito in modo visivo.",
+        "o2": "Usare colore e impaginazione per attirare i lettori.",
+        "e1": "Un poster intitolato \"Ulisse e le Sirene\" con una breve didascalia.",
+        "e2": "Un poster che mette a confronto tre creature marine."
+      },
+      "s9": {
+        "title": "Linea del tempo collaborativa",
+        "text": "Una linea del tempo condivisa costruita dai due paesi.",
+        "o1": "Ordinare gli eventi nel tempo.",
+        "o2": "Contribuire a un prodotto digitale condiviso.",
+        "e1": "Una linea del tempo con cinque fasi e un momento chiave ciascuna.",
+        "e2": "Una scheda in cui la classe italiana aggiunge un messaggio per la classe turca."
+      },
+      "s10": {
+        "title": "Presentazione su Napoli e Partenope",
+        "text": "Una breve presentazione sulla città e la sua leggenda.",
+        "o1": "Ricercare e presentare un luogo.",
+        "o2": "Parlare o scrivere in una lingua straniera.",
+        "e1": "Diapositiva 1: benvenuti nel Golfo di Napoli.",
+        "e2": "Diapositiva 4: la leggenda di Partenope in tre frasi."
+      },
+      "s11": {
+        "title": "Presentazione del viaggio di Ulisse",
+        "text": "Una presentazione a diapositive che segue il viaggio tappa dopo tappa.",
+        "o1": "Riassumere una lunga storia in poche diapositive chiare.",
+        "o2": "Presentare idee a un pubblico.",
+        "e1": "Diapositiva 1: il viaggio inizia ai Dardanelli.",
+        "e2": "Diapositiva 5: le Sirene e l'albero della nave."
+      },
+      "phaseLabel": "Fase correlata",
+      "demoLabel": "CONTENUTO DEMO – PROGETTO DI ESEMPIO"
+    },
+    "goalsFull": {
+      "intro": "Dieci obiettivi di apprendimento che guidano l'intero progetto. Apri una scheda per vedere come potrebbe essere nella pratica.",
+      "inPractice": "Nella pratica (descrizione di esempio)",
+      "h1": {
+        "title": "Patrimonio culturale europeo",
+        "text": "Scoprire storie e luoghi condivisi in Europa.",
+        "detail": "Gli studenti confrontano come Troia, i Dardanelli e Napoli facciano parte di un patrimonio che appartiene a molti paesi."
+      },
+      "h2": {
+        "title": "Storia antica",
+        "text": "Capire come vivevano le persone tanto tempo fa.",
+        "detail": "Gli studenti esplorano la storia di Troia e delle colonie greche per vedere come i luoghi antichi abbiano influenzato la storia successiva."
+      },
+      "h3": {
+        "title": "Mitologia greca",
+        "text": "Incontrare eroi, mostri e dèi.",
+        "detail": "Gli studenti leggono e raccontano con parole proprie miti come l'Odissea e la leggenda di Partenope."
+      },
+      "h4": {
+        "title": "Geografia",
+        "text": "Leggere le mappe e seguire una rotta.",
+        "detail": "Gli studenti localizzano mari, stretti e città e ripercorrono il viaggio dai Dardanelli a Napoli."
+      },
+      "h5": {
+        "title": "Competenze digitali",
+        "text": "Usare gli strumenti digitali in modo sicuro e creativo.",
+        "detail": "Gli studenti realizzano storyboard, registrazioni e animazioni e imparano a condividere i lavori online in modo responsabile."
+      },
+      "h6": {
+        "title": "Collaborazione",
+        "text": "Lavorare come un'unica squadra oltre i confini.",
+        "detail": "Gruppi misti si scambiano disegni, messaggi e idee e li uniscono in prodotti condivisi."
+      },
+      "h7": {
+        "title": "Comunicazione in lingua straniera",
+        "text": "Usare l'inglese e le lingue dei partner in situazioni reali.",
+        "detail": "Gli studenti salutano, chiedono e rispondono con frasi semplici e costruiscono un vocabolario in quattro lingue."
+      },
+      "h8": {
+        "title": "Creatività",
+        "text": "Immaginare, progettare e realizzare.",
+        "detail": "Gli studenti disegnano, costruiscono un modello di cavallo, scrivono storie e inventano modi di presentare ciò che imparano."
+      },
+      "h9": {
+        "title": "Pensiero critico",
+        "text": "Porsi domande e confrontare le fonti.",
+        "detail": "Gli studenti si chiedono che cosa sia leggenda e che cosa sia storia e discutono di come conosciamo il passato."
+      },
+      "h10": {
+        "title": "Comprensione interculturale",
+        "text": "Rispettare e apprezzare le differenze.",
+        "detail": "Gli studenti conoscono le scuole, le tradizioni e le lingue degli altri e scoprono ciò che hanno in comune."
+      }
+    },
+    "about": {
+      "title": "Il progetto",
+      "subtitle": "Un viaggio culturale, geografico e mitologico che unisce studenti di Türkiye e Italia.",
+      "tabsLabel": "Sezioni sul progetto",
+      "tab": {
+        "overview": "Panoramica",
+        "goals": "Obiettivi",
+        "groups": "Gruppi e attività",
+        "team": "Partner e team"
+      },
+      "ov": {
+        "title": "Che cos'è questo progetto?",
+        "p1": "\"Dai Dardanelli al Golfo di Napoli\" è un progetto eTwinning in cui studenti di Türkiye e Italia navigano insieme tra miti, geografia e storia, seguendo la rotta di Ulisse da Troia al Golfo di Napoli.",
+        "p2": "Circa cinquanta studenti di tre fasce d'età lavorano in quattro lingue: inglese, italiano, turco e spagnolo. I più piccoli imparano con immagini e giochi, i più grandi fanno ricerche e scrivono, e un gruppo STEAM di studenti senior costruisce e anima un Cavallo di Troia.",
+        "p3": "Il lavoro si svolge in cinque fasi, dal primo incontro di gennaio fino a una festa finale e a un e-book multimediale condiviso a maggio.",
+        "ctaJourney": "Esplora il viaggio",
+        "ctaPhases": "Scopri le cinque fasi"
+      },
+      "need": {
+        "title": "Informazioni ancora richieste al gruppo di progetto",
+        "intro": "Il prototipo usa contenuti di esempio chiaramente indicati. Questi elementi devono provenire dal progetto reale prima della pubblicazione:",
+        "n1": "Nome ufficiale della scuola partner italiana",
+        "n2": "Nomi degli insegnanti responsabili (solo con autorizzazione)",
+        "n3": "Nome ufficiale della scuola primaria in Türkiye",
+        "n4": "Loghi e fotografie delle scuole (con autorizzazione)",
+        "n5": "Lavori reali degli studenti, con consenso alla pubblicazione",
+        "n6": "Date e anno definitivi del progetto"
+      }
+    },
+    "team": {
+      "title": "Scuole partner e team",
+      "intro": "Le scuole che navigano insieme. I dati mancanti compaiono come segnaposto chiaramente indicati finché non vengono forniti.",
+      "notice": "Loghi, profili degli insegnanti e descrizioni sono segnaposto e testi di esempio. Nulla qui è ancora un'informazione ufficiale.",
+      "logo": "Segnaposto per il logo",
+      "logoShort": "Logo",
+      "teacher": "Profilo dell'insegnante",
+      "teacherTbd": "Da aggiungere",
+      "placeholderIt": "Scuola partner – Italia",
+      "placeholderTr": "Scuola partner – Türkiye",
+      "country": {
+        "it": "Italia",
+        "tr": "Türkiye"
+      },
+      "contribution": "Contributo al progetto",
+      "desc": {
+        "it-1": "Una scuola di Napoli che co-progetta il progetto e porta nel viaggio la leggenda di Partenope e il Golfo di Napoli.",
+        "tr-1": "Una scuola secondaria di Çerkezköy i cui studenti senior fanno parte del gruppo STEAM e fanno da tutor ai più piccoli.",
+        "tr-2": "Una scuola primaria di Çerkezköy i cui giovani esploratori scoprono parole, storie e arte."
+      },
+      "contrib": {
+        "it-1": {
+          "c1": "Condivide la leggenda di Partenope e le storie locali.",
+          "c2": "Co-progetta attività e materiali.",
+          "c3": "Contribuisce con disegni e idee per il gioco di ruolo."
+        },
+        "tr-1": {
+          "c1": "Costruisce il modello del Cavallo di Troia e lo storyboard.",
+          "c2": "Realizza l'animazione digitale.",
+          "c3": "Guida i più piccoli come tutor tra pari."
+        },
+        "tr-2": {
+          "c1": "Crea vocabolari illustrati e cartoline.",
+          "c2": "Gioca a memory multilingue.",
+          "c3": "Condivide disegni con la classe partner."
+        }
+      }
+    },
+    "milestones": {
+      "label": "Tappa dimostrativa",
+      "m1": "Gennaio – Presentazione e preparazione del progetto",
+      "m2": "Febbraio – Alla scoperta di Troia e dei Dardanelli",
+      "m3": "Marzo – Alla scoperta di Ulisse e del Mediterraneo",
+      "m4": "Aprile – Alla scoperta di Napoli e di Partenope",
+      "m5": "Maggio – Prodotti finali, presentazioni e valutazione del progetto"
+    },
+    "quizUi": {
+      "teaserTitle": "Metti alla prova le tue conoscenze ed entra in classifica",
+      "teaserText": "Un quiz casuale su Troia, Ulisse, miti, Mediterraneo e Napoli, con livelli, categorie e un timer facoltativo.",
+      "teaserCta": "Inizia il quiz",
+      "intro": "Scegli che cosa vuoi esercitare. A ogni partita le domande si mescolano, quindi ogni tentativo è diverso.",
+      "categoryLabel": "Categoria",
+      "allCategories": "Tutte le categorie",
+      "difficultyLabel": "Difficoltà",
+      "allLevels": "Tutti i livelli",
+      "countLabel": "Numero di domande",
+      "timedLabel": "Sfida a tempo ({{s}} secondi per domanda)",
+      "start": "Inizia il quiz",
+      "poolInfo": "{{n}} domande corrispondono alla tua scelta",
+      "notEnough": "Nessuna domanda corrisponde a questa scelta. Prova un'altra categoria o un altro livello.",
+      "cat": {
+        "history": "Storia",
+        "mythology": "Mitologia",
+        "geography": "Geografia",
+        "culture": "Cultura",
+        "project": "Conoscenza del progetto",
+        "discoveries": "Scoperte educative"
+      },
+      "level": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzato"
+      },
+      "type": {
+        "mc": "Scelta multipla",
+        "tf": "Vero o falso",
+        "image": "Domanda con immagine"
+      },
+      "true": "Vero",
+      "false": "Falso",
+      "imageAlt": "Illustrazione per questa domanda",
+      "questionOf": "Domanda {{n}} di {{total}}",
+      "score": "Punteggio: {{score}}",
+      "progress": "Avanzamento del quiz",
+      "streak": "{{n}} di fila!",
+      "timeLeft": "{{s}} s rimasti",
+      "timeUp": "Tempo scaduto. La risposta esatta è mostrata qui sotto.",
+      "correct": "Esatto!",
+      "wrong": "Non proprio.",
+      "answerWas": "Risposta esatta: {{answer}}",
+      "next": "Domanda successiva",
+      "seeResults": "Vedi il mio risultato",
+      "quit": "Interrompi e torna indietro",
+      "cheerOk": [
+        "Bravo!",
+        "Ottima risposta!",
+        "Conosci bene la rotta!",
+        "Eccellente!"
+      ],
+      "cheerNo": [
+        "Buon tentativo, ora lo sai!",
+        "Continua a esplorare, stai imparando.",
+        "Ogni viaggio ha qualche onda."
+      ],
+      "half": "Siamo a metà strada. Continua a navigare!",
+      "resultTitle": "Il tuo risultato",
+      "scoreLine": "{{correct}} risposte esatte su {{total}}",
+      "accuracy": "Precisione",
+      "correctLabel": "Esatte",
+      "incorrectLabel": "Sbagliate",
+      "totalLabel": "Domande",
+      "completed": "Quiz completato",
+      "byCategory": "Risultati per categoria",
+      "personalBest": "Record personale: {{p}}%",
+      "newBest": "Nuovo record personale!",
+      "previous": "Tentativi precedenti su questo dispositivo",
+      "noPrevious": "Questo è il tuo primo tentativo su questo dispositivo.",
+      "tier": {
+        "top": "Perfetto! Sei un vero navigatore del Mediterraneo.",
+        "mid": "Bravo! Conosci bene la rotta. Riprova per trovare le ultime risposte.",
+        "low": "Un buon inizio! Leggi le tappe del viaggio e la biblioteca, poi riprova."
+      },
+      "restart": "Gioca ancora",
+      "changeSettings": "Cambia le impostazioni",
+      "submitTitle": "Aggiungi il tuo risultato alla classifica",
+      "nickname": "Soprannome",
+      "nicknameHint": "Usa un soprannome inventato. Non scrivere mai il tuo vero nome, la scuola o altri dati personali.",
+      "nicknameInvalid": "Usa da 3 a 20 lettere, numeri, spazi o trattini.",
+      "submit": "Invia il mio risultato",
+      "submitted": "Risultato aggiunto alla classifica {{mode}}.",
+      "submitError": "Non è stato possibile inviare il risultato. È stato salvato su questo dispositivo.",
+      "lbLive": "online",
+      "lbLocal": "dimostrativa locale",
+      "statEasy": "Di solito si risponde bene",
+      "statHard": "Spesso è una sfida",
+      "statNone": "Ancora poche risposte",
+      "statScope": "In base a {{n}} risposte ({{scope}})",
+      "scopeLive": "tutti i giocatori",
+      "scopeLocal": "questo dispositivo",
+      "bank": {
+        "q7": {
+          "q": "Troia era un vero sito archeologico, situato nell'attuale Türkiye.",
+          "e": "Le rovine di Troia si trovano vicino a Çanakkale e sono Patrimonio dell'Umanità UNESCO."
+        },
+        "q8": {
+          "q": "Quanti strati principali di insediamento hanno individuato gli archeologi a Troia?",
+          "o0": "Tre",
+          "o1": "Nove",
+          "o2": "Venti",
+          "e": "Sono stati individuati nove strati principali, costruiti uno sull'altro nel corso di millenni."
+        },
+        "q9": {
+          "q": "Quale re persiano fece costruire un ponte di barche sull'Ellesponto nel 480 a.C.?",
+          "o0": "Serse",
+          "o1": "Alessandro",
+          "o2": "Pericle",
+          "e": "Serse attraversò l'Ellesponto (gli attuali Dardanelli) su un ponte di barche."
+        },
+        "q10": {
+          "q": "Il Vesuvio eruttò nel 79 d.C. e seppellì Pompei ed Ercolano.",
+          "e": "L'eruzione del 79 d.C. seppellì entrambe le città romane sotto cenere e materiale vulcanico."
+        },
+        "q11": {
+          "q": "Nel racconto, il Cavallo di Troia era pieno di soldati greci nascosti.",
+          "e": "I guerrieri greci si nascosero nel cavallo di legno e di notte aprirono le porte di Troia."
+        },
+        "q12": {
+          "q": "Quale gigante con un occhio solo incontrò Ulisse nell'Odissea?",
+          "o0": "Polifemo",
+          "o1": "Scilla",
+          "o2": "Circe",
+          "e": "Polifemo era un gigante con un occhio solo, un Ciclope, che chiuse Ulisse e i suoi compagni in una caverna."
+        },
+        "q13": {
+          "q": "Come ascoltò Ulisse il canto delle Sirene senza pericolo?",
+          "o0": "Si tappò le orecchie con la cera",
+          "o1": "Si fece legare all'albero della nave",
+          "o2": "Chiuse gli occhi",
+          "e": "Si fece legare all'albero maestro, mentre l'equipaggio si tappava le orecchie con la cera."
+        },
+        "q14": {
+          "q": "Quale luogo suggerisce questa immagine?",
+          "o0": "Il Golfo di Napoli",
+          "o1": "I Dardanelli",
+          "o2": "L'antica Troia",
+          "e": "Una baia con il Vesuvio sullo sfondo è la veduta tipica del Golfo di Napoli."
+        },
+        "q15": {
+          "q": "Quale stretto si trova tra la Sicilia e la penisola italiana?",
+          "o0": "Lo Stretto di Messina",
+          "o1": "I Dardanelli",
+          "o2": "Il Bosforo",
+          "e": "Lo Stretto di Messina separa la Sicilia dalla Calabria."
+        },
+        "q16": {
+          "q": "Quale mare si trova tra la Grecia e la Türkiye?",
+          "o0": "Il Mar Egeo",
+          "o1": "Il Mar Nero",
+          "o2": "Il Mar Rosso",
+          "e": "Il Mar Egeo si trova tra la Grecia continentale e la costa dell'Anatolia."
+        },
+        "q17": {
+          "q": "I Dardanelli collegano direttamente il Mar Nero al Mar Egeo.",
+          "e": "Falso. I Dardanelli collegano il Mar Egeo al Mar di Marmara; il Bosforo conduce poi al Mar Nero."
+        },
+        "q18": {
+          "q": "Quale città fu chiamata in origine Parthenope, dal nome di una sirena?",
+          "o0": "Napoli",
+          "o1": "Atene",
+          "o2": "Istanbul",
+          "e": "Secondo la leggenda, il primo insediamento di Napoli prese il nome dalla sirena Partenope."
+        },
+        "q19": {
+          "q": "Quale antica città fanno pensare queste mura?",
+          "o0": "Troia",
+          "o1": "Napoli",
+          "o2": "Atene",
+          "e": "Mura sopra una pianura sono l'immagine classica di Troia e del suo lungo assedio."
+        },
+        "q20": {
+          "q": "Gli abitanti di Napoli sono talvolta chiamati poeticamente \"partenopei\", dalla sirena Partenope.",
+          "e": "L'aggettivo \"partenopeo\" richiama la leggenda di Partenope."
+        },
+        "q21": {
+          "q": "Come chiamavano i Greci le loro colonie nell'Italia meridionale?",
+          "o0": "Magna Grecia",
+          "o1": "Asia Minore",
+          "o2": "Ellesponto",
+          "e": "Magna Grecia significa \"Grande Grecia\"."
+        },
+        "q22": {
+          "q": "Quali due paesi sono collegati dal nostro progetto eTwinning?",
+          "o0": "Türkiye e Italia",
+          "o1": "Spagna e Grecia",
+          "o2": "Francia ed Egitto",
+          "e": "Nel progetto lavorano insieme studenti di Türkiye e Italia."
+        },
+        "q23": {
+          "q": "Quali quattro lingue usa il progetto?",
+          "o0": "Inglese, italiano, turco e spagnolo",
+          "o1": "Inglese, francese, tedesco e greco",
+          "o2": "Italiano, latino, arabo e russo",
+          "e": "Il sito funziona in inglese, italiano, turco e spagnolo."
+        },
+        "q24": {
+          "q": "Che cosa costruirà il gruppo STEAM?",
+          "o0": "Un modello del Cavallo di Troia",
+          "o1": "Una piramide",
+          "o2": "Un faro",
+          "e": "Il gruppo creativo STEAM costruisce il modello fisico del Cavallo di Troia."
+        },
+        "q25": {
+          "q": "Il progetto è organizzato in cinque fasi.",
+          "e": "Le fasi sono cinque, da geografia e mitologia fino alla festa finale e all'e-book."
+        },
+        "q26": {
+          "q": "Qual è il prodotto finale del progetto?",
+          "o0": "Un e-book multimediale",
+          "o1": "Un giornale stampato",
+          "o2": "Un gioco da tavolo",
+          "e": "L'intero viaggio è raccolto in un e-book multimediale finale."
+        },
+        "q27": {
+          "q": "Che cosa significa \"mare\" in italiano?",
+          "o0": "Mare",
+          "o1": "Cavallo",
+          "o2": "Nave",
+          "e": "Mare è la parola italiana per \"sea\". In turco si dice deniz e in spagnolo mar."
+        },
+        "q28": {
+          "q": "Come si dice \"nave\" in turco?",
+          "o0": "Gemi",
+          "o1": "Deniz",
+          "o2": "At",
+          "e": "Gemi significa nave. Deniz è il mare e at è il cavallo."
+        },
+        "q29": {
+          "q": "Quale parola spagnola significa \"cavallo\"?",
+          "o0": "Caballo",
+          "o1": "Barco",
+          "o2": "Mar",
+          "e": "Caballo è il cavallo, barco la nave e mar il mare."
+        },
+        "q30": {
+          "q": "Uno storyboard è una serie di disegni che pianifica un'animazione o un film.",
+          "e": "Lo storyboard mostra una storia fotogramma per fotogramma prima di animarla."
+        },
+        "q31": {
+          "q": "A chi è tradizionalmente attribuita l'Odissea?",
+          "o0": "Omero",
+          "o1": "Virgilio",
+          "o2": "Erodoto",
+          "e": "La tradizione attribuisce l'Odissea a Omero; Virgilio scrisse l'Eneide in latino."
+        },
+        "q1": {
+          "q": "Quale stretto collega il Mar Egeo al Mar di Marmara?",
+          "o0": "I Dardanelli",
+          "o1": "Il Bosforo",
+          "o2": "Lo Stretto di Messina",
+          "e": "I Dardanelli, chiamati Ellesponto nell'antichità, sono lo stretto da cui inizia il nostro viaggio."
+        },
+        "q2": {
+          "q": "Chi avrebbe avuto l'idea del cavallo di legno?",
+          "o0": "Achille",
+          "o1": "Ulisse",
+          "o2": "Ettore",
+          "e": "Nel racconto, l'astuto Ulisse ideò il cavallo di legno."
+        },
+        "q3": {
+          "q": "Quale poema antico racconta il viaggio di ritorno durato dieci anni?",
+          "o0": "L'Iliade",
+          "o1": "L'Eneide",
+          "o2": "L'Odissea",
+          "e": "L'Odissea segue Ulisse nel suo lungo ritorno a Itaca."
+        },
+        "q4": {
+          "q": "Chi è Partenope nella leggenda di Napoli?",
+          "o0": "Una sirena",
+          "o1": "Un Ciclope",
+          "o2": "Un centauro",
+          "e": "Partenope è una sirena il cui nome è legato alle origini di Napoli."
+        },
+        "q5": {
+          "q": "Quale vulcano domina il Golfo di Napoli?",
+          "o0": "L'Etna",
+          "o1": "Lo Stromboli",
+          "o2": "Il Vesuvio",
+          "e": "Il Vesuvio si innalza sopra il Golfo di Napoli."
+        },
+        "q6": {
+          "q": "Che cosa significa il nome greco \"Neapolis\"?",
+          "o0": "Baia dorata",
+          "o1": "Città nuova",
+          "o2": "Porto sicuro",
+          "e": "Neapolis unisce le parole greche per \"nuovo\" e \"città\"."
+        }
+      },
+      "title": "Quiz del viaggio",
+      "pageIntro": "Metti alla prova ciò che sai su Troia, Ulisse, miti, Mediterraneo e Napoli. Le domande si mescolano a ogni tentativo."
+    },
+    "leaderboard": {
+      "title": "Classifica",
+      "subtitle": "I giocatori sono ordinati per precisione: risposte esatte divise per domande risposte.",
+      "modeLive": "CLASSIFICA ONLINE IN DIRETTA",
+      "modeLocal": "CLASSIFICA DIMOSTRATIVA LOCALE",
+      "noteLive": "Collegata al database online condiviso. I risultati provengono da tutti i giocatori che li hanno inviati.",
+      "noteLocal": "I risultati sono salvati solo in questo browser. Altri visitatori, computer o scuole non possono vederli. Non è stato collegato un servizio online.",
+      "connecting": "Connessione in corso…",
+      "fallback": "Il servizio online non è raggiungibile, quindi viene mostrata la classifica dimostrativa locale.",
+      "rank": "Posizione",
+      "nickname": "Soprannome",
+      "accuracy": "Precisione",
+      "correct": "Esatte",
+      "quizzes": "Quiz",
+      "answered": "Risposte",
+      "updated": "Ultimo risultato",
+      "empty": "Ancora nessun risultato",
+      "emptyHint": "Completa un quiz e invia il tuo risultato per avviare la classifica.",
+      "refresh": "Aggiorna",
+      "rules": "Ordinata per precisione. A parità: più domande risposte, poi il risultato più recente.",
+      "you": "tu",
+      "category": "Categoria migliore",
+      "privacy": "Vengono mostrati solo soprannomi anonimi. Non usare nomi veri."
+    },
+    "library": {
+      "title": "Biblioteca digitale",
+      "intro": "Risorse di apprendimento brevi e leggibili su Troia, Ulisse, il Mediterraneo e Napoli. Apri una scheda per leggerla in questa pagina.",
+      "notice": "Questi testi didattici sono stati scritti per il prototipo e non sono documenti ufficiali del progetto. I file scaricabili compaiono più sotto solo quando gli insegnanti caricano file reali.",
+      "searchPlaceholder": "Cerca risorse",
+      "catLabel": "Categoria",
+      "typeLabel": "Tipo",
+      "levelLabel": "Livello",
+      "count": "{{n}} risorse su {{total}}",
+      "preview": "Leggi l'anteprima",
+      "languages": "Lingue",
+      "level": "Livello",
+      "cat": {
+        "history": "Storia",
+        "mythology": "Mitologia",
+        "geography": "Geografia",
+        "classroom": "Per la classe"
+      },
+      "type": {
+        "guide": "Guida",
+        "worksheet": "Scheda di lavoro",
+        "activity": "Scheda di attività",
+        "glossary": "Glossario",
+        "story": "Racconto"
+      },
+      "levels": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzato"
+      },
+      "tag": {
+        "history": "Storia",
+        "myth": "Mito e leggenda",
+        "practical": "In classe"
+      },
+      "tagNote": {
+        "history": "Basato su conoscenze storiche e archeologiche.",
+        "myth": "Un racconto della tradizione, non un resoconto di fatti.",
+        "practical": "Un'idea pratica per la classe."
+      },
+      "objectives": "Obiettivi di apprendimento",
+      "facts": "Dati chiave",
+      "uploaded": "File caricati dal progetto",
+      "uploadedHint": "Qui compaiono documenti, racconti e audio reali pubblicati da insegnanti e studenti.",
+      "glossaryHead": "Parola",
+      "r1": {
+        "title": "Introduzione a Ulisse",
+        "text": "Incontra l'astuto eroe dell'Odissea e il suo lungo ritorno a casa.",
+        "h1": "Chi è Ulisse?",
+        "b1": "Ulisse è il nome latino di Odisseo, re di Itaca nella tradizione greca. Nei racconti combatte a Troia e poi impiega dieci anni per tornare a casa, incontrando giganti, maghe e Sirene dal canto ammaliante.",
+        "h2": "Perché si racconta ancora la sua storia?",
+        "b2": "L'Odissea è uno dei poemi più antichi e amati della letteratura europea, tradizionalmente attribuito a Omero. Il suo eroe è coraggioso, ma soprattutto ingegnoso, e da quasi tremila anni i lettori apprezzano la sua astuzia.",
+        "f1": "L'Odissea è divisa in 24 libri.",
+        "f2": "I Romani chiamavano l'eroe Ulisse.",
+        "o1": "Raccontare in ordine tre avventure di Ulisse.",
+        "o2": "Spiegare perché è considerato astuto."
+      },
+      "r2": {
+        "title": "La guerra di Troia",
+        "text": "L'assedio di Troia, tra storia, poesia e leggenda.",
+        "h1": "Che cosa ci dicono storia e archeologia",
+        "b1": "Troia era una vera città vicino all'ingresso dei Dardanelli. Gli archeologi hanno scoperto che fu distrutta e ricostruita più volte. Se una grande guerra come quella dei poemi sia davvero avvenuta è ancora oggetto di discussione tra gli studiosi.",
+        "h2": "La leggenda",
+        "b2": "Nei poemi i Greci assediano Troia per dieci anni. Alla fine lasciano un enorme cavallo di legno davanti alle porte. I soldati nascosti escono di notte, aprono le porte e la città cade.",
+        "f1": "Il cavallo di legno non è descritto nell'Iliade.",
+        "f2": "La guerra è raccontata in poemi scritti molto dopo i possibili eventi.",
+        "o1": "Distinguere ciò che sappiamo da ciò che dice la leggenda.",
+        "o2": "Raccontare con parole proprie la storia del cavallo di legno."
+      },
+      "r3": {
+        "title": "L'antica Troia",
+        "text": "Una città sepolta sotto le proprie rovine, strato dopo strato.",
+        "h1": "Una città costruita più volte",
+        "b1": "A Troia nuovi insediamenti furono costruiti sopra quelli più antichi, così la collina crebbe nel tempo. Gli archeologi individuano nove strati principali, dall'età del Bronzo antica all'epoca romana.",
+        "h2": "Troia oggi",
+        "b2": "Il sito vicino a Çanakkale è Patrimonio dell'Umanità UNESCO dal 1998. I visitatori possono camminare lungo le antiche mura e vedere un grande cavallo di legno moderno.",
+        "f1": "Sono stati individuati nove strati principali.",
+        "f2": "Gli scavi iniziarono negli anni Settanta dell'Ottocento.",
+        "o1": "Spiegare come una collina di rovine cresce strato dopo strato.",
+        "o2": "Trovare Troia su una carta della Türkiye."
+      },
+      "r4": {
+        "title": "I Dardanelli",
+        "text": "Lo stretto da cui inizia il nostro viaggio.",
+        "h1": "Geografia e storia",
+        "b1": "I Dardanelli sono uno stretto lungo circa 61 km che unisce il Mar Egeo al Mar di Marmara. Separano l'Europa dall'Asia. Gli antichi scrittori lo chiamavano Ellesponto e da migliaia di anni eserciti, mercanti e marinai lo attraversano.",
+        "h2": "Le leggende dello stretto",
+        "b2": "Un mito racconta che una fanciulla di nome Elle cadde in acqua da un ariete d'oro e diede il nome allo stretto. Un altro racconta di Leandro, che ogni notte lo attraversava a nuoto per incontrare Ero.",
+        "f1": "È largo da circa 1,2 a 6 km.",
+        "f2": "Ellesponto significa \"Mare di Elle\".",
+        "o1": "Nominare i due mari che lo stretto collega.",
+        "o2": "Descrivere una leggenda sul suo nome."
+      },
+      "r5": {
+        "title": "Mitologia greca: chi è chi",
+        "text": "Un piccolo glossario di eroi, mostri e creature del mare.",
+        "h1": "Eroi e aiutanti",
+        "b1": "Odisseo è l'eroe astuto. Penelope lo aspetta a Itaca. Atena, dea della saggezza, lo aiuta in molte storie. Poseidone, dio del mare, rende difficile il suo viaggio.",
+        "h2": "Mostri ed esseri magici",
+        "b2": "Polifemo è un gigante con un occhio solo. Circe è una maga. Scilla e Cariddi sono pericoli del mare. Le Sirene cantano canti che attirano i marinai verso gli scogli.",
+        "f1": "Poseidone era il dio del mare.",
+        "f2": "Le Sirene furono immaginate in origine con il corpo di uccello.",
+        "o1": "Abbinare cinque personaggi alle loro storie.",
+        "o2": "Dire quali personaggi aiutano e quali creano problemi."
+      },
+      "r6": {
+        "title": "Il Mar Mediterraneo",
+        "text": "Mari, stretti e coste lungo la rotta di Ulisse.",
+        "h1": "Un mare tra i continenti",
+        "b1": "Il Mediterraneo si trova tra Europa, Africa e Asia. La nostra rotta attraversa il Mar Egeo, il Mediterraneo aperto, lo Stretto di Messina e il Mar Tirreno prima di arrivare al Golfo di Napoli.",
+        "h2": "Un mare di collegamenti",
+        "b2": "Per migliaia di anni le navi hanno trasportato merci, lingue e idee tra le sue coste. I coloni greci fondarono città nell'Italia meridionale, una regione poi chiamata Magna Grecia.",
+        "f1": "Magna Grecia significa \"Grande Grecia\".",
+        "f2": "Lo Stretto di Messina è largo solo circa 3 km nel punto più stretto.",
+        "o1": "Nominare quattro mari o stretti della rotta.",
+        "o2": "Spiegare perché il mare univa le persone."
+      },
+      "r7": {
+        "title": "Napoli e la sua storia culturale",
+        "text": "Una città fondata da coloni greci e plasmata da molti popoli.",
+        "h1": "Da colonia greca a città moderna",
+        "b1": "I coloni greci fondarono qui una città che fu poi chiamata Neapolis, \"città nuova\". Romani, Normanni, dominatori spagnoli e molti altri lasciarono il loro segno a Napoli, ed è per questo che la città è piena di strati di storia.",
+        "h2": "Una cultura viva",
+        "b2": "Napoli è nota per la musica, il teatro, il cibo e le strade vivaci. Vicino alla città il Vesuvio eruttò nel 79 d.C. e seppellì Pompei ed Ercolano, che si possono ancora visitare.",
+        "f1": "Neapolis in greco significa \"città nuova\".",
+        "f2": "Pompei fu sepolta nel 79 d.C.",
+        "o1": "Spiegare l'origine del nome Napoli.",
+        "o2": "Nominare due tracce del passato in città."
+      },
+      "r8": {
+        "title": "La leggenda di Partenope",
+        "text": "La sirena che diede a Napoli il suo primo nome.",
+        "h1": "La leggenda",
+        "b1": "Partenope era una sirena che non riuscì a incantare Ulisse con il suo canto. Secondo la leggenda si gettò in mare e il suo corpo fu portato sull'isolotto di Megaride. Il primo insediamento lì fu chiamato Parthenope in sua memoria.",
+        "h2": "Dalla leggenda all'identità della città",
+        "b2": "Megaride è oggi il luogo di Castel dell'Ovo. La leggenda non è storia, ma aiuta i napoletani a raccontare la loro città, ed essi sono talvolta chiamati \"partenopei\".",
+        "f1": "Castel dell'Ovo sorge su Megaride.",
+        "f2": "Nell'arte greca antica le Sirene avevano il corpo di uccello.",
+        "o1": "Raccontare la leggenda in quattro frasi.",
+        "o2": "Spiegare perché le città mantengono vive le leggende."
+      },
+      "r9": {
+        "title": "Leggere le carte storiche",
+        "text": "Come leggere una carta antica e confrontarla con una moderna.",
+        "h1": "Che cosa mostrano le carte antiche",
+        "b1": "Le carte antiche mostrano spesso il mondo come lo comprendevano i cartografi. Coste e città possono trovarsi in posti insoliti e mostri marini possono decorare gli oceani. Ci parlano di conoscenza e immaginazione della loro epoca.",
+        "h2": "Provalo in classe",
+        "b2": "Confronta una carta antica del Mediterraneo con una moderna. Trova i Dardanelli, Troia, Messina e Napoli su entrambe e annota una differenza e una somiglianza.",
+        "f1": "Le carte antiche uniscono conoscenza e immaginazione.",
+        "f2": "Nelle carte antiche il nord non è sempre in alto.",
+        "o1": "Trovare tre luoghi su una carta antica e una moderna.",
+        "o2": "Descrivere due differenze tra le carte."
+      },
+      "r10": {
+        "title": "Schede di lavoro e di attività del progetto",
+        "text": "Idee per schede: un diario di bordo, il disegno di una sirena e il progetto di un cavallo.",
+        "h1": "Il mio diario di bordo",
+        "b1": "Per ogni tappa del viaggio scrivi il nome del luogo, una cosa che hai imparato e una domanda che ti resta. Alla fine scegli la tappa preferita e spiega perché.",
+        "h2": "Disegna e progetta",
+        "b2": "Disegna una sirena con una breve didascalia oppure progetta un modello di cavallo: disegnalo di profilo, elenca i materiali e dividi i compiti. Chiedi aiuto a un adulto per forbici e colla.",
+        "f1": "Le schede vanno bene per tutti e tre i gruppi di studenti.",
+        "f2": "Le didascalie brevi si possono scrivere in due lingue.",
+        "o1": "Completare un diario di bordo per due tappe.",
+        "o2": "Progettare un modello prima di costruirlo."
+      },
+      "r11": {
+        "title": "Vocabolario: mini glossario in quattro lingue",
+        "text": "Parole quotidiane del viaggio in inglese, italiano, turco e spagnolo.",
+        "h1": "Come usare il glossario",
+        "b1": "Pronuncia ogni parola ad alta voce con un compagno, poi usala in una cartolina, in un dialogo o in un gioco di memoria. Nota quali parole sono simili tra le lingue.",
+        "h2": "Amplia l'elenco",
+        "b2": "Aggiungi due parole tue all'elenco e chiedi a una classe partner come si dicono. Quale parola è la più difficile da pronunciare?",
+        "f1": "Nel progetto si usano quattro lingue.",
+        "f2": "Le parole simili aiutano a imparare più in fretta.",
+        "o1": "Dire dieci parole in due lingue.",
+        "o2": "Creare una cartolina con una didascalia in quattro lingue."
+      },
+      "r12": {
+        "title": "Narrazione digitale e materiali di presentazione",
+        "text": "Pianifica uno storyboard, un fumetto o una breve presentazione.",
+        "h1": "Pianifica prima di creare",
+        "b1": "Inizia con uno storyboard: sei riquadri con un disegno e una breve frase ciascuno. Decidi inizio, svolgimento e fine prima di usare uno strumento digitale.",
+        "h2": "Presenta con sicurezza",
+        "b2": "Dedica ogni diapositiva a una sola idea, usa immagini grandi e frasi brevi ed esercitati a voce alta. Cita le fonti e condividi solo lavori approvati dagli insegnanti.",
+        "f1": "Lo storyboard pianifica una storia riquadro per riquadro.",
+        "f2": "Una sola idea per diapositiva è più facile da seguire.",
+        "o1": "Creare uno storyboard di sei riquadri.",
+        "o2": "Presentarlo in due minuti."
+      }
+    }
+  },
+  "theme": {
+    "cordLabel": "Tira il cordino per passare dal tema chiaro a quello scuro",
+    "hintToDark": "Tira per spegnere la luce (tema scuro)",
+    "hintToLight": "Tira per accendere la luce (tema chiaro)",
+    "switchToDark": "Tema scuro",
+    "switchToLight": "Tema chiaro",
+    "announceDark": "Tema scuro attivato",
+    "announceLight": "Tema chiaro attivato"
   }
 }

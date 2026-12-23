@@ -1,8 +1,7 @@
 {
   "brand": {
-    "title": "From the Dardanelles to the Gulf of Naples",
-    "short": "Dardanelles to Naples",
-    "tagline": "An Intercultural Journey Between Türkiye and Italy"
+    "short": "Sailing with Ulysses",
+    "subtitle": "An Intercultural Journey Between Türkiye and Italy"
   },
   "nav": {
     "home": "Home",
@@ -12,174 +11,1599 @@
     "library": "Digital Library",
     "about": "About the Project",
     "explore": "Explore Journey",
+    "language": "Language",
     "main": "Main navigation",
-    "language": "Choose language",
+    "homeAria": "Sailing with Ulysses — home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "login": "Teacher & student login",
+    "quiz": "Quiz",
+    "quizAria": "Go to the quiz and leaderboard"
+  },
+  "languages": {
+    "en": "English",
+    "it": "Italian",
+    "tr": "Turkish",
+    "es": "Spanish"
   },
   "hero": {
     "title": "From the Dardanelles to the Gulf of Naples",
     "subtitle": "Sailing with Ulysses, Troy and Partenope",
     "description": "Two countries. Four languages. One Mediterranean journey. Discover the myths, geography, history, and creativity connecting students from Türkiye and Italy.",
-    "cta1": "Explore Our Journey",
-    "cta2": "Discover the Project",
+    "ctaJourney": "Explore Our Journey",
+    "ctaProject": "Discover the Project",
     "italy": "Italy",
     "turkiye": "Türkiye",
-    "languages": "ENGLISH • ITALIAN • TURKISH • SPANISH",
-    "art": "Illustration of a sailing ship crossing the Mediterranean from the walls of Troy at the Dardanelles to Vesuvius and the Gulf of Naples, with a siren's tail in the waves."
+    "languagesLabel": "Working languages",
+    "naples": "Gulf of Naples",
+    "troy": "Troy · Dardanelles",
+    "sea": "Mediterranean Sea",
+    "illustrationAlt": "Illustration of Ulysses' ship sailing along a dotted route across the Mediterranean, from the walls of Troy and the wooden horse near the Dardanelles to Mount Vesuvius and the Gulf of Naples, where a seashell recalls the Siren Partenope."
   },
   "welcome": {
+    "eyebrow": "Welcome to our journey",
     "title": "Welcome, Young Explorers!",
-    "text": "Together, we will travel through mythology, discover new cultures, learn languages, and explore the Mediterranean world."
+    "description": "Together, we will travel through mythology, discover new cultures, learn languages, and explore the Mediterranean world.",
+    "slowSoft": "Slow & Soft learning"
   },
-  "glance": {
-    "title": "Project at a Glance",
+  "stats": {
+    "title": "Project at a glance",
     "countries": "Partner countries",
     "languages": "Working languages",
     "groups": "Student groups",
-    "students": "Participating students (approximately)"
+    "students": "Participating students"
   },
   "phases": {
+    "eyebrow": "Our route",
     "title": "Our Five Project Phases",
-    "intro": "Five stops on one voyage, from January to May.",
+    "description": "Five stops on one voyage: from the shores of Troy to the Gulf of Naples, and home again with a book of our own.",
     "phase": "Phase",
     "explore": "Explore Phase",
-    "detailsSoon": "Activities and materials for this phase will be added here.",
-    "p1": {
-      "title": "Geography and Mythology",
-      "text": "Meet the partner schools, discover the geography of the Dardanelles and Naples, and explore the route of Ulysses."
-    },
-    "p2": {
-      "title": "Troy and the Wooden Horse",
-      "text": "Discover the Trojan story, build a multilingual audio vocabulary resource, and begin the physical Trojan Horse model and digital storyboard."
-    },
-    "p3": {
-      "title": "Siren Partenope and Naples",
-      "text": "Explore the legend of Partenope through drawings, artistic creations, storytelling, and role-play."
-    },
-    "p4": {
-      "title": "Competitions and Digital Animation",
-      "text": "Enjoy multilingual memory games and quizzes, and complete the Trojan Horse digital animation."
-    },
-    "p5": {
-      "title": "Final Celebration and E-Book",
-      "text": "Celebrate the collaborative journey, share the results, and prepare the final multimedia e-book."
+    "items": {
+      "p1": {
+        "title": "Geography and Mythology",
+        "desc": "Meet the partner schools, discover the geography of the Dardanelles and Naples, and explore the route of Ulysses."
+      },
+      "p2": {
+        "title": "Troy and the Wooden Horse",
+        "desc": "Discover the Trojan story, build a multilingual audio vocabulary resource, and begin the physical Trojan Horse model and digital storyboard."
+      },
+      "p3": {
+        "title": "Siren Partenope and Naples",
+        "desc": "Explore the legend of Partenope through drawings, artistic creations, storytelling, and role-play."
+      },
+      "p4": {
+        "title": "Competitions and Digital Animation",
+        "desc": "Enjoy multilingual memory games and quizzes, and complete the Trojan Horse digital animation."
+      },
+      "p5": {
+        "title": "Final Celebration and E-Book",
+        "desc": "Celebrate the collaborative journey, share the results, and prepare the final multimedia e-book."
+      }
     }
   },
   "groups": {
+    "eyebrow": "Our crew",
     "title": "Meet Our Student Groups",
-    "a": {
-      "label": "Group A",
-      "name": "Young Explorers",
-      "age": "Under 10 years",
-      "who": "Primary school students",
-      "text": "Illustrated vocabulary, simple English introductions, multilingual postcards, artistic activities, memory games, and storytelling."
-    },
-    "b": {
-      "label": "Group B",
-      "name": "Mediterranean Discoverers",
-      "age": "12–13 years",
-      "who": "Middle school students in Italy and 9th-grade students in Türkiye",
-      "text": "Geographical research, multilingual dictionaries, interactive maps, dialogues, quizzes, and collaborative digital storytelling."
-    },
-    "c": {
-      "label": "Group C",
-      "name": "Creative STEAM Team",
-      "age": "3–4 senior students",
-      "who": "A special group of senior students",
-      "text": "Responsible for the physical Trojan Horse model, the digital storyboard, and the digital animation."
+    "description": "Three groups of different ages sail together, each with its own role on the voyage.",
+    "group": "Group",
+    "items": {
+      "a": {
+        "name": "Young Explorers",
+        "age": "Under 10 years",
+        "audience": "Primary school students.",
+        "listLabel": "Learning activities",
+        "activities": [
+          "Illustrated vocabulary",
+          "Simple English introductions",
+          "Multilingual postcards",
+          "Artistic activities",
+          "Memory games",
+          "Storytelling"
+        ]
+      },
+      "b": {
+        "name": "Mediterranean Discoverers",
+        "age": "12–13 years",
+        "audience": "Middle school students in Italy and 9th-grade students in Türkiye.",
+        "listLabel": "Learning activities",
+        "activities": [
+          "Geographical research",
+          "Multilingual dictionaries",
+          "Interactive maps",
+          "Dialogues",
+          "Quizzes",
+          "Collaborative digital storytelling"
+        ]
+      },
+      "c": {
+        "name": "Creative STEAM Team",
+        "age": "3–4 senior students",
+        "audience": "A special group of senior students.",
+        "listLabel": "Responsibilities",
+        "activities": [
+          "Physical Trojan Horse model",
+          "Digital storyboard",
+          "Digital animation"
+        ]
+      }
     }
   },
   "partners": {
+    "eyebrow": "Two shores, one project",
     "title": "Our International Partners",
-    "intro": "Schools in Naples and Çerkezköy working side by side.",
-    "italy": "Italy — Naples",
-    "turkiye": "Türkiye — Çerkezköy, Tekirdağ",
+    "description": "Schools in Naples and Çerkezköy, connected across the Mediterranean.",
+    "italy": "Italy",
+    "turkiye": "Türkiye",
     "founding": "Founding / Co-designing Partner School",
     "partner1": "Partner School 1",
     "partner2": "Partner School 2",
-    "schoolName": "School name",
-    "officialName": "Official school name",
+    "school": "School",
     "teacher": "Responsible teacher",
-    "tbd": "To be added"
+    "officialPending": "Official school name: to be added",
+    "pendingNote": "information to be confirmed by the partner schools",
+    "partner3": "Partner School 3"
   },
   "goals": {
+    "eyebrow": "Why we sail",
     "title": "Educational Goals",
-    "g1": {
-      "title": "Multilingual development",
-      "text": "Learning and playing with English, Italian, Turkish and Spanish."
-    },
-    "g2": {
-      "title": "Geographical and historical awareness",
-      "text": "Understanding the places and stories that link the Dardanelles and Naples."
-    },
-    "g3": {
-      "title": "Peer learning and STEAM creativity",
-      "text": "Older students guide younger ones while building, drawing and animating."
-    },
-    "g4": {
-      "title": "Intercultural collaboration",
-      "text": "Students and teachers from two countries working as one team."
+    "description": "What students and teachers will gain along the way.",
+    "items": {
+      "multilingual": {
+        "title": "Multilingual development",
+        "desc": "Using English, Italian, Turkish and Spanish in real communication."
+      },
+      "awareness": {
+        "title": "Geographical and historical awareness",
+        "desc": "Understanding the places, myths and history that link the two shores."
+      },
+      "steam": {
+        "title": "Peer learning and STEAM creativity",
+        "desc": "Students of different ages learning from each other while building and creating."
+      },
+      "collaboration": {
+        "title": "Intercultural collaboration",
+        "desc": "Cooperation between students and teachers of partner schools."
+      }
     }
   },
   "showcase": {
-    "title": "Final Project Showcase Preview",
-    "intro": "The outputs students will create together. They will appear here as they are completed.",
-    "soon": "Coming soon",
-    "s1": {
-      "title": "Interactive Ulysses Route Map",
-      "text": "Follow the voyage stop by stop."
-    },
-    "s2": {
-      "title": "Multilingual Audio Dictionary",
-      "text": "Hear key words in four languages."
-    },
-    "s3": {
-      "title": "Trojan Horse Physical Model",
-      "text": "A handmade horse built by the STEAM team."
-    },
-    "s4": {
-      "title": "Partenope Digital Comic",
-      "text": "The legend retold through student art."
-    },
-    "s5": {
-      "title": "Trojan Horse Animation",
-      "text": "A short film made by students."
-    },
-    "s6": {
-      "title": "Final Multimedia E-Book",
-      "text": "The whole journey in one shared book."
+    "eyebrow": "On the horizon",
+    "title": "Final Project Showcase",
+    "description": "The outputs our students will create during the project. Each one will appear here when it is ready.",
+    "items": {
+      "map": {
+        "title": "Interactive Ulysses Route Map",
+        "desc": "An explorable map of the voyage from the Dardanelles to Naples."
+      },
+      "dictionary": {
+        "title": "Multilingual Audio Dictionary",
+        "desc": "Key words in four languages, recorded by the students."
+      },
+      "model": {
+        "title": "Trojan Horse Physical Model",
+        "desc": "A model of the wooden horse built by the STEAM team."
+      },
+      "comic": {
+        "title": "Partenope Digital Comic",
+        "desc": "The legend of the Siren Partenope told in pictures."
+      },
+      "animation": {
+        "title": "Trojan Horse Animation",
+        "desc": "A digital animation created from the students' storyboard."
+      },
+      "ebook": {
+        "title": "Final Multimedia E-Book",
+        "desc": "The whole journey collected in one shared book."
+      }
     }
-  },
-  "footer": {
-    "description": "A cultural, geographical and mythological journey connecting students from Türkiye and Italy.",
-    "shortcuts": "Explore",
-    "countries": "Partner countries",
-    "languages": "Languages",
-    "etwinning": "An eTwinning International Educational Collaboration Project"
-  },
-  "empty": {
-    "back": "Back to home",
-    "notFoundTitle": "This page does not exist",
-    "notFoundText": "The link may be wrong or the page may have moved. Head back to the home page to continue the journey."
   },
   "pages": {
+    "back": "Back to home",
     "journey": {
-      "title": "The interactive map is coming soon",
-      "text": "The Ulysses route map will be built in a later development phase. Until then, follow the five project phases on the home page."
+      "intro": "The interactive journey map from the Dardanelles to the Gulf of Naples."
+    },
+    "phases": {
+      "intro": "Detailed pages for each of the five project phases."
     },
     "gallery": {
-      "title": "No student work yet",
-      "text": "Drawings, models and animations will appear here once students share them."
+      "intro": "Drawings, models and creations made by our students."
     },
     "library": {
-      "title": "The library is empty for now",
-      "text": "Audio vocabulary, storybooks and the final e-book will be collected here."
+      "intro": "The audio dictionary, stories and the final e-book."
     },
     "about": {
-      "title": "Project description coming soon",
-      "text": "A full description of the project, its aims and the partner schools will be added here."
+      "intro": "The aims, partners and story behind this eTwinning project."
     }
+  },
+  "common": {
+    "toBeAdded": "To be added"
+  },
+  "footer": {
+    "description": "A cultural, geographical, historical and mythological journey connecting students from Türkiye and Italy.",
+    "explore": "Explore",
+    "countries": "Partner countries",
+    "languages": "Working languages",
+    "rights": "Project partners"
+  },
+  "content": {
+    "openImage": "Open image: {{title}}",
+    "noCaption": "No caption",
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "readStory": "Read the story",
+    "download": "Open / download",
+    "filterByPhase": "Filter by phase",
+    "allPhases": "All phases",
+    "galleryEmpty": "No works published yet",
+    "libraryEmpty": "The library is still empty",
+    "emptyHint": "Students' work will appear here after a teacher approves it.",
+    "phaseEmpty": "No news or works for this phase yet.",
+    "latestEyebrow": "From the journey",
+    "latestTitle": "Latest from Our Classrooms",
+    "libraryGroups": {
+      "audio": "Audio dictionary",
+      "story": "Stories",
+      "ebook": "E-books",
+      "document": "Documents and resources"
+    }
+  },
+  "admin": {
+    "title": "Project Panel",
+    "viewSite": "View site",
+    "logout": "Log out",
+    "demoNotice": "Demo mode: content is saved only in this browser on this computer. Other people cannot see it yet.",
+    "nav": {
+      "label": "Panel navigation",
+      "dashboard": "Overview",
+      "gallery": "Gallery",
+      "post": "Phase news",
+      "posts": "Phase news",
+      "library": "Library",
+      "review": "Approvals",
+      "users": "Users",
+      "settings": "Site settings"
+    },
+    "status": {
+      "pending": "Waiting for approval",
+      "approved": "Published",
+      "rejected": "Sent back"
+    },
+    "roles": {
+      "teacher": "Teacher",
+      "student": "Student"
+    },
+    "types": {
+      "gallery": "Gallery",
+      "post": "Phase news",
+      "library": "Library"
+    },
+    "libraryKinds": {
+      "audio": "Audio recording",
+      "story": "Story",
+      "ebook": "E-book",
+      "document": "Document"
+    },
+    "common": {
+      "close": "Close",
+      "cancel": "Cancel",
+      "saving": "Saving…",
+      "save": "Save",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDelete": "Delete “{{title}}”? This cannot be undone.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "done": "Done",
+      "actions": "Actions"
+    },
+    "errors": {
+      "invalid_credentials": "Username or password is incorrect.",
+      "forbidden": "You do not have permission for this.",
+      "username_taken": "This username is already in use.",
+      "not_found": "This item no longer exists.",
+      "file_too_large": "The file is too large.",
+      "weak_password": "The password must be at least 6 characters.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Log in",
+      "description": "Teachers and students of the partner schools can log in here to add content to the website.",
+      "setupTitle": "Create the first teacher account",
+      "setupDescription": "No accounts exist yet. The first account is a teacher account; it can then create accounts for other teachers and students.",
+      "setupSubmit": "Create account",
+      "submit": "Log in",
+      "forgot": "Forgot your password? Ask your teacher to reset it."
+    },
+    "users": {
+      "displayName": "Display name",
+      "displayNameHint": "Shown on the website. For students, use the first name only.",
+      "username": "Username",
+      "usernameHint": "3–32 characters: letters, numbers, dot, dash.",
+      "password": "Password",
+      "passwordHint": "At least 6 characters.",
+      "country": "Country",
+      "group": "Student group",
+      "groupCountry": "Group / country",
+      "role": "Role",
+      "generate": "Generate a new password",
+      "create": "Create account",
+      "new": "New account",
+      "description": "Create accounts for students and teachers. Students do not need an email address.",
+      "empty": "No accounts yet",
+      "you": "you",
+      "resetPassword": "Reset password",
+      "confirmReset": "Create a new password for {{name}}? The old password will stop working.",
+      "confirmDelete": "Delete the account of {{name}}? Their published work stays on the site.",
+      "issuedTitle": "Login details",
+      "issuedNotice": "Give these details to {{name}}. The password is shown only now."
+    },
+    "form": {
+      "studentNotice": "Your work will appear on the website after a teacher approves it.",
+      "libraryKind": "Type",
+      "title": "Title",
+      "body": {
+        "gallery": "Caption",
+        "post": "Text",
+        "library": "Description or story text"
+      },
+      "bodyHint": {
+        "gallery": "Describe the work in one or two sentences.",
+        "post": "What did we do? What did we learn?",
+        "library": "For a story, write the full text here."
+      },
+      "phase": "Project phase",
+      "noPhase": "Not linked to a phase",
+      "language": "Language",
+      "multilingual": "Several languages",
+      "file": {
+        "gallery": "Picture",
+        "post": "Cover picture (optional)",
+        "library": "File"
+      },
+      "currentFile": "Current file: {{name}}. Choose a new file only to replace it.",
+      "fileHint": "Up to {{mb}} MB.",
+      "chooseFile": "Choose a file…",
+      "fileMissing": "Please choose a file.",
+      "privacy": "Do not upload photos where students' faces can be recognised unless the school has permission from their families.",
+      "publish": "Publish",
+      "submitForReview": "Send for approval"
+    },
+    "content": {
+      "teacherIntro": {
+        "gallery": "Drawings, photos of models and other student works. Your uploads are published straight away.",
+        "post": "News and activity reports for each project phase.",
+        "library": "Audio recordings, stories, e-books and resources."
+      },
+      "studentIntro": {
+        "gallery": "Upload your drawings and photos of your work. Your teacher will check them before they appear on the website.",
+        "post": "Write about what you did in the project. Your teacher will check it before it is published.",
+        "library": "Add your audio recordings and stories. Your teacher will check them before they are published."
+      },
+      "new": {
+        "gallery": "Add a work",
+        "post": "Write news",
+        "library": "Add to library"
+      },
+      "filter": "Filter by status",
+      "all": "All",
+      "empty": "Nothing here yet",
+      "emptyHint": {
+        "gallery": "Add the first drawing or photo.",
+        "post": "Write the first news item.",
+        "library": "Add the first recording or story."
+      }
+    },
+    "review": {
+      "approve": "Approve",
+      "reject": "Send back",
+      "approvePublish": "Approve and publish",
+      "sendBack": "Send back to student",
+      "feedback": "Teacher's note",
+      "feedbackHint": "Tell the student what to change. They will see this note.",
+      "feedbackPrompt": "Note for the student (what should be changed?)",
+      "pendingCount_one": "{{count}} item is waiting for approval",
+      "pendingCount_other": "{{count}} items are waiting for approval",
+      "description": "Student work waits here until a teacher approves it.",
+      "emptyTitle": "All caught up!",
+      "emptyHint": "There is nothing waiting for approval.",
+      "noFile": "No file attached"
+    },
+    "dashboard": {
+      "hello": "Hello, {{name}}!",
+      "teacherIntro": "Manage the website: approve student work, add news and keep the project information up to date.",
+      "studentIntro": "Share your work with our partners in Türkiye and Italy.",
+      "all": {
+        "pending": "waiting for approval",
+        "approved": "published items",
+        "rejected": "sent back"
+      },
+      "mine": {
+        "pending": "of my works are waiting",
+        "approved": "of my works are published",
+        "rejected": "of my works were sent back"
+      },
+      "goReview": "Review now",
+      "feedbackTitle": "Notes from your teacher",
+      "quick": "Quick actions",
+      "actions": {
+        "gallery": "Drawings and photos",
+        "posts": "News for each phase",
+        "library": "Recordings and stories",
+        "users": "Student and teacher accounts",
+        "settings": "Schools, teachers and dates"
+      },
+      "rightsTitle": "What you can do",
+      "rights": {
+        "teacher": [
+          "Add content that is published straight away",
+          "Approve or send back student work",
+          "Edit or delete any content",
+          "Create accounts and reset passwords",
+          "Edit schools, teachers and phase dates"
+        ],
+        "student": [
+          "Add drawings, photos, news and recordings",
+          "Your work is published after a teacher approves it",
+          "Edit or delete your work until it is approved",
+          "See your teacher's notes"
+        ]
+      }
+    },
+    "settings": {
+      "description": "Project information shown on the website. Only teachers can change it.",
+      "saved": "Saved. The website is updated.",
+      "calendar": "Phase dates",
+      "calendarHint": "These dates appear on the homepage timeline.",
+      "year": "Year (optional)",
+      "yearHint": "Leave empty to show dates without a year.",
+      "day": "Day",
+      "month": "Month",
+      "location": "City / region",
+      "schoolRole": "Role",
+      "removeSchool": "Remove school",
+      "confirmRemoveSchool": "Remove this school from the list?",
+      "schoolName": "Official school name",
+      "emptyHint": "Leave empty to show “To be added”.",
+      "addSchool": "Add school"
+    }
+  },
+  "demo": {
+    "badge": {
+      "demo": "Demo",
+      "prototype": "Prototype",
+      "sample": "Sample content",
+      "example": "Example activity",
+      "preview": "Preview"
+    },
+    "common": {
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "clear": "Clear search",
+      "reset": "Reset filters",
+      "all": "All",
+      "noResults": "Nothing found",
+      "noResultsText": "Try a different word or choose another category.",
+      "expandAll": "Expand all",
+      "collapseAll": "Collapse all",
+      "back": "Back",
+      "related": "Related resources",
+      "levelAll": "All levels",
+      "minutes": "{{n}} min read",
+      "phase": "Phase",
+      "viewAll": "View all",
+      "resetProgress": "Reset sample progress"
+    },
+    "journey": {
+      "title": "Follow the Voyage, Stage by Stage",
+      "subtitle": "Sail from the Dardanelles to the Gulf of Naples: tap a marker on the map or use the buttons to travel between the five stages.",
+      "notice": "Interactive prototype. The map is a simplified sketch, not to scale. Texts are short educational summaries for classroom use.",
+      "mapLabel": "Simplified route map from the Dardanelles through Troy and the Mediterranean to the Gulf of Naples",
+      "mapNote": "Schematic map, not to scale",
+      "stageOf": "Stage {{n}} of {{total}}",
+      "visitedCount": "{{n}} of {{total}} stages visited",
+      "progress": "Journey progress",
+      "tabsLabel": "Information about this stage",
+      "tab": {
+        "history": "History",
+        "myth": "Myth",
+        "facts": "Facts"
+      },
+      "didYou": "Did you know?",
+      "prevStage": "Previous stage",
+      "nextStage": "Next stage",
+      "s1": {
+        "name": "The Dardanelles",
+        "tag": "Where the voyage begins",
+        "intro": "A narrow strait that links the Aegean Sea with the Sea of Marmara and separates Europe from Asia.",
+        "history": "The ancient Greeks called this strait the Hellespont. For thousands of years it has been a crossroads for sailors, traders and armies. In 480 BC the Persian king Xerxes had a bridge of boats built across it.",
+        "myth": "According to myth, a girl named Helle fell from a flying golden ram into these waters, and the strait was named after her. Another legend tells of Leander, who swam across every night to meet Hero.",
+        "f1": "It is about 61 km long and roughly 1.2 to 6 km wide.",
+        "f2": "Its ancient name, Hellespont, means \"Sea of Helle\".",
+        "f3": "Ships still pass through it every day on the way to and from Istanbul.",
+        "did": "In 1810 the poet Lord Byron swam across the strait, inspired by the legend of Leander."
+      },
+      "s2": {
+        "name": "Troy",
+        "tag": "City of legend",
+        "intro": "Troy (Truva in Turkish, Troia in Italian) lies near the entrance of the Dardanelles, close to modern Çanakkale.",
+        "history": "Archaeologists have found nine main layers of settlement at Troy, built one on top of another over about 4,000 years. Excavations began in the 1870s, and the site became a UNESCO World Heritage Site in 1998.",
+        "myth": "In the legend, the Greeks besieged Troy for ten years. In the end Odysseus came up with a clever plan: a huge wooden horse, filled with hidden soldiers, was left outside the city gates.",
+        "f1": "Troy is a UNESCO World Heritage Site.",
+        "f2": "Nine main layers of the city have been identified.",
+        "f3": "A large modern wooden horse stands at the site for visitors.",
+        "did": "The wooden horse is not described in the Iliad. It appears in later tellings, such as the Odyssey and Virgil's Aeneid."
+      },
+      "s3": {
+        "name": "Into the Mediterranean",
+        "tag": "Ten years of adventures",
+        "intro": "After the war, Odysseus (called Ulysses by the Romans) sailed west across the Aegean and the Mediterranean, trying to return home to Ithaca.",
+        "history": "The Odyssey, a Greek epic poem traditionally credited to Homer, tells his journey. Its places have fascinated readers for centuries, and many Mediterranean coasts claim a link with the story.",
+        "myth": "On the way he met the giant Polyphemus, received a bag of winds from Aeolus, escaped from the sorceress Circe and was held on an island by the nymph Calypso.",
+        "f1": "The Odyssey has 24 books.",
+        "f2": "The voyage home lasted ten years.",
+        "f3": "The Romans called the hero Ulysses.",
+        "did": "Scholars still debate where the real places behind the Odyssey might be, so the map is part history and part imagination."
+      },
+      "s4": {
+        "name": "Sirens and Straits",
+        "tag": "Between Sicily and the Tyrrhenian Sea",
+        "intro": "Further west lie the waters of the Strait of Messina and the Tyrrhenian Sea, home to some of the most dangerous monsters of the Odyssey.",
+        "history": "From the 8th century BC, Greek settlers founded cities along the coasts of southern Italy. The region became known as Magna Graecia, \"Greater Greece\".",
+        "myth": "Odysseus sailed past the Sirens, whose song lured sailors to their doom. He had his crew plug their ears with wax and asked to be tied to the mast. Nearby waited the monsters Scylla and Charybdis, traditionally placed in the Strait of Messina.",
+        "f1": "The Strait of Messina is only about 3 km wide at its narrowest point.",
+        "f2": "Greek settlers called southern Italy \"Magna Graecia\".",
+        "f3": "In early Greek art the Sirens were part bird, part woman.",
+        "did": "The mermaid-like siren we imagine today is a later image. Ancient Greek Sirens were usually shown with bird bodies."
+      },
+      "s5": {
+        "name": "The Gulf of Naples",
+        "tag": "Home of Partenope",
+        "intro": "A bay of blue water, lively towns and Mount Vesuvius: the end of our voyage and the home of our Italian partners.",
+        "history": "Greek settlers founded a city here that was later called Neapolis, \"new city\", the origin of the name Naples. The nearby volcano Vesuvius erupted in AD 79 and buried Pompeii and Herculaneum.",
+        "myth": "Legend says the siren Partenope, unable to charm Odysseus, threw herself into the sea. Her body washed ashore at the islet of Megaride, and the first settlement there was named Parthenope in her memory.",
+        "f1": "Neapolis means \"new city\" in Greek.",
+        "f2": "Castel dell'Ovo stands on the islet of Megaride.",
+        "f3": "Vesuvius is still an active volcano.",
+        "did": "People from Naples are sometimes poetically called \"partenopei\", after the siren Partenope."
+      },
+      "quizCta": "Ready for a challenge?",
+      "quizCtaText": "Take the voyage quiz and see your name on the leaderboard."
+    },
+    "phasesDemo": {
+      "notice": "Activities, learning outcomes, tasks and progress below are SAMPLE CONTENT for demonstration. Real activities will replace them.",
+      "overall": "Demo progress across all phases",
+      "tasksDone": "{{done}} of {{total}} sample tasks done",
+      "hint": "Open a phase and tick its sample tasks to see the completion indicators work.",
+      "done": "Completed (demo)",
+      "inProgress": "In progress (demo)",
+      "notStarted": "Not started",
+      "expand": "Show phase details",
+      "collapse": "Hide phase details",
+      "activities": "Example student activities",
+      "outcomes": "Example learning outcomes",
+      "tasks": "Sample project tasks",
+      "completeMsg": "All sample tasks done: phase complete (demo).",
+      "p1": {
+        "a1": "Introduce each class with a short greeting video and a poster.",
+        "a2": "Find the Dardanelles and the Gulf of Naples on a map.",
+        "a3": "Listen to the story of Ulysses and talk about it in class.",
+        "o1": "Locate the two regions on a map.",
+        "o2": "Name three characters from the Odyssey.",
+        "o3": "Introduce yourself in simple English.",
+        "t1": "Share a class greeting with the partner class.",
+        "t2": "Mark the Ulysses route on a blank map.",
+        "t3": "Choose a name for the class ship."
+      },
+      "p2": {
+        "a1": "Learn key words of the Trojan story with picture cards.",
+        "a2": "Record the words aloud for the audio vocabulary.",
+        "a3": "Start the horse model and sketch the first storyboard frames.",
+        "o1": "Retell the story of Troy in the right order.",
+        "o2": "Pronounce key words in four languages.",
+        "o3": "Plan a simple model before building it.",
+        "t1": "Record five vocabulary words.",
+        "t2": "Sketch one storyboard frame.",
+        "t3": "Collect recycled materials for the horse."
+      },
+      "p3": {
+        "a1": "Draw the siren Partenope in your own style.",
+        "a2": "Act out the legend in a short role play.",
+        "a3": "Write captions for the drawings in two languages.",
+        "o1": "Describe the legend of Partenope in your own words.",
+        "o2": "Express ideas through art and storytelling.",
+        "o3": "Work together on a shared creative task.",
+        "t1": "Finish a siren drawing.",
+        "t2": "Rehearse the role play.",
+        "t3": "Exchange drawings with the partner class."
+      },
+      "p4": {
+        "a1": "Play a multilingual memory game.",
+        "a2": "Take part in a team quiz about the journey.",
+        "a3": "Put the storyboard frames together as a digital animation.",
+        "o1": "Recall vocabulary in more than one language.",
+        "o2": "Cooperate in mixed teams.",
+        "o3": "Use a simple digital tool to make an animation.",
+        "t1": "Play one round of the memory game.",
+        "t2": "Complete the team quiz.",
+        "t3": "Export the finished animation."
+      },
+      "p5": {
+        "a1": "Present the results to the partner school online.",
+        "a2": "Choose pages and pictures for the final e-book.",
+        "a3": "Reflect on the journey with a short feedback form.",
+        "o1": "Present work clearly to an audience.",
+        "o2": "Reflect on what you learned.",
+        "o3": "Celebrate what two countries made together.",
+        "t1": "Prepare a short presentation.",
+        "t2": "Select the e-book pages.",
+        "t3": "Complete the feedback form."
+      }
+    },
+    "groupsDemo": {
+      "notice": "Example activities for demonstration. Answers and outputs are invented samples, not real student work.",
+      "pick": "Choose a student group",
+      "objectives": "Learning objectives",
+      "progress": "Demo progress",
+      "progressCount": "{{done}} of {{total}} example activities completed",
+      "progressHint": "Open an activity and answer its question to complete it.",
+      "allDone": "All example activities completed (demo)!",
+      "activities": "Example activities",
+      "open": "Try activity",
+      "reopen": "Review activity",
+      "completed": "Completed (demo)",
+      "assignment": "Example assignment",
+      "sampleOutput": "Sample student output",
+      "sampleNote": "Invented example for demonstration. It is not a real student submission.",
+      "feedbackOk": "Well done! That is the right answer.",
+      "feedbackNo": "Not quite. Have another look and try again.",
+      "tryAgain": "Try again",
+      "tryActivities": "Try sample activities",
+      "a": {
+        "intro": "Young learners explore the story through pictures, songs, simple words and playful art.",
+        "o1": "Learn a few simple words in four languages.",
+        "o2": "Express ideas through drawing.",
+        "o3": "Enjoy stories and teamwork.",
+        "a1": {
+          "title": "Word Cards: Sea and Ship",
+          "text": "Match pictures with words in different languages.",
+          "assign": "Match each picture card with its word in Italian.",
+          "q": "What is the Italian word for \"sea\"?",
+          "o0": "cielo",
+          "o1": "mare",
+          "o2": "isola",
+          "sample": "A picture card with a blue wave and the words: sea – mare – deniz – mar."
+        },
+        "a2": {
+          "title": "Draw Your Own Siren",
+          "text": "Create a friendly siren and give her a name.",
+          "assign": "Draw a siren and write one sentence about her.",
+          "q": "Which of these belongs in a drawing of a siren?",
+          "o0": "A fish tail",
+          "o1": "A bicycle wheel",
+          "o2": "A snowman",
+          "sample": "A colourful drawing with the caption: \"My siren loves the sea.\""
+        },
+        "a3": {
+          "title": "Memory Game: Horse and Ship",
+          "text": "Find matching pairs of pictures from the story.",
+          "assign": "Turn over two cards at a time and find the pairs.",
+          "q": "Which picture goes with the story of Troy?",
+          "o0": "A lighthouse",
+          "o1": "A sailing boat",
+          "o2": "The wooden horse",
+          "sample": "A finished set of six memory pairs, all about the voyage."
+        }
+      },
+      "b": {
+        "intro": "Older learners research places, build maps, write dialogues and tell stories together online.",
+        "o1": "Use maps to locate places and routes.",
+        "o2": "Write short dialogues in more than one language.",
+        "o3": "Tell a story with digital tools.",
+        "b1": {
+          "title": "Map Detective",
+          "text": "Find places of the journey on a blank map.",
+          "assign": "Mark the Dardanelles and the Gulf of Naples on a blank map.",
+          "q": "Which sea lies between Greece and Türkiye?",
+          "o0": "The Black Sea",
+          "o1": "The Red Sea",
+          "o2": "The Aegean Sea",
+          "sample": "A map with two marked places and a dotted line showing the route."
+        },
+        "b2": {
+          "title": "Four-Language Dialogue",
+          "text": "Write a short greeting dialogue between two students.",
+          "assign": "Write a four-line dialogue between a Turkish and an Italian student.",
+          "q": "Which of these is an Italian greeting?",
+          "o0": "Ciao",
+          "o1": "Merhaba",
+          "o2": "Hola",
+          "sample": "\"Ciao! – Merhaba! – I am from Naples. – I am from Çerkezköy.\""
+        },
+        "b3": {
+          "title": "Story Chain",
+          "text": "Continue the story of Ulysses, one sentence each.",
+          "assign": "Add one new sentence to the story of the voyage.",
+          "q": "How did Odysseus listen to the Sirens safely?",
+          "o0": "He plugged his own ears with wax",
+          "o1": "He was tied to the ship's mast",
+          "o2": "He closed his eyes",
+          "sample": "A chain of five sentences that takes the ship from Troy to the Sirens."
+        }
+      },
+      "c": {
+        "intro": "Senior students plan, build and animate the Trojan Horse and guide younger classmates.",
+        "o1": "Plan and build a simple model.",
+        "o2": "Use digital tools for a storyboard and an animation.",
+        "o3": "Guide younger students as peer mentors.",
+        "c1": {
+          "title": "Design the Horse",
+          "text": "Sketch a horse that can be built from recycled materials.",
+          "assign": "Draw a plan of the horse with a list of materials.",
+          "q": "What should you do before you start building?",
+          "o0": "Cut the materials",
+          "o1": "Make a plan with a sketch",
+          "o2": "Paint it",
+          "sample": "A labelled sketch of a horse with a short materials list."
+        },
+        "c2": {
+          "title": "Storyboard Frames",
+          "text": "Plan the animation as a row of pictures.",
+          "assign": "Draw six frames that tell the story of the horse.",
+          "q": "What is a storyboard?",
+          "o0": "A type of boat",
+          "o1": "A map of the sea",
+          "o2": "A sequence of drawings that plans a film",
+          "sample": "Six numbered frames from the gates of Troy to the wooden horse."
+        },
+        "c3": {
+          "title": "Animation Test",
+          "text": "Try frame-by-frame movement with simple photos.",
+          "assign": "Move the model a little in each photo and play the photos in order.",
+          "q": "How does frame-by-frame animation create movement?",
+          "o0": "By showing many slightly different pictures quickly",
+          "o1": "By drawing one very large picture",
+          "o2": "By using a map",
+          "sample": "A three-second test clip of the horse rolling forward."
+        }
+      },
+      "confirm": "Wording to be confirmed by the project team"
+    },
+    "gallery": {
+      "title": "Student Gallery and Digital Exhibition",
+      "intro": "Browse pictures by theme, search by keyword and open any image to see it larger.",
+      "notice": "All pictures here are illustrations created for this prototype. They are not student photographs or real submissions.",
+      "filterLabel": "Filter by category",
+      "searchPlaceholder": "Search the gallery",
+      "count": "Showing {{n}} of {{total}} images",
+      "view": "View larger: {{title}}",
+      "imageOf": "Image {{n}} of {{total}}",
+      "illustrationNote": "Illustration for the prototype. Real student work will replace it.",
+      "cat": {
+        "troy": "Troy and Ancient History",
+        "ulysses": "Ulysses and Greek Mythology",
+        "sea": "Dardanelles and Mediterranean",
+        "naples": "Naples and Partenope",
+        "art": "Student Artwork",
+        "activities": "Project Activities",
+        "digital": "Digital Creations"
+      },
+      "i1": {
+        "title": "The Walls of Troy",
+        "cap": "An illustration of the ancient city walls above the plain."
+      },
+      "i2": {
+        "title": "The Wooden Horse",
+        "cap": "The famous horse waiting outside the city gates."
+      },
+      "i3": {
+        "title": "Ulysses' Ship",
+        "cap": "A sailing ship on its long way home."
+      },
+      "i4": {
+        "title": "The Sirens' Song",
+        "cap": "Rocks and waves where the Sirens sang to passing sailors."
+      },
+      "i5": {
+        "title": "The Dardanelles Strait",
+        "cap": "Blue water between two shores, where the voyage begins."
+      },
+      "i6": {
+        "title": "Across the Mediterranean",
+        "cap": "An open sea with islands on the horizon."
+      },
+      "i7": {
+        "title": "The Gulf of Naples",
+        "cap": "A bay with Mount Vesuvius in the distance."
+      },
+      "i8": {
+        "title": "Partenope the Siren",
+        "cap": "The siren from the legend that gave Naples its first name."
+      },
+      "i9": {
+        "title": "Artwork Frame: Sea Waves",
+        "cap": "A placeholder frame showing where student drawings will appear."
+      },
+      "i10": {
+        "title": "Mythology Poster Concept",
+        "cap": "A concept layout for a student-made poster about the heroes."
+      },
+      "i11": {
+        "title": "Activity: Map Day",
+        "cap": "An illustration of a class working with maps."
+      },
+      "i12": {
+        "title": "Activity: Route Planning",
+        "cap": "An illustration of students planning the route of the voyage."
+      },
+      "i13": {
+        "title": "Digital Creation: Storyboard",
+        "cap": "A placeholder for the digital storyboard of the Trojan Horse."
+      },
+      "i14": {
+        "title": "Digital Creation: Story Page",
+        "cap": "A placeholder for a page of the digital story."
+      },
+      "realTitle": "Student work",
+      "realEmptyHint": "No student work has been published yet. The demonstration exhibition below shows how it will look.",
+      "demoTitle": "Demonstration exhibition"
+    },
+    "showcaseDemo": {
+      "notice": "Example projects for demonstration. They show what the final exhibition could look like. They are not completed student work.",
+      "filterLabel": "Filter projects",
+      "group": {
+        "digital": "Digital",
+        "handmade": "Handmade",
+        "story": "Storytelling"
+      },
+      "planned": "Planned output",
+      "extra": "Extra example",
+      "open": "Open preview",
+      "position": "{{n}} of {{total}}",
+      "category": "Category",
+      "objectives": "Learning objectives",
+      "example": "Example content",
+      "exampleOf": "Example {{n}} of {{total}}",
+      "nextExample": "Show another example",
+      "disclaimer": "DEMO CONTENT: invented for the prototype and not a real student submission.",
+      "s1": {
+        "title": "Interactive Ulysses Route Map",
+        "text": "Follow the voyage stop by stop.",
+        "o1": "Locate the main places of the journey.",
+        "o2": "Link myths with real geography.",
+        "e1": "A marker on Troy opens a card with a fact and a drawing.",
+        "e2": "A dotted line shows the route from the Dardanelles to Naples."
+      },
+      "s2": {
+        "title": "Multilingual Audio Dictionary",
+        "text": "Hear key words in four languages.",
+        "o1": "Pronounce key words in four languages.",
+        "o2": "Build a shared vocabulary.",
+        "e1": "Tap the word \"sea\" to hear: sea, mare, deniz, mar.",
+        "e2": "A picture of a horse with its four-language label."
+      },
+      "s3": {
+        "title": "Trojan Horse Physical Model",
+        "text": "A handmade horse built by the STEAM team.",
+        "o1": "Plan and build a model step by step.",
+        "o2": "Work in a team and share jobs.",
+        "e1": "A photo-style card listing recycled materials used.",
+        "e2": "A build diary with four short steps."
+      },
+      "s4": {
+        "title": "Partenope Digital Comic",
+        "text": "The legend retold through student art.",
+        "o1": "Retell a legend in pictures and words.",
+        "o2": "Combine art with short captions.",
+        "e1": "Panel 1: a siren sings by the rocks.",
+        "e2": "Panel 4: the first houses appear on the shore."
+      },
+      "s5": {
+        "title": "Trojan Horse Animation",
+        "text": "A short film made by students.",
+        "o1": "Plan a story with a storyboard.",
+        "o2": "Use simple digital tools for animation.",
+        "e1": "A storyboard strip of six frames.",
+        "e2": "A test clip where the horse rolls to the gates."
+      },
+      "s6": {
+        "title": "Final Multimedia E-Book",
+        "text": "The whole journey in one shared book.",
+        "o1": "Collect and organise the project's work.",
+        "o2": "Present results to a wider audience.",
+        "e1": "A contents page with one chapter for each phase.",
+        "e2": "A page with a drawing and captions in four languages."
+      },
+      "s7": {
+        "title": "Digital Troy Exhibition",
+        "text": "A virtual museum room about ancient Troy.",
+        "o1": "Present historical facts clearly.",
+        "o2": "Curate pictures and short labels.",
+        "e1": "Room 1: the walls of Troy, with three object labels.",
+        "e2": "Room 2: the story of the wooden horse in short panels."
+      },
+      "s8": {
+        "title": "Mythology Posters",
+        "text": "Student-designed posters about heroes and creatures.",
+        "o1": "Summarise a myth in a visual way.",
+        "o2": "Use colour and layout to attract readers.",
+        "e1": "A poster titled \"Ulysses and the Sirens\" with a short caption.",
+        "e2": "A poster that compares three sea creatures."
+      },
+      "s9": {
+        "title": "Collaborative Project Timeline",
+        "text": "A shared timeline built by both countries.",
+        "o1": "Order events in time.",
+        "o2": "Contribute to a shared digital product.",
+        "e1": "A timeline with five phases and one highlight each.",
+        "e2": "A card where the Italian class adds a note for the Turkish class."
+      },
+      "s10": {
+        "title": "Naples and Partenope Presentation",
+        "text": "A short presentation about the city and its legend.",
+        "o1": "Research and present a place.",
+        "o2": "Speak or write in a foreign language.",
+        "e1": "Slide 1: Welcome to the Gulf of Naples.",
+        "e2": "Slide 4: the legend of Partenope in three sentences."
+      },
+      "s11": {
+        "title": "Ulysses Journey Presentation",
+        "text": "A slide presentation that follows the voyage stage by stage.",
+        "o1": "Summarise a long story in a few clear slides.",
+        "o2": "Present ideas to an audience.",
+        "e1": "Slide 1: The voyage begins at the Dardanelles.",
+        "e2": "Slide 5: The Sirens and the mast."
+      },
+      "phaseLabel": "Related phase",
+      "demoLabel": "DEMO CONTENT – EXAMPLE PROJECT"
+    },
+    "goalsFull": {
+      "intro": "Ten learning goals that guide the whole project. Open a card to see how it could look in practice.",
+      "inPractice": "In practice (sample description)",
+      "h1": {
+        "title": "European cultural heritage",
+        "text": "Discover shared stories and places across Europe.",
+        "detail": "Students compare how Troy, the Dardanelles and Naples are part of a heritage that belongs to many countries."
+      },
+      "h2": {
+        "title": "Ancient history",
+        "text": "Understand how people lived long ago.",
+        "detail": "Students explore the story of Troy and Greek colonies to see how ancient places shaped later history."
+      },
+      "h3": {
+        "title": "Greek mythology",
+        "text": "Meet heroes, monsters and gods.",
+        "detail": "Students read and retell myths such as the Odyssey and the legend of Partenope in their own words."
+      },
+      "h4": {
+        "title": "Geography",
+        "text": "Read maps and follow a route.",
+        "detail": "Students locate seas, straits and cities and trace the voyage from the Dardanelles to Naples."
+      },
+      "h5": {
+        "title": "Digital literacy",
+        "text": "Use digital tools safely and creatively.",
+        "detail": "Students make storyboards, recordings and animations and learn to share work responsibly online."
+      },
+      "h6": {
+        "title": "Collaboration",
+        "text": "Work as one team across borders.",
+        "detail": "Mixed groups exchange drawings, messages and ideas and combine them into shared products."
+      },
+      "h7": {
+        "title": "Foreign language communication",
+        "text": "Use English and partner languages in real situations.",
+        "detail": "Students greet, ask and answer in simple sentences and build a four-language vocabulary."
+      },
+      "h8": {
+        "title": "Creativity",
+        "text": "Imagine, design and make.",
+        "detail": "Students draw, build a horse model, write stories and invent ways to present what they learn."
+      },
+      "h9": {
+        "title": "Critical thinking",
+        "text": "Ask questions and compare sources.",
+        "detail": "Students ask what is legend and what is history and discuss how we know about the past."
+      },
+      "h10": {
+        "title": "Intercultural understanding",
+        "text": "Respect and enjoy differences.",
+        "detail": "Students learn about each other's schools, traditions and languages and discover what they share."
+      }
+    },
+    "about": {
+      "title": "About the Project",
+      "subtitle": "A cultural, geographical and mythological journey that connects students in Türkiye and Italy.",
+      "tabsLabel": "About the project sections",
+      "tab": {
+        "overview": "Overview",
+        "goals": "Goals",
+        "groups": "Groups and activities",
+        "team": "Partners and team"
+      },
+      "ov": {
+        "title": "What is this project?",
+        "p1": "\"From the Dardanelles to the Gulf of Naples\" is an eTwinning project in which students from Türkiye and Italy sail together through myths, geography and history, following the route of Ulysses from Troy to the Gulf of Naples.",
+        "p2": "About fifty students in three age groups work in four languages: English, Italian, Turkish and Spanish. Younger children learn through pictures and play, older students research and write, and a senior STEAM team builds and animates a Trojan Horse.",
+        "p3": "The work runs through five phases, from the first meeting in January to a final celebration and a shared multimedia e-book in May.",
+        "ctaJourney": "Explore the journey",
+        "ctaPhases": "See the five phases"
+      },
+      "need": {
+        "title": "Information still needed from the project team",
+        "intro": "The prototype uses clearly labelled sample content. These items must come from the real project before publication:",
+        "n1": "Official name of the Italian partner school",
+        "n2": "Names of responsible teachers (only with permission)",
+        "n3": "Official name of the Türkiye primary school",
+        "n4": "School logos and photographs (with permission)",
+        "n5": "Real student work, with consent for publication",
+        "n6": "Final project dates and year"
+      }
+    },
+    "team": {
+      "title": "Partner Schools and Team",
+      "intro": "The schools that sail together. Missing details appear as labelled placeholders until they are supplied.",
+      "notice": "Logos, teacher profiles and descriptions are placeholders and sample text. Nothing here is official information yet.",
+      "logo": "Logo placeholder",
+      "logoShort": "Logo",
+      "teacher": "Teacher profile",
+      "teacherTbd": "To be added",
+      "placeholderIt": "Partner School – Italy",
+      "placeholderTr": "Partner School – Türkiye",
+      "country": {
+        "it": "Italy",
+        "tr": "Türkiye"
+      },
+      "contribution": "Contribution to the project",
+      "desc": {
+        "it-1": "A school in Naples that co-designs the project and brings the legend of Partenope and the Gulf of Naples to the journey.",
+        "tr-1": "A secondary school in Çerkezköy whose senior students take part in the STEAM team and mentor younger learners.",
+        "tr-2": "A primary school in Çerkezköy whose young explorers discover words, stories and art."
+      },
+      "contrib": {
+        "it-1": {
+          "c1": "Shares the legend of Partenope and local stories.",
+          "c2": "Co-designs activities and materials.",
+          "c3": "Contributes drawings and role-play ideas."
+        },
+        "tr-1": {
+          "c1": "Builds the Trojan Horse model and storyboard.",
+          "c2": "Creates the digital animation.",
+          "c3": "Guides younger students as peer mentors."
+        },
+        "tr-2": {
+          "c1": "Makes illustrated vocabulary and postcards.",
+          "c2": "Plays multilingual memory games.",
+          "c3": "Shares drawings with the partner class."
+        }
+      }
+    },
+    "milestones": {
+      "label": "Demonstration milestone",
+      "m1": "January – Project Introduction and Preparation",
+      "m2": "February – Exploring Troy and the Dardanelles",
+      "m3": "March – Discovering Ulysses and the Mediterranean",
+      "m4": "April – Exploring Naples and Partenope",
+      "m5": "May – Final Products, Presentations and Project Evaluation"
+    },
+    "quizUi": {
+      "teaserTitle": "Test your knowledge and join the leaderboard",
+      "teaserText": "A randomised quiz about Troy, Ulysses, myths, the Mediterranean and Naples, with levels, categories and an optional timer.",
+      "teaserCta": "Start the quiz",
+      "intro": "Choose what you want to practise. Each round mixes the questions, so every attempt is different.",
+      "categoryLabel": "Category",
+      "allCategories": "All categories",
+      "difficultyLabel": "Difficulty",
+      "allLevels": "All levels",
+      "countLabel": "Number of questions",
+      "timedLabel": "Timed challenge ({{s}} seconds per question)",
+      "start": "Start the quiz",
+      "poolInfo": "{{n}} questions match your choice",
+      "notEnough": "No questions match this choice. Try another category or level.",
+      "cat": {
+        "history": "History",
+        "mythology": "Mythology",
+        "geography": "Geography",
+        "culture": "Culture",
+        "project": "Project knowledge",
+        "discoveries": "Educational discoveries"
+      },
+      "level": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      },
+      "type": {
+        "mc": "Multiple choice",
+        "tf": "True or false",
+        "image": "Picture question"
+      },
+      "true": "True",
+      "false": "False",
+      "imageAlt": "Illustration for this question",
+      "questionOf": "Question {{n}} of {{total}}",
+      "score": "Score: {{score}}",
+      "progress": "Quiz progress",
+      "streak": "{{n}} in a row!",
+      "timeLeft": "{{s}} s left",
+      "timeUp": "Time is up. The correct answer is shown below.",
+      "correct": "Correct!",
+      "wrong": "Not quite.",
+      "answerWas": "Correct answer: {{answer}}",
+      "next": "Next question",
+      "seeResults": "See my results",
+      "quit": "Stop and go back",
+      "cheerOk": [
+        "Well done!",
+        "Great answer!",
+        "You know the route!",
+        "Excellent!"
+      ],
+      "cheerNo": [
+        "Good try, now you know!",
+        "Keep exploring, you are learning.",
+        "Every voyage has a few waves."
+      ],
+      "half": "Halfway there. Keep sailing!",
+      "resultTitle": "Your result",
+      "scoreLine": "{{correct}} out of {{total}} correct",
+      "accuracy": "Accuracy",
+      "correctLabel": "Correct",
+      "incorrectLabel": "Incorrect",
+      "totalLabel": "Questions",
+      "completed": "Quiz completed",
+      "byCategory": "Performance by category",
+      "personalBest": "Personal best: {{p}}%",
+      "newBest": "New personal best!",
+      "previous": "Previous attempts on this device",
+      "noPrevious": "This is your first attempt on this device.",
+      "tier": {
+        "top": "Perfect! You are a true navigator of the Mediterranean.",
+        "mid": "Well done! You know the route well. Try again to find the last answers.",
+        "low": "A good start! Read the journey stages and the library, then try again."
+      },
+      "restart": "Play again",
+      "changeSettings": "Change settings",
+      "submitTitle": "Add your result to the leaderboard",
+      "nickname": "Nickname",
+      "nicknameHint": "Use an invented nickname. Never write your real name, school or any personal details.",
+      "nicknameInvalid": "Use 3 to 20 letters, numbers, spaces or hyphens.",
+      "submit": "Send my result",
+      "submitted": "Result added to the {{mode}} board.",
+      "submitError": "The result could not be sent. It was saved on this device instead.",
+      "lbLive": "online",
+      "lbLocal": "local demonstration",
+      "statEasy": "Usually answered correctly",
+      "statHard": "Often a challenge",
+      "statNone": "Not enough answers yet",
+      "statScope": "Based on {{n}} answers ({{scope}})",
+      "scopeLive": "all players",
+      "scopeLocal": "this device",
+      "bank": {
+        "q7": {
+          "q": "Troy was a real archaeological site, located in present-day Türkiye.",
+          "e": "The ruins of Troy lie near Çanakkale and are a UNESCO World Heritage Site."
+        },
+        "q8": {
+          "q": "How many main layers of settlement have archaeologists identified at Troy?",
+          "o0": "Three",
+          "o1": "Nine",
+          "o2": "Twenty",
+          "e": "Nine main layers have been identified, built one on top of another over thousands of years."
+        },
+        "q9": {
+          "q": "Which Persian king had a bridge of boats built across the Hellespont in 480 BC?",
+          "o0": "Xerxes",
+          "o1": "Alexander",
+          "o2": "Pericles",
+          "e": "Xerxes crossed the Hellespont (today's Dardanelles) on a bridge of boats."
+        },
+        "q10": {
+          "q": "Mount Vesuvius erupted in AD 79 and buried Pompeii and Herculaneum.",
+          "e": "The eruption of AD 79 buried both Roman towns under ash and volcanic material."
+        },
+        "q11": {
+          "q": "In the story, the Trojan Horse was filled with hidden Greek soldiers.",
+          "e": "Greek warriors hid inside the wooden horse, then opened the gates of Troy at night."
+        },
+        "q12": {
+          "q": "Which giant with one eye did Odysseus meet in the Odyssey?",
+          "o0": "Polyphemus",
+          "o1": "Scylla",
+          "o2": "Circe",
+          "e": "Polyphemus was a one-eyed giant, a Cyclops, who trapped Odysseus and his crew in a cave."
+        },
+        "q13": {
+          "q": "How did Odysseus hear the Sirens' song without danger?",
+          "o0": "He plugged his own ears with wax",
+          "o1": "He was tied to the ship's mast",
+          "o2": "He closed his eyes",
+          "e": "He had himself tied to the mast, while his crew plugged their ears with wax."
+        },
+        "q14": {
+          "q": "Which place does this picture suggest?",
+          "o0": "The Gulf of Naples",
+          "o1": "The Dardanelles",
+          "o2": "Ancient Troy",
+          "e": "A bay with Vesuvius in the distance is the typical view of the Gulf of Naples."
+        },
+        "q15": {
+          "q": "Which strait lies between Sicily and the Italian mainland?",
+          "o0": "The Strait of Messina",
+          "o1": "The Dardanelles",
+          "o2": "The Bosphorus",
+          "e": "The Strait of Messina separates Sicily from Calabria."
+        },
+        "q16": {
+          "q": "Which sea lies between Greece and Türkiye?",
+          "o0": "The Aegean Sea",
+          "o1": "The Black Sea",
+          "o2": "The Red Sea",
+          "e": "The Aegean Sea lies between the Greek mainland and the coast of Anatolia."
+        },
+        "q17": {
+          "q": "The Dardanelles connects the Black Sea directly to the Aegean Sea.",
+          "e": "False. The Dardanelles links the Aegean Sea with the Sea of Marmara; the Bosphorus leads on to the Black Sea."
+        },
+        "q18": {
+          "q": "Which city was first called Parthenope, after a siren?",
+          "o0": "Naples",
+          "o1": "Athens",
+          "o2": "Istanbul",
+          "e": "According to the legend, the first settlement at Naples was named after the siren Partenope."
+        },
+        "q19": {
+          "q": "Which ancient city do these walls suggest?",
+          "o0": "Troy",
+          "o1": "Naples",
+          "o2": "Athens",
+          "e": "Walls above a plain are the classic image of Troy and its long siege."
+        },
+        "q20": {
+          "q": "People from Naples are sometimes poetically called \"partenopei\", after the siren Partenope.",
+          "e": "The adjective \"partenopeo\" recalls the legend of Partenope."
+        },
+        "q21": {
+          "q": "What name did the Greeks give to their colonies in southern Italy?",
+          "o0": "Magna Graecia",
+          "o1": "Asia Minor",
+          "o2": "The Hellespont",
+          "e": "Magna Graecia means \"Greater Greece\"."
+        },
+        "q22": {
+          "q": "Which two countries are connected by our eTwinning project?",
+          "o0": "Türkiye and Italy",
+          "o1": "Spain and Greece",
+          "o2": "France and Egypt",
+          "e": "Students in Türkiye and Italy work together in the project."
+        },
+        "q23": {
+          "q": "Which four languages does the project use?",
+          "o0": "English, Italian, Turkish and Spanish",
+          "o1": "English, French, German and Greek",
+          "o2": "Italian, Latin, Arabic and Russian",
+          "e": "The website works in English, Italian, Turkish and Spanish."
+        },
+        "q24": {
+          "q": "What will the STEAM team build?",
+          "o0": "A Trojan Horse model",
+          "o1": "A pyramid",
+          "o2": "A lighthouse",
+          "e": "The creative STEAM team builds the physical Trojan Horse model."
+        },
+        "q25": {
+          "q": "The project is organised in five phases.",
+          "e": "There are five phases, from geography and mythology to the final celebration and e-book."
+        },
+        "q26": {
+          "q": "What is the final product of the project?",
+          "o0": "A multimedia e-book",
+          "o1": "A printed newspaper",
+          "o2": "A board game",
+          "e": "The whole journey is collected in a final multimedia e-book."
+        },
+        "q27": {
+          "q": "What does \"mare\" mean in Italian?",
+          "o0": "Sea",
+          "o1": "Horse",
+          "o2": "Ship",
+          "e": "Mare means sea. The Turkish word is deniz and the Spanish word is mar."
+        },
+        "q28": {
+          "q": "How do you say \"ship\" in Turkish?",
+          "o0": "Gemi",
+          "o1": "Deniz",
+          "o2": "At",
+          "e": "Gemi means ship. Deniz is the sea and at is the horse."
+        },
+        "q29": {
+          "q": "Which Spanish word means \"horse\"?",
+          "o0": "Caballo",
+          "o1": "Barco",
+          "o2": "Mar",
+          "e": "Caballo is horse, barco is ship and mar is sea."
+        },
+        "q30": {
+          "q": "A storyboard is a series of drawings that plans an animation or a film.",
+          "e": "Storyboards show a story frame by frame before it is animated."
+        },
+        "q31": {
+          "q": "Who is traditionally credited with the Odyssey?",
+          "o0": "Homer",
+          "o1": "Virgil",
+          "o2": "Herodotus",
+          "e": "Tradition credits the Odyssey to Homer; Virgil wrote the Latin Aeneid."
+        },
+        "q1": {
+          "q": "Which strait links the Aegean Sea with the Sea of Marmara?",
+          "o0": "The Dardanelles",
+          "o1": "The Bosphorus",
+          "o2": "The Strait of Messina",
+          "e": "The Dardanelles, known in ancient times as the Hellespont, is the strait at the start of our journey."
+        },
+        "q2": {
+          "q": "Who is said to have thought of the wooden horse?",
+          "o0": "Achilles",
+          "o1": "Odysseus",
+          "o2": "Hector",
+          "e": "In the story, clever Odysseus planned the wooden horse."
+        },
+        "q3": {
+          "q": "Which ancient poem tells of the ten-year journey home?",
+          "o0": "The Iliad",
+          "o1": "The Aeneid",
+          "o2": "The Odyssey",
+          "e": "The Odyssey follows Odysseus on his long way home to Ithaca."
+        },
+        "q4": {
+          "q": "What is Partenope in the legend of Naples?",
+          "o0": "A siren",
+          "o1": "A Cyclops",
+          "o2": "A centaur",
+          "e": "Partenope is a siren whose name is linked to the origins of Naples."
+        },
+        "q5": {
+          "q": "Which volcano overlooks the Gulf of Naples?",
+          "o0": "Etna",
+          "o1": "Stromboli",
+          "o2": "Vesuvius",
+          "e": "Vesuvius rises above the Gulf of Naples."
+        },
+        "q6": {
+          "q": "What does the Greek name \"Neapolis\" mean?",
+          "o0": "Golden bay",
+          "o1": "New city",
+          "o2": "Safe harbour",
+          "e": "Neapolis combines the Greek words for \"new\" and \"city\"."
+        }
+      },
+      "title": "Voyage Quiz",
+      "pageIntro": "Test what you know about Troy, Ulysses, myths, the Mediterranean and Naples. The questions are shuffled for every attempt."
+    },
+    "leaderboard": {
+      "title": "Leaderboard",
+      "subtitle": "Players are ranked by accuracy: correct answers divided by answered questions.",
+      "modeLive": "LIVE ONLINE LEADERBOARD",
+      "modeLocal": "LOCAL DEMONSTRATION LEADERBOARD",
+      "noteLive": "Connected to the shared online database. Results come from all players who sent them.",
+      "noteLocal": "Results are stored only in this browser. Other visitors, computers or schools cannot see them. An online backend has not been connected.",
+      "connecting": "Connecting…",
+      "fallback": "The online service could not be reached, so the local demonstration board is shown.",
+      "rank": "Rank",
+      "nickname": "Nickname",
+      "accuracy": "Accuracy",
+      "correct": "Correct",
+      "quizzes": "Quizzes",
+      "answered": "Answered",
+      "updated": "Last result",
+      "empty": "No results yet",
+      "emptyHint": "Finish a quiz and send your result to start the board.",
+      "refresh": "Refresh",
+      "rules": "Ranked by accuracy. Ties: more answered questions first, then the most recent result.",
+      "you": "you",
+      "category": "Best category",
+      "privacy": "Only anonymous nicknames are shown. Do not use real names."
+    },
+    "library": {
+      "title": "Digital Library",
+      "intro": "Short, readable learning resources about Troy, Ulysses, the Mediterranean and Naples. Open any card to read it on this page.",
+      "notice": "These educational texts were written for the prototype and are not official project documents. Downloadable files appear below only when real files are uploaded by the teachers.",
+      "searchPlaceholder": "Search resources",
+      "catLabel": "Category",
+      "typeLabel": "Type",
+      "levelLabel": "Level",
+      "count": "Showing {{n}} of {{total}} resources",
+      "preview": "Read preview",
+      "languages": "Languages",
+      "level": "Level",
+      "cat": {
+        "history": "History",
+        "mythology": "Mythology",
+        "geography": "Geography",
+        "classroom": "Classroom"
+      },
+      "type": {
+        "guide": "Guide",
+        "worksheet": "Worksheet",
+        "activity": "Activity sheet",
+        "glossary": "Glossary",
+        "story": "Story"
+      },
+      "levels": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      },
+      "tag": {
+        "history": "History",
+        "myth": "Myth and legend",
+        "practical": "In class"
+      },
+      "tagNote": {
+        "history": "Based on historical and archaeological knowledge.",
+        "myth": "A story from tradition, not a record of events.",
+        "practical": "A practical classroom idea."
+      },
+      "objectives": "Learning objectives",
+      "facts": "Key facts",
+      "uploaded": "Uploaded files from the project",
+      "uploadedHint": "Real documents, stories and audio published by teachers and students appear here.",
+      "glossaryHead": "Word",
+      "r1": {
+        "title": "Introduction to Ulysses",
+        "text": "Meet the clever hero of the Odyssey and his long way home.",
+        "h1": "Who is Ulysses?",
+        "b1": "Ulysses is the Latin name of Odysseus, the king of Ithaca in Greek tradition. In the stories he fights at Troy and then needs ten years to sail home, meeting giants, sorceresses and singing Sirens on the way.",
+        "h2": "Why do people still tell his story?",
+        "b2": "The Odyssey is one of the oldest and most loved poems in European literature, traditionally credited to Homer. Its hero is brave, but above all inventive, and readers have enjoyed his cleverness for almost three thousand years.",
+        "f1": "The Odyssey has 24 books.",
+        "f2": "The Romans called the hero Ulysses.",
+        "o1": "Retell three adventures of Ulysses in order.",
+        "o2": "Explain why he is called clever."
+      },
+      "r2": {
+        "title": "The Trojan War",
+        "text": "The siege of Troy, between history, poetry and legend.",
+        "h1": "What history and archaeology tell us",
+        "b1": "Troy was a real city near the entrance to the Dardanelles. Archaeologists have found that it was destroyed and rebuilt many times. Whether one great war like the one in the poems ever took place is still discussed by scholars.",
+        "h2": "The legend",
+        "b2": "In the poems the Greeks besiege Troy for ten years. At the end they leave a huge wooden horse outside the gates. Hidden soldiers climb out at night, open the gates and the city falls.",
+        "f1": "The wooden horse is not described in the Iliad.",
+        "f2": "The war is told in poems written long after the possible events.",
+        "o1": "Separate what we know from what the legend says.",
+        "o2": "Tell the story of the wooden horse in your own words."
+      },
+      "r3": {
+        "title": "Ancient Troy",
+        "text": "A city buried under its own ruins, layer after layer.",
+        "h1": "A city built again and again",
+        "b1": "At Troy, new settlements were built on top of older ones, so the hill grew taller over time. Archaeologists identify nine main layers, from the early Bronze Age to Roman times.",
+        "h2": "Troy today",
+        "b2": "The site near Çanakkale has been a UNESCO World Heritage Site since 1998. Visitors can walk along ancient walls and see a large modern wooden horse.",
+        "f1": "Nine main layers have been found.",
+        "f2": "Excavations began in the 1870s.",
+        "o1": "Explain how a hill of ruins grows layer by layer.",
+        "o2": "Find Troy on a map of Türkiye."
+      },
+      "r4": {
+        "title": "The Dardanelles",
+        "text": "The narrow strait where our voyage begins.",
+        "h1": "Geography and history",
+        "b1": "The Dardanelles is a strait about 61 km long that joins the Aegean Sea with the Sea of Marmara. It separates Europe from Asia. Ancient writers called it the Hellespont, and armies, traders and sailors have crossed it for thousands of years.",
+        "h2": "Legends of the strait",
+        "b2": "A myth says that a girl called Helle fell into the water from a golden ram, giving the strait its name. Another tells of Leander, who swam across every night to meet Hero.",
+        "f1": "It is between about 1.2 and 6 km wide.",
+        "f2": "Hellespont means \"Sea of Helle\".",
+        "o1": "Name the two seas the strait connects.",
+        "o2": "Describe one legend about its name."
+      },
+      "r5": {
+        "title": "Greek Mythology: Who is Who",
+        "text": "A small glossary of heroes, monsters and sea creatures.",
+        "h1": "Heroes and helpers",
+        "b1": "Odysseus is the clever hero. Penelope waits for him in Ithaca. Athena, goddess of wisdom, helps him in many stories. Poseidon, god of the sea, makes his voyage difficult.",
+        "h2": "Monsters and magical beings",
+        "b2": "Polyphemus is a one-eyed giant. Circe is a sorceress. Scylla and Charybdis are sea dangers. The Sirens sing songs that draw sailors towards the rocks.",
+        "f1": "Poseidon was the god of the sea.",
+        "f2": "The Sirens were first imagined with bird bodies.",
+        "o1": "Match five characters with their stories.",
+        "o2": "Say which characters help and which make trouble."
+      },
+      "r6": {
+        "title": "The Mediterranean Sea",
+        "text": "Seas, straits and coasts along the route of Ulysses.",
+        "h1": "A sea between continents",
+        "b1": "The Mediterranean lies between Europe, Africa and Asia. Our route crosses the Aegean Sea, the open Mediterranean, the Strait of Messina and the Tyrrhenian Sea before reaching the Gulf of Naples.",
+        "h2": "A sea of connections",
+        "b2": "For thousands of years ships carried goods, languages and ideas between its coasts. Greek settlers founded cities in southern Italy, a region later called Magna Graecia.",
+        "f1": "Magna Graecia means \"Greater Greece\".",
+        "f2": "The Strait of Messina is only about 3 km wide at its narrowest point.",
+        "o1": "Name four seas or straits on the route.",
+        "o2": "Explain why the sea connected people."
+      },
+      "r7": {
+        "title": "Naples and its Cultural History",
+        "text": "A city founded by Greek settlers and shaped by many peoples.",
+        "h1": "From Greek colony to modern city",
+        "b1": "Greek settlers founded a city here that was later called Neapolis, \"new city\". Romans, Normans, Spanish rulers and many others left their mark on Naples, which is why the city is full of layers of history.",
+        "h2": "Living culture",
+        "b2": "Naples is known for its music, theatre, food and lively streets. Near the city, Vesuvius erupted in AD 79 and buried Pompeii and Herculaneum, which we can still visit today.",
+        "f1": "Neapolis means \"new city\" in Greek.",
+        "f2": "Pompeii was buried in AD 79.",
+        "o1": "Explain the origin of the name Naples.",
+        "o2": "Name two traces of the past in the city."
+      },
+      "r8": {
+        "title": "The Legend of Partenope",
+        "text": "The siren who gave Naples its first name.",
+        "h1": "The legend",
+        "b1": "Partenope was a siren who could not charm Odysseus with her song. According to the legend she threw herself into the sea, and her body was carried to the islet of Megaride. The first settlement there was named Parthenope in her memory.",
+        "h2": "From legend to city identity",
+        "b2": "Megaride is today the site of Castel dell'Ovo. The legend is not history, but it helps the people of Naples to tell the story of their city, and they are sometimes called \"partenopei\".",
+        "f1": "Castel dell'Ovo stands on Megaride.",
+        "f2": "Sirens in early Greek art had bird bodies.",
+        "o1": "Retell the legend in four sentences.",
+        "o2": "Explain why cities keep legends alive."
+      },
+      "r9": {
+        "title": "Reading Historical Maps",
+        "text": "How to read an old map and compare it with today's map.",
+        "h1": "What old maps show",
+        "b1": "Old maps often show the world as the mapmakers understood it. Coasts and cities can be in unusual places, and sea monsters may decorate the oceans. They tell us about knowledge and imagination in their time.",
+        "h2": "Try it in class",
+        "b2": "Compare an old map of the Mediterranean with a modern one. Find the Dardanelles, Troy, Messina and Naples on both, and note one difference and one similarity.",
+        "f1": "Old maps mix knowledge and imagination.",
+        "f2": "North is not always at the top of old maps.",
+        "o1": "Find three places on an old and a modern map.",
+        "o2": "Describe two differences between the maps."
+      },
+      "r10": {
+        "title": "Project Worksheets and Activity Sheets",
+        "text": "Ideas for worksheets: a journey log, a siren drawing and a horse plan.",
+        "h1": "My journey log",
+        "b1": "For every stage of the journey write the name of the place, one fact you learned and one question you still have. At the end choose your favourite stage and explain why.",
+        "h2": "Draw and plan",
+        "b2": "Draw a siren with a short caption, or plan a horse model: draw it from the side, list the materials and share the jobs. Ask an adult to help with scissors and glue.",
+        "f1": "Worksheets work for all three student groups.",
+        "f2": "Short captions can be written in two languages.",
+        "o1": "Complete a journey log for two stages.",
+        "o2": "Plan a model before building it."
+      },
+      "r11": {
+        "title": "Vocabulary: Four-Language Mini Glossary",
+        "text": "Everyday words of the journey in English, Italian, Turkish and Spanish.",
+        "h1": "How to use the glossary",
+        "b1": "Say each word aloud with a partner, then use it in a postcard, a dialogue or a memory game. Notice which words look or sound similar between languages.",
+        "h2": "Extend the list",
+        "b2": "Add two words of your own to the list and ask a partner class how to say them. Which word is the hardest to pronounce?",
+        "f1": "Four languages are used in the project.",
+        "f2": "Similar words help us learn faster.",
+        "o1": "Say ten words in two languages.",
+        "o2": "Create a postcard with a four-language caption."
+      },
+      "r12": {
+        "title": "Digital Storytelling and Presentation Materials",
+        "text": "Plan a storyboard, a comic or a short presentation.",
+        "h1": "Plan before you create",
+        "b1": "Start with a storyboard: six frames with a drawing and one short sentence each. Decide the beginning, the middle and the end before using any digital tool.",
+        "h2": "Present with confidence",
+        "b2": "Keep each slide to one idea, use large pictures and short sentences, and practise aloud. Credit your sources and share only work your teachers have approved.",
+        "f1": "A storyboard plans a story frame by frame.",
+        "f2": "One idea per slide is easier to follow.",
+        "o1": "Create a six-frame storyboard.",
+        "o2": "Present it in two minutes."
+      }
+    }
+  },
+  "theme": {
+    "cordLabel": "Pull the cord to switch between the light and dark theme",
+    "hintToDark": "Pull to switch off the light (dark theme)",
+    "hintToLight": "Pull to switch on the light (light theme)",
+    "switchToDark": "Dark theme",
+    "switchToLight": "Light theme",
+    "announceDark": "Dark theme on",
+    "announceLight": "Light theme on"
   }
 }
