@@ -57,7 +57,7 @@ export default function SettingsPage() {
 
       <Panel className="mb-6">
         <h2 className="text-xl font-semibold">{t('admin.settings.calendar')}</h2>
-        <p className="mt-1 text-sm text-body/60">{t('admin.settings.calendarHint')}</p>
+        <p className="mt-1 text-sm text-ink/60">{t('admin.settings.calendarHint')}</p>
         <Field label={t('admin.settings.year')} hint={t('admin.settings.yearHint')} className="mt-5 max-w-48">
           {(id) => (
             <Input
@@ -74,9 +74,9 @@ export default function SettingsPage() {
           {phases.map((p) => {
             const date = draft.phaseDates[p.key] ?? p.date
             return (
-              <li key={p.key} className="rounded-2xl border border-heading/8 p-4">
+              <li key={p.key} className="rounded-2xl border border-navy/8 p-4">
                 <p className="text-xs font-bold tracking-[0.14em] text-terracotta uppercase">{t('phases.phase')} {p.number}</p>
-                <p className="mt-0.5 text-sm font-semibold text-heading">{t(`phases.items.${p.key}.title`)}</p>
+                <p className="mt-0.5 text-sm font-semibold text-navy">{t(`phases.items.${p.key}.title`)}</p>
                 <div className="mt-3 grid grid-cols-[5rem_1fr] gap-2">
                   <Field label={t('admin.settings.day')}>
                     {(id) => (
@@ -93,7 +93,7 @@ export default function SettingsPage() {
                     )}
                   </Field>
                 </div>
-                <p className="mt-2 text-xs text-body/50">{formatPhaseDate(date, lang, draft.year)}</p>
+                <p className="mt-2 text-xs text-ink/50">{formatPhaseDate(date, lang, draft.year)}</p>
               </li>
             )
           })}
@@ -111,7 +111,7 @@ export default function SettingsPage() {
             </Field>
             <ul className="mt-5 space-y-4">
               {country.schools.map((school, si) => (
-                <li key={school.id} className="space-y-3 rounded-2xl bg-soft/50 p-4">
+                <li key={school.id} className="space-y-3 rounded-2xl bg-sand-light/50 p-4">
                   <div className="flex items-end gap-2">
                     <Field label={t('admin.settings.schoolRole')} className="flex-1">
                       {(id) => (
@@ -123,7 +123,7 @@ export default function SettingsPage() {
                     <Button
                       type="button"
                       variant="ghost"
-                      className="text-danger hover:bg-danger-soft"
+                      className="text-[#a3362b] hover:bg-[#fbeceb]"
                       aria-label={t('admin.settings.removeSchool')}
                       onClick={() => window.confirm(t('admin.settings.confirmRemoveSchool')) && update((d) => { d.partners[ci].schools.splice(si, 1) })}
                     >

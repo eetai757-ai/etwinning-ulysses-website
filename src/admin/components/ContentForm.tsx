@@ -134,10 +134,10 @@ export function ContentForm({ type, item, onDone }: { type: ContentType; item?: 
         {(id) => (
           <label
             htmlFor={id}
-            className="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-dashed border-heading/15 bg-surface px-4 py-4 text-sm transition-colors hover:border-sea/50 hover:bg-sea/5"
+            className="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-dashed border-navy/15 bg-white px-4 py-4 text-sm transition-colors hover:border-sea/50 hover:bg-sea/5"
           >
             <Upload className="size-5 text-sea" aria-hidden />
-            <span className="min-w-0 flex-1 truncate text-body/70">
+            <span className="min-w-0 flex-1 truncate text-ink/70">
               {file ? `${file.name} · ${formatBytes(file.size)}` : t('admin.form.chooseFile')}
             </span>
             <input id={id} type="file" accept={accept[type]} className="sr-only" onChange={(e) => setFile(e.target.files?.[0] ?? null)} />
@@ -145,7 +145,7 @@ export function ContentForm({ type, item, onDone }: { type: ContentType; item?: 
         )}
       </Field>
 
-      {type === 'gallery' && <p className="text-xs text-body/55">{t('admin.form.privacy')}</p>}
+      {type === 'gallery' && <p className="text-xs text-ink/55">{t('admin.form.privacy')}</p>}
       {error && <Notice tone="error">{error}</Notice>}
 
       <div className="flex flex-col-reverse gap-2 pt-2 sm:flex-row sm:justify-end">

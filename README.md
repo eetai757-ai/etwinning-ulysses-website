@@ -1,78 +1,43 @@
-# From the Dardanelles to the Gulf of Naples — eTwinning website
+# From the Dardanelles to the Gulf of Naples: Sailing with Ulysses, Troy and Partenope
 
-React + TypeScript + Vite + Tailwind CSS · i18next (EN / IT / TR / ES)
+An interactive European eTwinning educational platform connecting students and teachers across **Türkiye** and **Italy** in four languages (**English**, **Italian**, **Turkish**, and **Spanish**).
+
+## Key Enhancements Included
+
+1. **Dual Christmas Theme System with Hanging Lantern & Pull-Cord ("İp")**
+   - Physical drag/pull interaction powered by `motion/react` using transparent-background Lantern (`lantern.png`), Santa-on-string-lights (`santa-lights.png`), and wooden Santa-on-rope (`santa-rope.png`) assets.
+   - Smooth spring recoil, pendulum swing, keyboard accessibility (`Enter` / `Space`), and full Light/Dark Christmas theme sync across both the public site and Admin Panel (`localStorage` persisted).
+2. **Visual Reference Redesigns**
+   - **Homepage Hero (`ÇBN`)**: Deep Mediterranean navy framing seamlessly blended into the coastal sunset scene with flag badges, `Fraunces` display heading, dual pill CTAs, and language indicator strip.
+   - **Interactive Journey Map (`/journey`, `grs9`)**: 5 clickable milestone markers along the Mediterranean crossing with dynamic ship indicator, progress bar, and detailed historical vs. mythological panels.
+   - **Quiz & Leaderboard Banner (`bs1`)**: Bright Mediterranean coastal handshake banner leading directly to the interactive quiz.
+   - **Dynamic Flag Language Switcher**: Button background dynamically displays the active country's flag while preserving the label format (`EN`, `IT`, `TR`, `ES`).
+   - **Interactive Everyday Vocabulary Cards**: Click any language card in *Welcome, Young Explorers!* to explore categorized everyday phrases with pronunciation hints and usage examples.
+3. **Discord-Style Role Economy & Dynamic Leaderboard**
+   - Admin Panel **`Role Editing`** tab (`/admin/roles`) to create, edit, recolor, reorder, assign permissions, and adjust leaderboard multipliers/bonuses.
+   - Quiz engine (`/quiz`) with shuffling, categories, difficulty levels, optional 25-second timer, constructive explanations, and live role-adjusted leaderboard ranking.
+4. **Slot-Based Quick Links & Admin Upgrades**
+   - Admin Panel **`Quick Links`** tab (`/admin/quick-links`) enforcing that links can only be added into open slots.
+   - Login defaults to **Log In** when accounts exist, with a **← Back to Website** button, **Account Request / Pending Approval** workflow, **Teacher Manager** / **Student Manager** roles, and **One-Time Password (OTP)** teacher onboarding wizard.
+5. **Completed Digital Library & About Page**
+   - Structured on-screen previews in `/library` with search and category filters.
+   - `/about` displaying the 5 confirmed partner schools across Türkiye and Italy plus eTwinning / Erasmus+ logo slots.
+
+## Development
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build in dist/
+npm run dev
+npm run build
+npm run lint
 ```
 
-## Where to edit content
-- `src/data/partners.ts` — school names and teachers (`null` = "To be added")
-- `src/data/phases.ts` — phase dates; `src/data/project.ts` → `year` adds the year
-- `src/locales/<lang>/translation.json` — all texts. Missing keys fall back to English.
+## Enabling Cross-Device LIVE ONLINE Mode (Supabase)
 
-## Admin panel (`/admin`)
-- First visit creates the first **teacher** account. Teachers create student accounts (no email needed).
-- **Students** add gallery works, phase news and library items → status *pending* until a teacher approves.
-- **Teachers** publish directly, approve / send back with a note, manage users, edit schools, teachers and dates.
-- Rules live in `src/services/permissions.ts`; all data access goes through `src/services/api.ts`.
+By default (without environment variables), the app runs honestly in **`LOCAL DEMONSTRATION MODE`** using browser IndexedDB.
+To enable real cross-device authentication, shared accounts, OTP codes, Quick Links, roles, and leaderboard:
 
-**Demo mode:** data is stored in the browser (IndexedDB) on one computer only. To share it between schools,
-replace `src/services/api.ts` with a real backend (e.g. Supabase) and enforce the same rules on the server.
-
----
-
-## Prototype enhancement (demonstration content)
-
-This version fills every previously empty or "Coming soon" area with an interactive **demonstration prototype**.
-Everything invented is labelled `DEMO`, `SAMPLE`, `EXAMPLE` or `PREVIEW`; real project information (partner schools, phase titles,
-admin-published gallery and library items) is untouched and always shown first.
-
-| Area | What was added | Where |
-| --- | --- | --- |
-| Theme | Pull-cord light bulb, light/dark theme, saved in `localStorage` (`etwinning-theme`) | `components/layout/PullCordBulb.tsx`, `hooks/useTheme.tsx`, tokens in `index.css` |
-| Journey | Tilting route map, ship, 5 stages, tabs, facts, progress | `pages/JourneyPage.tsx`, `components/demo/JourneyExplorer.tsx`, `data/journey.ts` |
-| Quiz | 31 questions, 6 categories, 3 levels, MC / true-false / picture, random order, timer, results, history | `pages/QuizPage.tsx`, `components/quiz/`, `data/quizBank.ts`, `lib/quizRound.ts` |
-| Leaderboard | Provider interface, local IndexedDB mode, optional Supabase mode | `services/leaderboard/`, `hooks/useLeaderboard.ts`, `supabase/schema.sql` |
-| Library | 12 readable resources with history/legend labels, facts, objectives, related items; admin uploads stay below | `pages/LibraryPage.tsx`, `data/library.ts` |
-| Gallery | Real uploads first, plus a labelled demonstration exhibition (filters, search, modal, prev/next) | `pages/GalleryPage.tsx`, `data/gallery.ts` |
-| Phases | Month milestones, example activities, outcomes, tickable sample tasks | `components/demo/PhaseDemoPanel.tsx` |
-| About | Overview, 10 goals, activity lab for groups A/B/C, partner placeholders | `pages/AboutPage.tsx`, `components/demo/` |
-| Showcase | 11 example projects, filters, detail view | `components/home/ProjectShowcase.tsx`, `data/showcaseDemo.ts` |
-| Motion | Page transitions, staggered headers, sliding nav/filter indicators | `components/layout/Layout.tsx`, `components/ui/Chip.tsx` |
-
-All demonstration texts are in `src/locales/<lang>/translation.json` under the `demo` key (and `theme`), in English, Italian, Turkish and Spanish.
-To replace sample content with the real thing, edit those texts and the structure files in `src/data/`.
-
-### Theme system
-Components use semantic colour tokens (`bg-page`, `bg-surface`, `bg-soft`, `text-heading`, `text-body`, ...).
-Light values equal the original palette; dark values are defined once in `src/index.css` (`:root[data-theme='dark']`).
-The theme is applied before first paint (inline script in `index.html`). Without the cord, use **Dark theme / Light theme** in the
-mobile menu or footer. The cord also works with Enter / Space / ↓ when focused.
-
-### 3D visuals
-Lightweight only: CSS 3D tilt (`TiltCard`), pointer parallax on layered SVG artwork (`components/visual/`), no WebGL, no new dependency.
-All effects are off for touch input and `prefers-reduced-motion`.
-
-### Quiz and leaderboard
-- Each attempt picks random questions, shuffles the options and keeps the right answer mapped correctly (`lib/quizRound.ts`).
-  A question is not repeated until the pool for the chosen category/level is used up.
-- Ranking: `accuracy = correct / answered × 100` per nickname; ties: more answered questions, then the latest result.
-- Nicknames are invented pseudonyms (3–20 characters). No names, e-mails or other personal data are requested or stored.
-
-**Backend status:** by default the leaderboard runs in **LOCAL DEMONSTRATION** mode (results stay in the visitor's browser).
-The interface shows **LIVE ONLINE** only after a real request to the online backend has succeeded.
-
-To enable the shared online board:
-1. Create a Supabase project and run `supabase/schema.sql` in the SQL editor.
-2. Copy `.env.example` to `.env.local` and fill in `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (public anon key only).
-3. For GitHub Pages, add the same two names as repository **variables** (Settings → Secrets and variables → Actions → Variables).
-
-Limits to know about: the browser sends the score itself, so online results are *self-reported* and can be spoofed. For competitions
-that matter, add a server-side check (Supabase Edge Function) or rate limiting before relying on the ranking.
-
-## Checks that can run without installing dependencies
-Quiz logic (shuffle/answer mapping, no-repeat rounds, ranking, nickname rule) is covered by a small script; see the implementation report.
-Always run `npm install && npm run build && npm run lint` on your machine before publishing.
+1. Create a Supabase project.
+2. Run [`supabase/schema.sql`](./supabase/schema.sql) in the SQL Editor.
+3. Copy `.env.example` to `.env` and fill in `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
+4. Rebuild and deploy.

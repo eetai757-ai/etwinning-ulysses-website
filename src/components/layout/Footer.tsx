@@ -4,7 +4,6 @@ import { languages, navItems, project } from '../../data/project'
 import { Flag } from '../common/Flag'
 import { Container } from '../ui/Section'
 import { Brand } from './Navbar'
-import { ThemeButton } from './PullCordBulb'
 
 export function Footer() {
   const { t } = useTranslation()
@@ -30,14 +29,6 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link to="/quiz" className="transition-colors hover:text-ivory">
-                {t('nav.quiz')}
-              </Link>
-            </li>
-            <li className="pt-1">
-              <ThemeButton tone="light" className="!px-3 !py-1.5 text-xs" />
-            </li>
             <li className="pt-2">
               <Link to="/admin" className="font-semibold text-sand transition-colors hover:text-ivory">
                 {t('nav.login')} →

@@ -1,6 +1,6 @@
 import { createStore, del, get, set } from 'idb-keyval'
 
-/** Browser database (IndexedDB) used in demo mode. */
+/** Browser database (IndexedDB) used in local demonstration mode. */
 const store = createStore('etwinning-demo', 'kv')
 
 export const db = {
@@ -10,7 +10,15 @@ export const db = {
 }
 
 // ---- change notifications (same tab + other tabs) -------------------------
-export type Collection = 'users' | 'items' | 'settings' | 'session' | 'leaderboard'
+export type Collection =
+  | 'users'
+  | 'items'
+  | 'settings'
+  | 'session'
+  | 'roles'
+  | 'quick_links'
+  | 'quiz'
+  | 'otp'
 
 const bus = new EventTarget()
 const channel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('etwinning-demo') : null

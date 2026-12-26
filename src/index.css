@@ -10,31 +10,9 @@
   --color-ivory: #faf8f2;
   --color-terracotta: #c96f4a;
   --color-ink: #243447;
-
-  /* Semantic tokens: the light values equal the original palette, the dark values live in :root[data-theme='dark'] below. */
-  --color-page: #faf8f2;
-  --color-surface: #ffffff;
-  --color-soft: #f3e9d7;
-  --color-heading: #123b5d;
-  --color-body: #243447;
-  --color-navy-ink: #123b5d;
-  --color-sandtint: #f6ecd9;
-  --color-turq-ink: #2a8a83;
-  --color-terra-ink: #a9552f;
-  --color-sand-ink: #8a6a33;
-  --color-danger: #8f2c22;
-  --color-danger-soft: #fbeceb;
-  --color-danger-line: #e7a39b;
-  --color-warn: #6b4510;
-  --color-warn-soft: #fdf3e2;
-  --color-warn-line: #e9c27a;
-  --color-ok: #1f5f59;
-  --color-ok-soft: #e8f6f3;
-  --color-tint-1: #eef4f8;
-  --color-tint-2: #eef7f4;
-  --color-tint-3: #fbefe9;
-  --color-tint-4: #fbf3e4;
-  --color-glow: #ffd98a;
+  --color-crimson: #b42336;
+  --color-pine: #1e5b43;
+  --color-gold: #d4a64e;
 
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -43,19 +21,63 @@
   --shadow-lift: 0 2px 4px rgb(18 59 93 / 0.05), 0 18px 40px -12px rgb(18 59 93 / 0.22);
 }
 
+:root,
+[data-theme="light"] {
+  --theme-bg: #faf8f2;
+  --theme-surface: #ffffff;
+  --theme-surface-soft: #f5efe3;
+  --theme-surface-tint: #eef4f8;
+  --theme-heading: #123b5d;
+  --theme-text: #243447;
+  --theme-muted: rgba(36, 52, 71, 0.68);
+  --theme-border: rgba(18, 59, 93, 0.11);
+  --theme-nav-bg: rgba(250, 248, 242, 0.92);
+  --theme-card-shadow: 0 1px 2px rgba(18, 59, 93, 0.05), 0 10px 28px -10px rgba(18, 59, 93, 0.14);
+  --theme-card-lift: 0 4px 10px rgba(18, 59, 93, 0.08), 0 22px 46px -14px rgba(18, 59, 93, 0.24);
+  --theme-festive-red: #b42336;
+  --theme-festive-green: #1e5b43;
+  --theme-festive-gold: #c99636;
+  --theme-lantern-glow: rgba(255, 198, 92, 0.65);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --theme-bg: #081526;
+  --theme-surface: #10243d;
+  --theme-surface-soft: #142c49;
+  --theme-surface-tint: #173456;
+  --theme-heading: #f5f2ea;
+  --theme-text: #e2e9f2;
+  --theme-muted: rgba(226, 233, 242, 0.72);
+  --theme-border: rgba(233, 213, 179, 0.16);
+  --theme-nav-bg: rgba(8, 21, 38, 0.92);
+  --theme-card-shadow: 0 2px 6px rgba(2, 8, 16, 0.45), 0 14px 32px -10px rgba(2, 8, 16, 0.65);
+  --theme-card-lift: 0 6px 14px rgba(2, 8, 16, 0.55), 0 26px 52px -14px rgba(2, 8, 16, 0.8);
+  --theme-festive-red: #e05263;
+  --theme-festive-green: #38a87b;
+  --theme-festive-gold: #f0c975;
+  --theme-lantern-glow: rgba(130, 175, 225, 0.22);
+  color-scheme: dark;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
     -webkit-text-size-adjust: 100%;
+    background-color: var(--theme-bg);
   }
   body {
-    @apply bg-page font-sans text-body antialiased;
-    transition: background-color 0.5s ease, color 0.5s ease;
+    font-family: var(--font-sans);
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+    transition: background-color 0.4s ease, color 0.4s ease;
     overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
   }
   h1, h2, h3, h4 {
-    @apply font-display text-heading;
+    font-family: var(--font-display);
+    color: var(--theme-heading);
     letter-spacing: -0.015em;
   }
   :focus-visible {
@@ -69,42 +91,98 @@
   }
 }
 
-/* ---- Dark theme: a designed palette, not an inversion -------------------------- */
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --color-page: #0a1622;
-  --color-surface: #112437;
-  --color-soft: #0e2031;
-  --color-heading: #e9f0f6;
-  --color-body: #c3d1de;
-  --color-sandtint: #15304a;
-  --color-navy: #1b5780;
-  --color-navy-deep: #06101b;
-  --color-sea: #5aa9cc;
-  --color-turq-ink: #6fd3cb;
-  --color-terra-ink: #f0a27f;
-  --color-sand-ink: #e3c585;
-  --color-danger: #ffb3aa;
-  --color-danger-soft: #3a1a1a;
-  --color-danger-line: #8a3b36;
-  --color-warn: #f2d59a;
-  --color-warn-soft: #33270f;
-  --color-warn-line: #7b5a1d;
-  --color-ok: #9be0d6;
-  --color-ok-soft: #10302d;
-  --color-tint-1: #112a3f;
-  --color-tint-2: #11302f;
-  --color-tint-3: #2f1f1b;
-  --color-tint-4: #2c2615;
-  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -8px rgb(0 0 0 / 0.55);
-  --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.35), 0 18px 40px -12px rgb(0 0 0 / 0.7);
+/* Global Dark Christmas Theme synchronization for both public site & Admin Panel */
+[data-theme="dark"] .bg-ivory {
+  background-color: var(--theme-bg) !important;
 }
-:root[data-theme='dark'] .wave-pattern {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23FAF8F2' stroke-opacity='0.05' stroke-width='1.5'/%3E%3C/svg%3E");
+[data-theme="dark"] .bg-ivory\/90,
+[data-theme="dark"] .bg-ivory\/85,
+[data-theme="dark"] .bg-ivory\/80 {
+  background-color: var(--theme-nav-bg) !important;
 }
-/* smooth colour change when the cord is pulled (not applied for reduced motion) */
-html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
-  transition: background-color 0.45s ease, border-color 0.45s ease, color 0.35s ease, fill 0.35s ease, box-shadow 0.45s ease !important;
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .bg-white\/90,
+[data-theme="dark"] .bg-white\/85,
+[data-theme="dark"] .bg-white\/80,
+[data-theme="dark"] .bg-white\/70 {
+  background-color: var(--theme-surface) !important;
+}
+[data-theme="dark"] .bg-sand-light\/60,
+[data-theme="dark"] .bg-sand-light\/50,
+[data-theme="dark"] .bg-sand-light\/40,
+[data-theme="dark"] .bg-sand-light {
+  background-color: var(--theme-surface-soft) !important;
+}
+[data-theme="dark"] .text-navy {
+  color: var(--theme-heading) !important;
+}
+[data-theme="dark"] .text-ink,
+[data-theme="dark"] .text-ink\/80,
+[data-theme="dark"] .text-ink\/75,
+[data-theme="dark"] .text-ink\/70 {
+  color: var(--theme-text) !important;
+}
+[data-theme="dark"] .text-ink\/65,
+[data-theme="dark"] .text-ink\/60,
+[data-theme="dark"] .text-ink\/55,
+[data-theme="dark"] .text-ink\/50,
+[data-theme="dark"] .text-ink\/45 {
+  color: var(--theme-muted) !important;
+}
+[data-theme="dark"] .border-navy\/8,
+[data-theme="dark"] .border-navy\/10,
+[data-theme="dark"] .border-navy\/15,
+[data-theme="dark"] .border-navy\/20,
+[data-theme="dark"] .divide-navy\/6 > :not(:first-child) {
+  border-color: var(--theme-border) !important;
+}
+[data-theme="dark"] .ring-navy\/10,
+[data-theme="dark"] .ring-navy\/12 {
+  --tw-ring-color: var(--theme-border) !important;
+}
+[data-theme="dark"] .shadow-soft {
+  box-shadow: var(--theme-card-shadow) !important;
+}
+[data-theme="dark"] .shadow-lift {
+  box-shadow: var(--theme-card-lift) !important;
+}
+[data-theme="dark"] header {
+  background-color: var(--theme-nav-bg) !important;
+  border-color: var(--theme-border) !important;
+}
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background-color: #0b1c30 !important;
+  color: #f0f4f8 !important;
+  border-color: rgba(233, 213, 179, 0.22) !important;
+}
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: rgba(226, 233, 242, 0.45) !important;
+}
+[data-theme="dark"] .bg-\[\#eef4f8\],
+[data-theme="dark"] .bg-\[\#eef7f4\],
+[data-theme="dark"] .bg-\[\#fbefe9\],
+[data-theme="dark"] .bg-\[\#fbf3e4\] {
+  background-color: #132c4a !important;
+  border: 1px solid rgba(233, 213, 179, 0.14);
+}
+[data-theme="dark"] .bg-\[\#fdf3e2\] {
+  background-color: rgba(212, 166, 78, 0.15) !important;
+  color: #f3d48c !important;
+  border-color: rgba(212, 166, 78, 0.3) !important;
+}
+[data-theme="dark"] .text-\[\#6b4510\] {
+  color: #f3d48c !important;
+}
+[data-theme="dark"] table thead {
+  background-color: #142c49 !important;
+}
+
+/* Keep explicit light surfaces readable inside dark theme */
+[data-theme="dark"] .keep-light {
+  color: #123b5d;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -120,6 +198,9 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
 .wave-pattern {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23123B5D' stroke-opacity='0.06' stroke-width='1.5'/%3E%3C/svg%3E");
 }
+[data-theme="dark"] .wave-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23E9D5B3' stroke-opacity='0.06' stroke-width='1.5'/%3E%3C/svg%3E");
+}
 .wave-pattern-light {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24' viewBox='0 0 80 24'%3E%3Cpath d='M0 12c10 0 10-8 20-8s10 8 20 8 10-8 20-8 10 8 20 8' fill='none' stroke='%23FAF8F2' stroke-opacity='0.07' stroke-width='1.5'/%3E%3C/svg%3E");
 }
@@ -129,6 +210,29 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
   height: 10px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10' viewBox='0 0 20 10'%3E%3Cpath d='M0 9h6V1h12v6h-8V4h4' fill='none' stroke='%23C96F4A' stroke-opacity='0.55' stroke-width='1.2'/%3E%3C/svg%3E");
   background-repeat: repeat-x;
+}
+
+/* Festive subtle snowfall / twinkle ambience */
+.winter-stars {
+  background-image:
+    radial-gradient(1.5px 1.5px at 14% 22%, rgba(255, 250, 235, 0.75) 50%, transparent 100%),
+    radial-gradient(1px 1px at 38% 12%, rgba(255, 240, 196, 0.65) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 66% 18%, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
+    radial-gradient(1px 1px at 84% 32%, rgba(255, 230, 180, 0.6) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 26% 64%, rgba(255, 255, 255, 0.45) 50%, transparent 100%),
+    radial-gradient(1px 1px at 78% 72%, rgba(255, 245, 215, 0.5) 50%, transparent 100%);
+}
+
+/* 3D depth card utility */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+.card-3d:hover {
+  transform: translateY(-6px) rotateX(2.5deg) rotateY(-2deg);
 }
 
 @keyframes bob {
@@ -142,6 +246,16 @@ html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
   0%, 100% { transform: translateX(0); }
   50% { transform: translateX(-12px); }
 }
+@keyframes lanternFlicker {
+  0%, 100% { opacity: 0.78; transform: scale(1); }
+  50% { opacity: 0.96; transform: scale(1.06); }
+}
+@keyframes snowTwinkle {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.9; }
+}
 .animate-bob { animation: bob 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .animate-dash { animation: dash 3s linear infinite; }
 .animate-drift { animation: drift 9s ease-in-out infinite; }
+.animate-flicker { animation: lanternFlicker 2.8s ease-in-out infinite; }
+.animate-twinkle { animation: snowTwinkle 3.8s ease-in-out infinite; }

@@ -1,213 +1,312 @@
-import { AnimatePresence, motion } from 'motion/react'
-import { BookOpen, Clock, Eye, Lightbulb, Target } from 'lucide-react'
+import { BookOpen, Clock, GraduationCap, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Modal } from '../admin/components/ui'
 import { PageHero } from '../components/content/PageHero'
 import { LibraryCard } from '../components/content/PublicCards'
-import { StageArt } from '../components/demo/StageArt'
-import { Button } from '../components/ui/Button'
-import { Card } from '../components/ui/Card'
-import { Chip } from '../components/ui/Chip'
-import { DemoBadge, DemoNotice } from '../components/ui/DemoBadge'
-import { Modal } from '../components/ui/Modal'
-import { NoResults } from '../components/ui/NoResults'
-import { SearchBox } from '../components/ui/SearchBox'
 import { Container } from '../components/ui/Section'
-import { languages } from '../data/project'
-import { libCategories, libLevels, miniGlossary, resources, type BlockTag, type LibCategory, type LibLevel, type Resource } from '../data/library'
-import { useDemoT } from '../hooks/useDemoT'
 import { useLive } from '../hooks/useLive'
 import { cn } from '../lib/cn'
 import { listPublished } from '../services/api'
-import type { LibraryKind } from '../types/content'
+import type { LanguageCode } from '../types'
 
-const order: LibraryKind[] = ['audio', 'story', 'ebook', 'document']
-const tagStyle: Record<BlockTag, string> = {
-  history: 'bg-sea/15 text-sea',
-  myth: 'bg-terracotta/15 text-terra-ink',
-  practical: 'bg-turquoise/20 text-turq-ink',
+interface CuratedResource {
+  id: string
+  categoryKey: string
+  level: string
+  readTime: string
+  title: Record<LanguageCode, string>
+  summary: Record<LanguageCode, string>
+  historyVsMyth: Record<LanguageCode, string>
+  objectives: Record<LanguageCode, string[]>
+  content: Record<LanguageCode, string>
 }
 
+const curatedResources: CuratedResource[] = [
+  {
+    id: 'res-ulysses',
+    categoryKey: 'ulysses',
+    level: 'Group A & B',
+    readTime: '4 min',
+    title: {
+      en: 'Introduction to Ulysses (Odysseus)',
+      it: 'Introduzione a Ulisse (Odisseo)',
+      tr: 'Ulysses’e (Odysseus) Giriş',
+      es: 'Introducción a Ulises (Odiseo)',
+    },
+    summary: {
+      en: 'Meet the clever Greek traveler whose ten-year journey across the Mediterranean inspired generations.',
+      it: 'Conosci l’astuto eroe greco il cui viaggio di dieci anni nel Mediterraneo ispira ancora oggi.',
+      tr: 'Akdeniz’de on yıl süren yolculuğuyla kuşaklara ilham veren zeki denizciyi tanıyın.',
+      es: 'Conoce al ingenioso héroe griego cuyo viaje de diez años por el Mediterráneo sigue inspirando.',
+    },
+    historyVsMyth: {
+      en: 'Mythology: Ulysses is a legendary epic hero. History: The bronze-age trade routes he sailed mirror real ancient maritime voyages.',
+      it: 'Mitologia: Ulisse è un eroe epico. Storia: Le rotte marine rispecchiano veri viaggi commerciali antichi.',
+      tr: 'Mitoloji: Ulysses efsanevi bir destan kahramanıdır. Tarih: Rotası gerçek Tunç Çağı deniz ticareti yollarını yansıtır.',
+      es: 'Mitología: Ulises es un héroe épico. Historia: Sus rutas reflejan verdaderos viajes marítimos antiguos.',
+    },
+    objectives: {
+      en: ['Identify main traits of Ulysses', 'Locate his voyage across the Mediterranean'],
+      it: ['Identificare le caratteristiche di Ulisse', 'Individuare il viaggio nel Mediterraneo'],
+      tr: ['Ulysses’in temel özelliklerini tanıma', 'Akdeniz rotasını haritada gösterme'],
+      es: ['Identificar rasgos de Ulises', 'Ubicar su viaje en el Mediterráneo'],
+    },
+    content: {
+      en: 'Attributed to Homer, the Odyssey tells the return voyage of Ulysses after the Trojan War. Instead of relying only on strength, Ulysses solves challenges through curiosity, planning, and teamwork—making him a wonderful symbol for intercultural learners today.',
+      it: 'Attribuita a Omero, l’Odissea racconta il ritorno di Ulisse dopo la guerra di Troia, un viaggio in cui astuzia e collaborazione contano più della forza.',
+      tr: 'Homeros’a atfedilen Odysseia destanı, Truva Savaşı sonrası Ulysses’in evine dönüşünü anlatır. Güçten çok merak, akıl ve iş birliği öne çıkar.',
+      es: 'La Odisea narra el regreso de Ulises tras la guerra de Troya, donde el ingenio y la cooperación superan a la fuerza.',
+    },
+  },
+  {
+    id: 'res-troy',
+    categoryKey: 'troy',
+    level: 'Group B & C',
+    readTime: '5 min',
+    title: {
+      en: 'Ancient Troy & Archaeological Layers',
+      it: 'Antica Troia e Strati Archeologici',
+      tr: 'Antik Truva ve Arkeolojik Katmanlar',
+      es: 'Antigua Troya y Capas Arqueológicas',
+    },
+    summary: {
+      en: 'Explore the UNESCO site of Hisarlık near Çanakkale where nine cities rose one above another.',
+      it: 'Esplora il sito UNESCO di Hisarlık vicino a Çanakkale con nove città sovrapposte.',
+      tr: 'Çanakkale yakınındaki Hisarlık’ta üst üste kurulan dokuz antik şehri keşfedin.',
+      es: 'Explora el sitio UNESCO de Hisarlık cerca de Çanakkale con nueve ciudades superpuestas.',
+    },
+    historyVsMyth: {
+      en: 'History: Troy is a real archaeological city dating back over 4,000 years. Myth: The Wooden Horse belongs to epic storytelling.',
+      it: 'Storia: Troia è una vera città archeologica. Mito: Il Cavallo di legno appartiene al racconto epico.',
+      tr: 'Tarih: Truva 4.000 yılı aşkın gerçek bir arkeolojik kenttir. Mit: Tahta At destansı anlatının parçasıdır.',
+      es: 'Historia: Troya es una ciudad arqueológica real. Mito: El Caballo de madera pertenece al relato épico.',
+    },
+    objectives: {
+      en: ['Understand archaeological stratification', 'Distinguish myth from historical evidence'],
+      it: ['Comprendere la stratificazione archeologica', 'Distinguere mito e prova storica'],
+      tr: ['Arkeolojik katmanlaşmayı kavrama', 'Mit ile tarihi kanıtı ayırt etme'],
+      es: ['Comprender la estratificación arqueológica', 'Distinguir mito e historia'],
+    },
+    content: {
+      en: 'Standing near the entrance of the Dardanelles strait, ancient Troy controlled trade between the Aegean and Black Seas. Today visitors can walk past massive stone walls spanning from Early Bronze Age Troy I to Roman Troy IX.',
+      it: 'Situata presso l’ingresso dei Dardanelli, Troia controllava i commerci tra l’Egeo e il Mar Nero attraverso nove grandi epoche storiche.',
+      tr: 'Çanakkale Boğazı girişinde yer alan Truva, Ege ve Karadeniz arasındaki ticareti kontrol ediyordu. Bugün ziyaretçiler Truva I’den Roma dönemindeki Truva IX’a kadar uzanan surları görebilir.',
+      es: 'Situada junto a los Dardanelos, Troya controlaba el comercio entre el Egeo y el Mar Negro a lo largo de nueve etapas.',
+    },
+  },
+  {
+    id: 'res-partenope',
+    categoryKey: 'partenope',
+    level: 'All Groups',
+    readTime: '4 min',
+    title: {
+      en: 'The Legend of Partenope & Naples',
+      it: 'La Leggenda di Partenope e Napoli',
+      tr: 'Partenope Efsanesi ve Napoli',
+      es: 'La Leyenda de Parténope y Nápoles',
+    },
+    summary: {
+      en: 'Discover how the poetic Siren legend became intertwined with the founding of Naples.',
+      it: 'Scopri come la leggenda poetica della Sirena si intreccia con la fondazione di Napoli.',
+      tr: 'Şiirsel Siren efsanesinin Napoli’nin kuruluşuyla nasıl bütünleştiğini keşfedin.',
+      es: 'Descubre cómo la leyenda de la sirena se entrelaza con la fundación de Nápoles.',
+    },
+    historyVsMyth: {
+      en: 'Myth: The Siren Partenope washed ashore near Megaride. History: Greek settlers founded Parthenope and later Neapolis ("New City").',
+      it: 'Mito: La Sirena Partenope giunse a Megaride. Storia: I coloni greci fondarono Partenope e poi Neapolis.',
+      tr: 'Mit: Siren Partenope Megaride kıyılarına ulaştı. Tarih: Yunan yerleşimciler Partenope ve ardından Neapolis’i kurdu.',
+      es: 'Mito: Parténope llegó a Megaride. Historia: Los colonos griegos fundaron Parténope y luego Neápolis.',
+    },
+    objectives: {
+      en: ['Connect Naples’ name to ancient Greek roots', 'Retell the legend through creative art'],
+      it: ['Collegare il nome di Napoli alle radici greche', 'Raccontare il mito attraverso l’arte'],
+      tr: ['Napoli’nin adını antik Yunan kökleriyle bağdaştırma', 'Efsaneyi sanatla yeniden anlatma'],
+      es: ['Conectar el nombre de Nápoles con sus raíces griegas', 'Relatar el mito mediante el arte'],
+    },
+    content: {
+      en: 'For centuries, Partenope has symbolized music, beauty, and hospitality around the Gulf of Naples. Today, our eTwinning project uses this shared Mediterranean heritage to bring students from Türkiye and Italy closer together.',
+      it: 'Per secoli Partenope ha simboleggiato musica, bellezza e accoglienza nel Golfo di Napoli, unendo studenti di Turchia e Italia.',
+      tr: 'Yüzyıllar boyunca Partenope Napoli Körfezi’nde müziğin, güzelliğin ve misafirperverliğin sembolü olmuştur. Projemiz bu ortak Akdeniz mirasıyla Türkiye ve İtalya’daki öğrencileri buluşturuyor.',
+      es: 'Durante siglos Parténope simbolizó música, belleza y hospitalidad en el Golfo de Nápoles, uniendo a estudiantes de Turquía e Italia.',
+    },
+  },
+  {
+    id: 'res-worksheet',
+    categoryKey: 'worksheets',
+    level: 'Group A & B',
+    readTime: '6 min',
+    title: {
+      en: 'Classroom Activity: Map the Sea Voyage',
+      it: 'Attività in Classe: Mappa del Viaggio',
+      tr: 'Sınıf Etkinliği: Deniz Yolculuğunu Haritala',
+      es: 'Actividad de Aula: Mapa del Viaje',
+    },
+    summary: {
+      en: 'A ready-to-use classroom guide comparing Çanakkale and Naples on a Mediterranean map.',
+      it: 'Una guida pratica per confrontare Çanakkale e Napoli sulla mappa del Mediterraneo.',
+      tr: 'Akdeniz haritasında Çanakkale ve Napoli’yi karşılaştıran hazır sınıf rehberi.',
+      es: 'Una guía práctica para comparar Çanakkale y Nápoles en el mapa del Mediterráneo.',
+    },
+    historyVsMyth: {
+      en: 'Educational Activity — mixes real geography with creative mythological storytelling.',
+      it: 'Attività educativa — unisce geografia reale e narrazione mitologica creativa.',
+      tr: 'Eğitici Etkinlik — gerçek coğrafya bilgisini yaratıcı mitolojik hikaye anlatımıyla birleştirir.',
+      es: 'Actividad educativa — combina geografía real con narrativa mitológica creativa.',
+    },
+    objectives: {
+      en: ['Measure sea distance between Türkiye and Italy', 'Share vocabulary words in 4 languages'],
+      it: ['Misurare la distanza tra Turchia e Italia', 'Condividere parole in 4 lingue'],
+      tr: ['Türkiye ile İtalya arasındaki deniz mesafesini keşfetme', '4 dilde kelimeler paylaşma'],
+      es: ['Explorar la distancia entre Turquía e Italia', 'Compartir vocabulario en 4 idiomas'],
+    },
+    content: {
+      en: 'Step 1: Circle Çanakkale and Naples. Step 2: Trace a gentle sailing curve through the Aegean and Ionian Seas. Step 3: Write one friendly greeting and one sea word in English, Italian, Turkish, and Spanish.',
+      it: 'Passo 1: Cerchia Çanakkale e Napoli. Passo 2: Traccia la rotta tra Egeo e Ionio. Passo 3: Scrivi un saluto e una parola del mare nelle quattro lingue.',
+      tr: '1. Adım: Çanakkale ve Napoli’yi daire içine alın. 2. Adım: Ege ve İyon denizleri üzerinden bir yelken rotası çizin. 3. Adım: Dört dilde bir selam ve bir deniz kelimesi yazın.',
+      es: 'Paso 1: Marca Çanakkale y Nápoles. Paso 2: Traza la ruta por el Egeo y el Jónico. Paso 3: Escribe un saludo y una palabra del mar en cuatro idiomas.',
+    },
+  },
+]
+
+const categoryFilterKeys = ['all', 'ulysses', 'troy', 'partenope', 'worksheets']
+
 export default function LibraryPage() {
-  const { t } = useTranslation()
-  const { t: td } = useDemoT()
-  const { data: items } = useLive(() => listPublished({ type: 'library' }), ['items'])
+  const { t, i18n } = useTranslation()
+  const lang = (['en', 'it', 'tr', 'es'].includes(i18n.resolvedLanguage ?? '') ? i18n.resolvedLanguage : 'en') as LanguageCode
+  const { data: items = [] } = useLive(() => listPublished({ type: 'library' }), ['items'])
+  const [selectedCat, setSelectedCat] = useState('all')
+  const [search, setSearch] = useState('')
+  const [reading, setReading] = useState<CuratedResource | null>(null)
 
-  const [cat, setCat] = useState<LibCategory | 'all'>('all')
-  const [level, setLevel] = useState<LibLevel | 'all'>('all')
-  const [query, setQuery] = useState('')
-  const [sel, setSel] = useState<Resource | null>(null)
-
-  const list = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    return resources.filter((r) => {
-      if (cat !== 'all' && r.cat !== cat) return false
-      if (level !== 'all' && r.level !== level) return false
-      if (!q) return true
-      return `${td(`library.${r.id}.title`)} ${td(`library.${r.id}.text`)} ${td(`library.cat.${r.cat}`)} ${td(`library.type.${r.type}`)}`.toLowerCase().includes(q)
+  const filteredCurated = useMemo(() => {
+    const q = search.trim().toLowerCase()
+    return curatedResources.filter((r) => {
+      const catOk = selectedCat === 'all' || r.categoryKey === selectedCat
+      const textOk = !q || r.title[lang].toLowerCase().includes(q) || r.summary[lang].toLowerCase().includes(q)
+      return catOk && textOk
     })
-  }, [cat, level, query, td])
-  const reset = () => {
-    setCat('all')
-    setLevel('all')
-    setQuery('')
-  }
+  }, [selectedCat, search, lang])
 
   return (
     <>
-      <PageHero icon={BookOpen} title={t('nav.library')} intro={td('library.intro')} />
-      <section className="py-14">
-        <Container className="space-y-16">
-          <div>
-            <DemoNotice text={td('library.notice')} kind="sample" />
-            <div className="mt-8 space-y-4">
-              <SearchBox id="library-search" value={query} onChange={setQuery} placeholder={td('library.searchPlaceholder')} />
-              <div className="flex flex-wrap items-center gap-2" role="group" aria-label={td('library.catLabel')}>
-                <span className="mr-1 text-sm font-bold text-heading">{td('library.catLabel')}:</span>
-                <Chip group="lib-cat" active={cat === 'all'} onClick={() => setCat('all')}>{td('common.all')}</Chip>
-                {libCategories.map((c) => <Chip key={c} group="lib-cat" active={cat === c} onClick={() => setCat(c)}>{td(`library.cat.${c}`)}</Chip>)}
-              </div>
-              <div className="flex flex-wrap items-center gap-2" role="group" aria-label={td('library.levelLabel')}>
-                <span className="mr-1 text-sm font-bold text-heading">{td('library.levelLabel')}:</span>
-                <Chip group="lib-level" active={level === 'all'} onClick={() => setLevel('all')}>{td('common.levelAll')}</Chip>
-                {libLevels.map((l) => <Chip key={l} group="lib-level" active={level === l} onClick={() => setLevel(l)}>{td(`library.levels.${l}`)}</Chip>)}
-              </div>
+      <PageHero icon={BookOpen} title={t('nav.library')} intro={t('pages.library.intro')} />
+
+      <section className="py-12 sm:py-14">
+        <Container className="space-y-12">
+          {/* Search + Category filter toolbar */}
+          <div className="flex flex-col gap-4 rounded-3xl border border-navy/10 bg-white p-5 shadow-soft sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-wrap gap-2">
+              {categoryFilterKeys.map((key) => (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => setSelectedCat(key)}
+                  className={cn(
+                    'rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors',
+                    selectedCat === key ? 'bg-navy text-ivory' : 'bg-sand-light text-navy hover:bg-sand',
+                  )}
+                >
+                  {t(`libraryHub.categories.${key}`)}
+                </button>
+              ))}
             </div>
-            <p className="mt-5 mb-4 text-sm font-semibold text-body/70" aria-live="polite">{td('library.count', { n: list.length, total: resources.length })}</p>
-
-            {list.length === 0 ? (
-              <NoResults onReset={reset} />
-            ) : (
-              <motion.ul layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                <AnimatePresence mode="popLayout" initial={false}>
-                  {list.map((r) => {
-                    const Icon = r.icon
-                    return (
-                      <motion.li key={r.id} layout initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.95 }} transition={{ duration: 0.25 }}>
-                        <Card className="flex h-full flex-col transition-shadow hover:shadow-lift">
-                          <div className="flex items-start justify-between gap-2">
-                            <span className="flex size-12 items-center justify-center rounded-2xl bg-navy text-sand"><Icon className="size-6" aria-hidden /></span>
-                            <DemoBadge kind="sample" />
-                          </div>
-                          <h2 className="mt-4 text-xl">{td(`library.${r.id}.title`)}</h2>
-                          <p className="mt-1 flex-1 text-[0.97rem] text-body/80">{td(`library.${r.id}.text`)}</p>
-                          <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-xs font-semibold text-body/70">
-                            <span>{td(`library.cat.${r.cat}`)}</span>
-                            <span>{td(`library.type.${r.type}`)}</span>
-                            <span>{td(`library.levels.${r.level}`)}</span>
-                            <span className="inline-flex items-center gap-1"><Clock className="size-3.5" aria-hidden />{td('common.minutes', { n: r.minutes })}</span>
-                          </p>
-                          <p className="mt-2 text-xs text-body/60"><span className="sr-only">{td('library.languages')}: </span>{r.langs.join(' · ')}</p>
-                          <Button className="mt-4 self-start" onClick={() => setSel(r)}><Eye className="size-4" aria-hidden />{td('library.preview')}</Button>
-                        </Card>
-                      </motion.li>
-                    )
-                  })}
-                </AnimatePresence>
-              </motion.ul>
-            )}
+            <div className="relative w-full sm:w-64">
+              <Search className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-ink/45" aria-hidden />
+              <input
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={t('libraryHub.searchPlaceholder')}
+                className="w-full rounded-full border border-navy/15 bg-ivory py-2 pr-4 pl-10 text-sm text-ink focus:border-sea focus:outline-none"
+              />
+            </div>
           </div>
 
+          {/* Curated Structured On-Screen Educational Library */}
           <div>
-            <h2 className="text-2xl">{td('library.uploaded')}</h2>
-            {items && items.length === 0 && <p className="mt-3 rounded-2xl border border-dashed border-heading/25 bg-surface px-5 py-4 text-sm text-body/75">{td('library.uploadedHint')}</p>}
-            {order.map((kind) => {
-              const group = items?.filter((i) => (i.libraryKind ?? 'document') === kind) ?? []
-              if (!group.length) return null
-              return (
-                <div key={kind} className="mt-8">
-                  <h3 className="text-xl">{t(`content.libraryGroups.${kind}`)}</h3>
-                  <ul className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    {group.map((i) => <li key={i.id}><LibraryCard item={i} /></li>)}
-                  </ul>
-                </div>
-              )
-            })}
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-2xl font-semibold text-navy">{t('libraryHub.curatedTitle')}</h2>
+              <span className="rounded-full bg-amber-100 px-3 py-1 text-[0.68rem] font-extrabold text-amber-900 uppercase">
+                {t('libraryHub.demoBadge')}
+              </span>
+            </div>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {filteredCurated.map((res) => (
+                <article
+                  key={res.id}
+                  className="card-3d flex flex-col rounded-3xl border border-navy/10 bg-white p-6 shadow-soft"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-full bg-sea/12 px-2.5 py-0.5 text-[0.68rem] font-bold text-sea uppercase">
+                      {t(`libraryHub.categories.${res.categoryKey}`)}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-xs text-ink/55">
+                      <Clock className="size-3" aria-hidden /> {res.readTime}
+                    </span>
+                  </div>
+                  <h3 className="mt-4 font-display text-lg font-semibold text-navy">{res.title[lang]}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/70">{res.summary[lang]}</p>
+                  <div className="mt-auto pt-5 flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-ink/55">
+                      <GraduationCap className="size-3.5" aria-hidden /> {res.level}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setReading(res)}
+                      className="rounded-full bg-terracotta px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#b55f3c]"
+                    >
+                      {t('libraryHub.previewBtn')}
+                    </button>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
+
+          {/* Published teacher/student uploads */}
+          {items.length > 0 && (
+            <div>
+              <h2 className="text-2xl font-semibold text-navy">{t('libraryHub.communityUploadsTitle')}</h2>
+              <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {items.map((i) => (
+                  <li key={i.id}>
+                    <LibraryCard item={i} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </Container>
       </section>
 
-      <Modal open={!!sel} onClose={() => setSel(null)} title={sel ? td(`library.${sel.id}.title`) : ''} wide>
-        {sel && <ResourceView key={sel.id} r={sel} onOpen={(id) => setSel(resources.find((x) => x.id === id) ?? sel)} />}
-      </Modal>
-    </>
-  )
-}
-
-function ResourceView({ r, onOpen }: { r: Resource; onOpen: (id: string) => void }) {
-  const { t: td } = useDemoT()
-  const Icon = r.icon
-  const blocks = [
-    { tag: r.blocks[0], h: td(`library.${r.id}.h1`), b: td(`library.${r.id}.b1`) },
-    { tag: r.blocks[1], h: td(`library.${r.id}.h2`), b: td(`library.${r.id}.b2`) },
-  ]
-  return (
-    <div>
-      <div className="relative h-44 sm:h-52">
-        <StageArt scene={r.scene} art={r.scene === 'troy' ? 'horse' : r.scene === 'ship' ? 'ship' : 'scene'} seed={r.minutes} label={td(`library.${r.id}.title`)} className="absolute inset-0" />
-      </div>
-      <div className="p-6 sm:p-8">
-        <div className="flex flex-wrap items-center gap-2 pr-10">
-          <DemoBadge kind="preview" /><DemoBadge kind="sample" />
-          <span className="text-sm font-semibold text-sea">{td(`library.type.${r.type}`)} · {td(`library.cat.${r.cat}`)} · {td(`library.levels.${r.level}`)} · {td('common.minutes', { n: r.minutes })}</span>
-        </div>
-        <h3 className="mt-3 flex items-center gap-3 text-3xl"><Icon className="size-7 shrink-0 text-terracotta" aria-hidden />{td(`library.${r.id}.title`)}</h3>
-        <p className="mt-2 text-body/85">{td(`library.${r.id}.text`)}</p>
-
-        {blocks.map((blk, i) => (
-          <section key={i} className="mt-6">
-            <p className={cn('inline-flex rounded-full px-3 py-1 text-xs font-extrabold tracking-wide uppercase', tagStyle[blk.tag])}>{td(`library.tag.${blk.tag}`)}</p>
-            <h4 className="mt-2 text-xl">{blk.h}</h4>
-            <p className="mt-1">{blk.b}</p>
-            <p className="mt-1 text-xs text-body/60 italic">{td(`library.tagNote.${blk.tag}`)}</p>
-          </section>
-        ))}
-
-        {r.id === 'r11' && (
-          <div className="mt-5 overflow-x-auto rounded-2xl bg-surface ring-1 ring-heading/10">
-            <table className="w-full min-w-[22rem] border-collapse text-left text-[0.97rem]">
-              <thead>
-                <tr className="border-b border-heading/15">{languages.map((l) => <th key={l.code} scope="col" className="px-3 py-2 text-heading">{l.nativeName}</th>)}</tr>
-              </thead>
-              <tbody>
-                {miniGlossary.map((row) => (
-                  <tr key={row.en} className="border-b border-heading/8 last:border-0">{languages.map((l) => <td key={l.code} lang={l.code} className="px-3 py-2">{row[l.code]}</td>)}</tr>
+      <Modal
+        open={reading !== null}
+        onOpenChange={(open) => !open && setReading(null)}
+        title={reading?.title[lang] ?? ''}
+        description={reading?.summary[lang]}
+        wide
+      >
+        {reading && (
+          <div className="space-y-5 text-sm leading-relaxed">
+            <div className="rounded-2xl bg-sand-light/60 p-4 text-ink">
+              <p>{reading.content[lang]}</p>
+            </div>
+            <div className="rounded-2xl bg-sea/8 p-4">
+              <p className="text-xs font-extrabold tracking-wider text-sea uppercase">{t('libraryHub.historyVsMythLabel')}</p>
+              <p className="mt-1 text-ink">{reading.historyVsMyth[lang]}</p>
+            </div>
+            <div>
+              <p className="text-xs font-extrabold tracking-wider text-navy uppercase">{t('libraryHub.objectivesLabel')}</p>
+              <ul className="mt-2 list-disc space-y-1 pl-5 text-ink/80">
+                {reading.objectives[lang].map((obj) => (
+                  <li key={obj}>{obj}</li>
                 ))}
-              </tbody>
-            </table>
+              </ul>
+            </div>
           </div>
         )}
-
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          <section className="rounded-2xl bg-heading/5 p-4">
-            <h4 className="flex items-center gap-2 text-base"><Lightbulb className="size-5 text-terracotta" aria-hidden />{td('library.facts')}</h4>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
-              <li>{td(`library.${r.id}.f1`)}</li>
-              <li>{td(`library.${r.id}.f2`)}</li>
-            </ul>
-          </section>
-          <section className="rounded-2xl bg-heading/5 p-4">
-            <h4 className="flex items-center gap-2 text-base"><Target className="size-5 text-terracotta" aria-hidden />{td('library.objectives')}</h4>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
-              <li>{td(`library.${r.id}.o1`)}</li>
-              <li>{td(`library.${r.id}.o2`)}</li>
-            </ul>
-          </section>
-        </div>
-
-        <section className="mt-6">
-          <h4 className="text-base">{td('common.related')}</h4>
-          <ul className="mt-2 flex flex-wrap gap-2">
-            {r.related.map((id) => (
-              <li key={id}>
-                <button type="button" onClick={() => onOpen(id)} className="rounded-full bg-surface px-4 py-2 text-sm font-semibold text-heading ring-1 ring-heading/15 hover:bg-soft">
-                  {td(`library.${id}.title`)}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      </div>
-    </div>
+      </Modal>
+    </>
   )
 }

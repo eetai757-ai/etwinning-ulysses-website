@@ -31,7 +31,7 @@ export function SectionHeading({ eyebrow, title, description, align = 'center', 
         {title}
       </h2>
       {description && (
-        <p className={cn('mt-4 text-base leading-relaxed text-pretty sm:text-lg', light ? 'text-ivory/75' : 'text-body/70')}>
+        <p className={cn('mt-4 text-base leading-relaxed text-pretty sm:text-lg', light ? 'text-ivory/75' : 'text-ink/70')}>
           {description}
         </p>
       )}

@@ -17,7 +17,7 @@ export function Thumb({ item, className }: { item: ContentItem; className?: stri
   const url = useFileUrl(isImage ? item.fileId : undefined)
   const Icon = itemIcon(item)
   return (
-    <div className={cn('flex shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-soft text-terracotta', className)}>
+    <div className={cn('flex shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-sand-light text-terracotta', className)}>
       {url ? <img src={url} alt="" className="size-full object-cover" /> : <Icon className="size-6" aria-hidden />}
     </div>
   )
@@ -27,11 +27,11 @@ export function Thumb({ item, className }: { item: ContentItem; className?: stri
 export function MediaPreview({ item }: { item: ContentItem }) {
   const url = useFileUrl(item.fileId)
   if (!item.fileId || !url) return null
-  if (item.mimeType?.startsWith('image/')) return <img src={url} alt={item.title} className="max-h-80 w-full rounded-2xl object-contain bg-soft" />
+  if (item.mimeType?.startsWith('image/')) return <img src={url} alt={item.title} className="max-h-80 w-full rounded-2xl object-contain bg-sand-light" />
   if (item.mimeType?.startsWith('audio/')) return <audio controls src={url} className="w-full" />
   if (item.mimeType?.startsWith('video/')) return <video controls src={url} className="max-h-80 w-full rounded-2xl bg-black" />
   return (
-    <a href={url} download={item.fileName} className="inline-flex items-center gap-2 rounded-xl bg-soft px-3 py-2 text-sm font-semibold text-heading hover:bg-heading/10">
+    <a href={url} download={item.fileName} className="inline-flex items-center gap-2 rounded-xl bg-sand-light px-3 py-2 text-sm font-semibold text-navy hover:bg-sand">
       <FileIcon className="size-4" aria-hidden /> {item.fileName}
     </a>
   )

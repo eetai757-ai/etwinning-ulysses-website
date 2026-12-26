@@ -14,7 +14,7 @@ export function PhaseFilter({ value, onChange }: { value: number | null; onChang
           onClick={() => onChange(n)}
           className={cn(
             'rounded-full px-4 py-2 text-sm font-semibold transition-colors',
-            value === n ? 'bg-navy text-ivory' : 'bg-surface text-body/70 ring-1 ring-heading/10 hover:bg-soft',
+            value === n ? 'bg-navy text-ivory' : 'bg-white text-ink/70 ring-1 ring-navy/10 hover:bg-sand-light',
           )}
         >
           {n === null ? t('content.allPhases') : `${t('phases.phase')} ${n}`}

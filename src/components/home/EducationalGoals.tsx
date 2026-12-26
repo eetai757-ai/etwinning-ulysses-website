@@ -18,14 +18,14 @@ export function EducationalGoals() {
             return (
               <li key={g.key}>
                 <Reveal delay={i * 0.06} className="h-full">
-                  <div className="flex h-full gap-4 rounded-3xl border border-heading/8 bg-surface p-6 shadow-soft">
+                  <div className="flex h-full gap-4 rounded-3xl border border-navy/8 bg-white p-6 shadow-soft">
                     <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-2xl bg-navy text-sand">
                       <Icon className="size-5" aria-hidden />
                     </span>
                     <div>
                       <p className="text-xs font-bold text-terracotta">0{i + 1}</p>
-                      <h3 className="mt-0.5 font-sans text-base font-bold text-heading">{t(`goals.items.${g.key}.title`)}</h3>
-                      <p className="mt-1.5 text-sm leading-relaxed text-body/70">{t(`goals.items.${g.key}.desc`)}</p>
+                      <h3 className="mt-0.5 font-sans text-base font-bold text-navy">{t(`goals.items.${g.key}.title`)}</h3>
+                      <p className="mt-1.5 text-sm leading-relaxed text-ink/70">{t(`goals.items.${g.key}.desc`)}</p>
                     </div>
                   </div>
                 </Reveal>

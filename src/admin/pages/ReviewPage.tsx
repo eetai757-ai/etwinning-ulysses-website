@@ -18,7 +18,7 @@ function ReviewCard({ item }: { item: ContentItem }) {
     <Panel className="grid gap-6 lg:grid-cols-[1fr_1.1fr]">
       <div className="space-y-3">
         <MediaPreview item={item} />
-        {!item.fileId && <div className="rounded-2xl bg-soft px-4 py-6 text-center text-sm text-body/55">{t('admin.review.noFile')}</div>}
+        {!item.fileId && <div className="rounded-2xl bg-sand-light px-4 py-6 text-center text-sm text-ink/55">{t('admin.review.noFile')}</div>}
       </div>
       <div className="flex flex-col">
         <p className="text-xs font-bold tracking-[0.14em] text-terracotta uppercase">
@@ -27,11 +27,11 @@ function ReviewCard({ item }: { item: ContentItem }) {
           {item.phase && ` · ${t('phases.phase')} ${item.phase}`}
         </p>
         <h2 className="mt-1.5 text-2xl font-semibold">{item.title}</h2>
-        <p className="mt-1 text-xs text-body/50">
+        <p className="mt-1 text-xs text-ink/50">
           {item.authorName} · {formatDateTime(item.updatedAt, i18n.resolvedLanguage ?? 'en')}
           {item.language && ` · ${item.language.toUpperCase()}`}
         </p>
-        {item.body && <p className="mt-4 max-h-60 overflow-y-auto text-sm leading-relaxed whitespace-pre-line text-body/80">{item.body}</p>}
+        {item.body && <p className="mt-4 max-h-60 overflow-y-auto text-sm leading-relaxed whitespace-pre-line text-ink/80">{item.body}</p>}
 
         <div className="mt-auto pt-6">
           {rejecting ? (

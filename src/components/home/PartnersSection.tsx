@@ -28,17 +28,17 @@ function CountryCard({ country }: { country: PartnerCountry }) {
       </div>
       <ul className="mt-7 space-y-4">
         {country.schools.map((s) => (
-          <li key={s.id} className="rounded-2xl bg-page p-5 text-body">
+          <li key={s.id} className="rounded-2xl bg-ivory p-5 text-ink">
             <p className="text-xs font-bold tracking-[0.14em] text-terracotta uppercase">{t(s.roleKey)}</p>
             <dl className="mt-3 space-y-2.5 text-sm">
               <div className="flex gap-2.5">
                 <dt className="sr-only">{t('partners.school')}</dt>
                 <School className="mt-0.5 size-4 shrink-0 text-sea" aria-hidden />
-                <dd className="font-semibold text-heading">
+                <dd className="font-semibold text-navy">
                   {s.name ?? (
                     <>
                       {s.workingName && <span className="block">{s.workingName}</span>}
-                      <span className={cn('text-body/50 italic', s.workingName ? 'text-xs font-medium' : 'font-medium')}>
+                      <span className={cn('text-ink/50 italic', s.workingName ? 'text-xs font-medium' : 'font-medium')}>
                         {s.workingName ? t('partners.officialPending') : t('common.toBeAdded')}
                       </span>
                     </>
@@ -48,9 +48,9 @@ function CountryCard({ country }: { country: PartnerCountry }) {
               <div className="flex gap-2.5">
                 <dt className="sr-only">{t('partners.teacher')}</dt>
                 <UserRound className="mt-0.5 size-4 shrink-0 text-sea" aria-hidden />
-                <dd className="text-body/70">
-                  <span className="text-body/50">{t('partners.teacher')}: </span>
-                  {s.teacher ?? <span className="italic text-body/50">{t('common.toBeAdded')}</span>}
+                <dd className="text-ink/70">
+                  <span className="text-ink/50">{t('partners.teacher')}: </span>
+                  {s.teacher ?? <span className="italic text-ink/50">{t('common.toBeAdded')}</span>}
                 </dd>
               </div>
             </dl>

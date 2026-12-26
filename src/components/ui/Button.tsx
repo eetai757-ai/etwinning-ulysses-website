@@ -11,8 +11,8 @@ const base =
 const variants: Record<Variant, string> = {
   primary: 'bg-navy text-ivory shadow-soft hover:bg-navy-deep hover:shadow-lift',
   accent: 'bg-terracotta text-white shadow-soft hover:bg-[#b55f3c] hover:shadow-lift',
-  outline: 'border border-heading/20 text-heading hover:border-heading/40 hover:bg-heading/5',
-  ghost: 'text-heading hover:bg-heading/5',
+  outline: 'border border-navy/20 text-navy hover:border-navy/40 hover:bg-navy/5',
+  ghost: 'text-navy hover:bg-navy/5',
   light: 'border border-ivory/30 text-ivory hover:bg-ivory/10 hover:border-ivory/60',
 }
 

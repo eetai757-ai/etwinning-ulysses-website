@@ -16,7 +16,7 @@ export function PhaseCard({ phase }: { phase: Phase }) {
 
   return (
     <article
-      className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-heading/8 bg-surface p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
+      className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-navy/8 bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
       aria-labelledby={`${phase.id}-title`}
     >
       <span aria-hidden className={cn('absolute inset-x-0 top-0 h-1.5', a.bg)} />
@@ -26,7 +26,7 @@ export function PhaseCard({ phase }: { phase: Phase }) {
         <span className={cn('inline-flex size-12 items-center justify-center rounded-2xl', a.soft, a.text)}>
           <Icon className="size-6" aria-hidden />
         </span>
-        <span className="font-display text-4xl leading-none font-semibold text-heading/12">0{phase.number}</span>
+        <span className="font-display text-4xl leading-none font-semibold text-navy/12">0{phase.number}</span>
       </div>
 
       <p className={cn('mt-5 text-xs font-bold tracking-[0.16em] uppercase', a.text)}>
@@ -35,11 +35,11 @@ export function PhaseCard({ phase }: { phase: Phase }) {
       <h3 id={`${phase.id}-title`} className="mt-1.5 text-xl leading-snug font-semibold">
         {t(`phases.items.${phase.key}.title`)}
       </h3>
-      <p className="mt-3 flex-1 text-sm leading-relaxed text-body/70">{t(`phases.items.${phase.key}.desc`)}</p>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/70">{t(`phases.items.${phase.key}.desc`)}</p>
 
-      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-heading/8 pt-4">
-        <span className="inline-flex items-center gap-1.5 text-sm font-semibold whitespace-nowrap text-heading">
-          <CalendarDays className="size-4 text-body/45" aria-hidden />
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-navy/8 pt-4">
+        <span className="inline-flex items-center gap-1.5 text-sm font-semibold whitespace-nowrap text-navy">
+          <CalendarDays className="size-4 text-ink/45" aria-hidden />
           <time>{formatPhaseDate(phase.date, i18n.resolvedLanguage ?? 'en', year)}</time>
         </span>
         <Link

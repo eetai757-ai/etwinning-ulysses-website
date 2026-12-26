@@ -1,134 +1,122 @@
-import { motion } from 'motion/react'
-import { Info } from 'lucide-react'
-import { useEffect, useState, type KeyboardEvent } from 'react'
+import { Compass, GraduationCap, Handshake, Info, Languages, MapPin, School, Sparkles, UserRound } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
-import { useLocation } from 'react-router'
-import { ActivityLab } from '../components/demo/ActivityLab'
-import { GoalsGrid } from '../components/demo/GoalsGrid'
-import { PartnerContributions } from '../components/demo/PartnerContributions'
+import { Flag } from '../components/common/Flag'
 import { PageHero } from '../components/content/PageHero'
-import { PartnersSection } from '../components/home/PartnersSection'
-import { ButtonLink } from '../components/ui/Button'
-import { Card } from '../components/ui/Card'
-import { DemoBadge } from '../components/ui/DemoBadge'
+import { Reveal } from '../components/ui/Reveal'
 import { Container } from '../components/ui/Section'
-import { Temple3D } from '../components/visual/Illustrations'
-import { ParallaxStage } from '../components/visual/ParallaxStage'
-import { stats } from '../data/project'
-import { useDemoT } from '../hooks/useDemoT'
-import { cn } from '../lib/cn'
-
-const tabs = ['overview', 'goals', 'groups', 'team'] as const
-type Tab = (typeof tabs)[number]
-
-const fromHash = (hash: string): Tab => {
-  const h = decodeURIComponent(hash.replace(/^#/, ''))
-  return (tabs as readonly string[]).includes(h) ? (h as Tab) : 'overview'
-}
+import { useSettings } from '../hooks/useSettings'
 
 export default function AboutPage() {
   const { t } = useTranslation()
-  const { t: td } = useDemoT()
-  const { hash } = useLocation()
-  const [active, setActive] = useState<Tab>(() => fromHash(hash))
+  const { partners } = useSettings()
 
-  // links such as /about#groups open the matching tab
-  useEffect(() => setActive(fromHash(hash)), [hash])
-
-  const onKey = (e: KeyboardEvent) => {
-    const i = tabs.indexOf(active)
-    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return
-    e.preventDefault()
-    const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]
-    setActive(next)
-    document.getElementById(`tab-${next}`)?.focus()
-  }
+  const goals = [
+    { key: 'multilingual', icon: Languages },
+    { key: 'awareness', icon: Compass },
+    { key: 'steam', icon: Sparkles },
+    { key: 'collaboration', icon: Handshake },
+  ]
 
   return (
     <>
-      <PageHero icon={Info} title={t('nav.about')} intro={td('about.subtitle')} />
-      <section className="py-12 sm:py-16">
-        <Container>
-          <div role="tablist" aria-label={td('about.tabsLabel')} onKeyDown={onKey} className="mb-10 flex flex-wrap justify-center gap-2">
-            {tabs.map((k) => (
-              <button
-                key={k}
-                type="button"
-                role="tab"
-                id={`tab-${k}`}
-                aria-selected={active === k}
-                aria-controls="about-panel"
-                tabIndex={active === k ? 0 : -1}
-                onClick={() => setActive(k)}
-                className={cn('relative rounded-full px-5 py-2.5 font-semibold transition-colors', active === k ? 'text-ivory' : 'bg-surface text-heading ring-1 ring-heading/15 hover:bg-soft')}
-              >
-                {active === k && <motion.span layoutId="about-tab" aria-hidden className="absolute inset-0 rounded-full bg-navy" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}
-                <span className="relative">{td(`about.tab.${k}`)}</span>
-              </button>
+      <PageHero icon={Info} title={t('nav.about')} intro={t('pages.about.intro')} />
+
+      <Container className="space-y-16 py-12 sm:py-16">
+        {/* Official eTwinning & Erasmus+ Program Emblem Slots */}
+        <Reveal>
+          <section className="rounded-[2rem] border border-navy/10 bg-white p-6 shadow-lift sm:p-10">
+            <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
+              <div className="max-w-xl">
+                <p className="text-xs font-extrabold tracking-[0.18em] text-terracotta uppercase">
+                  {t('aboutPage.affiliationEyebrow')}
+                </p>
+                <h2 className="mt-2 text-2xl font-semibold text-navy sm:text-3xl">
+                  {t('aboutPage.affiliationTitle')}
+                </h2>
+                <p className="mt-3 text-sm leading-relaxed text-ink/70 sm:text-base">
+                  {t('aboutPage.affiliationDesc')}
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-4">
+                <div className="flex h-24 w-48 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#0055a4]/35 bg-[#f0f6fc] px-4 text-center">
+                  <span className="font-display text-xl font-bold text-[#0055a4]">eTwinning</span>
+                  <span className="text-[0.65rem] font-semibold text-[#0055a4]/70">{t('aboutPage.logoPlaceholder')}</span>
+                </div>
+                <div className="flex h-24 w-48 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#003399]/35 bg-[#eef2fb] px-4 text-center">
+                  <span className="font-display text-xl font-bold text-[#003399]">Erasmus+</span>
+                  <span className="text-[0.65rem] font-semibold text-[#003399]/70">{t('aboutPage.logoPlaceholder')}</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </Reveal>
+
+        {/* Five Confirmed Partner Schools */}
+        <section>
+          <h2 className="text-center text-3xl font-semibold text-navy">{t('partners.title')}</h2>
+          <p className="mx-auto mt-2 max-w-2xl text-center text-sm text-ink/65">{t('partners.description')}</p>
+
+          <div className="mt-10 grid gap-8 lg:grid-cols-2">
+            {partners.map((country) => (
+              <div key={country.id} className="rounded-[2rem] border border-navy/10 bg-white p-6 shadow-soft sm:p-8">
+                <div className="flex items-center gap-3 border-b border-navy/8 pb-4">
+                  <Flag code={country.flag} className="h-7 w-10 rounded-md" />
+                  <div>
+                    <h3 className="text-2xl font-semibold text-navy">{t(`partners.${country.id}`)}</h3>
+                    <p className="flex items-center gap-1 text-xs font-medium text-ink/60">
+                      <MapPin className="size-3.5" aria-hidden /> {country.location}
+                    </p>
+                  </div>
+                </div>
+
+                <ul className="mt-5 space-y-4">
+                  {country.schools.map((school) => (
+                    <li key={school.id} className="flex gap-4 rounded-2xl bg-sand-light/45 p-4">
+                      <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl border border-dashed border-navy/25 bg-white text-sea">
+                        <School className="size-5" aria-hidden />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-[0.68rem] font-extrabold tracking-wider text-terracotta uppercase">
+                          {t(school.roleKey)}
+                        </p>
+                        <h4 className="mt-0.5 font-display text-lg font-semibold text-navy">
+                          {school.name ?? t('common.toBeAdded')}
+                        </h4>
+                        <p className="mt-1 flex items-center gap-1.5 text-xs text-ink/65">
+                          <UserRound className="size-3.5" aria-hidden />
+                          {t('partners.teacher')}: {school.teacher ?? t('common.toBeAdded')}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
-        </Container>
-        <motion.div key={active} id="about-panel" role="tabpanel" aria-labelledby={`tab-${active}`} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }}>
-          {active === 'overview' && <Overview />}
-          {active === 'goals' && <Container><GoalsGrid /></Container>}
-          {active === 'groups' && <Container><ActivityLab /></Container>}
-          {active === 'team' && (
-            <>
-              <PartnersSection />
-              <div className="pt-16"><PartnerContributions /></div>
-            </>
-          )}
-        </motion.div>
-      </section>
-    </>
-  )
-}
+        </section>
 
-function Overview() {
-  const { t } = useTranslation()
-  const { t: td } = useDemoT()
-  return (
-    <Container>
-      <div className="grid gap-6 lg:grid-cols-3">
-        <Card className="lg:col-span-2">
-          <h2 className="text-2xl">{td('about.ov.title')}</h2>
-          <p className="mt-3">{td('about.ov.p1')}</p>
-          <p className="mt-3">{td('about.ov.p2')}</p>
-          <p className="mt-3">{td('about.ov.p3')}</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <ButtonLink to="/journey" variant="accent">{td('about.ov.ctaJourney')}</ButtonLink>
-            <ButtonLink to="/phases" variant="outline">{td('about.ov.ctaPhases')}</ButtonLink>
+        {/* Educational Goals Grid */}
+        <section>
+          <h2 className="text-center text-3xl font-semibold text-navy">{t('goals.title')}</h2>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {goals.map(({ key, icon: Icon }) => (
+              <article key={key} className="card-3d rounded-3xl border border-navy/10 bg-white p-6 shadow-soft">
+                <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-sea/12 text-sea">
+                  <Icon className="size-6" aria-hidden />
+                </span>
+                <h3 className="mt-4 text-lg font-semibold text-navy">{t(`goals.items.${key}.title`)}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/70">{t(`goals.items.${key}.desc`)}</p>
+              </article>
+            ))}
           </div>
-        </Card>
-        <Card className="overflow-hidden bg-navy p-0 text-ivory">
-          <ParallaxStage className="bg-ivory/8 px-6 pt-6">
-            <Temple3D label={td('about.ov.title')} className="mx-auto h-36 w-auto" />
-          </ParallaxStage>
-          <div className="p-6">
-            <h2 className="text-xl text-ivory">{t('stats.title')}</h2>
-            <ul className="mt-3 space-y-3">
-              {stats.map((s) => {
-                const Icon = s.icon
-                return (
-                  <li key={s.key} className="flex items-center gap-4">
-                    <span className="flex size-10 items-center justify-center rounded-xl bg-turquoise/20 text-turquoise"><Icon className="size-5" aria-hidden /></span>
-                    <span><span className="block font-display text-2xl font-semibold text-sand">{s.value}</span><span className="text-sm text-ivory/80">{t(`stats.${s.key}`)}</span></span>
-                  </li>
-                )
-              })}
-            </ul>
-          </div>
-        </Card>
-      </div>
-      <Card className="mt-6 border-dashed border-terracotta/50 bg-terracotta/5">
-        <div className="flex flex-wrap items-center gap-2"><DemoBadge kind="prototype" /><h2 className="text-xl">{td('about.need.title')}</h2></div>
-        <p className="mt-2 text-body/85">{td('about.need.intro')}</p>
-        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-          {(['n1', 'n2', 'n3', 'n4', 'n5', 'n6'] as const).map((k) => (
-            <li key={k} className="flex gap-2"><span className="mt-2 size-2 shrink-0 rounded-full bg-terracotta" aria-hidden />{td(`about.need.${k}`)}</li>
-          ))}
-        </ul>
-      </Card>
-    </Container>
+        </section>
+
+        {/* Student Group C confirmation notice (per authenticity guideline) */}
+        <div className="flex items-start gap-3 rounded-2xl border border-amber-300/60 bg-amber-50 p-5 text-sm text-amber-950">
+          <GraduationCap className="mt-0.5 size-5 shrink-0 text-amber-700" aria-hidden />
+          <p>{t('aboutPage.groupCNote')}</p>
+        </div>
+      </Container>
+    </>
   )
 }

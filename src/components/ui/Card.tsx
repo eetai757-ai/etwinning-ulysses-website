@@ -10,7 +10,7 @@ export function Card({ className, interactive, as: Tag = 'div', ...props }: Card
   return (
     <Tag
       className={cn(
-        'rounded-3xl border border-heading/8 bg-surface shadow-soft',
+        'rounded-3xl border border-navy/8 bg-white shadow-soft',
         interactive && 'transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lift',
         className,
       )}

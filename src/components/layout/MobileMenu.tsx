@@ -7,7 +7,6 @@ import { navItems } from '../../data/project'
 import { cn } from '../../lib/cn'
 import { ButtonLink } from '../ui/Button'
 import { LanguageSwitcher } from './LanguageSwitcher'
-import { ThemeButton } from './PullCordBulb'
 
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t } = useTranslation()
@@ -92,7 +91,6 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
               <Sailboat className="size-5" aria-hidden />
               {t('nav.explore')}
             </ButtonLink>
-            <ThemeButton tone="light" className="mt-3 w-full" />
             <Link to="/admin" onClick={onClose} className="mt-3 inline-flex items-center justify-center gap-2 rounded-full border border-ivory/25 py-3 text-sm font-semibold text-ivory hover:bg-ivory/10">
               <LogIn className="size-4" aria-hidden /> {t('nav.login')}
             </Link>

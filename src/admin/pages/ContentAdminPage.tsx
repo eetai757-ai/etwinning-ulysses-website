@@ -52,7 +52,7 @@ export default function ContentAdminPage({ type }: { type: ContentType }) {
               onClick={() => setFilter(f)}
               className={cn(
                 'rounded-full px-3.5 py-1.5 text-sm font-semibold transition-colors',
-                filter === f ? 'bg-navy text-ivory' : 'bg-surface text-body/70 ring-1 ring-heading/10 hover:bg-soft',
+                filter === f ? 'bg-navy text-ivory' : 'bg-white text-ink/70 ring-1 ring-navy/10 hover:bg-sand-light',
               )}
             >
               {f === 'all' ? t('admin.content.all') : t(`admin.status.${f}`)} <span className="opacity-60">{count}</span>
@@ -66,15 +66,15 @@ export default function ContentAdminPage({ type }: { type: ContentType }) {
       ) : (
         <ul className="space-y-3">
           {visible.map((item) => (
-            <li key={item.id} className="flex flex-col gap-4 rounded-3xl border border-heading/8 bg-surface p-4 shadow-soft sm:flex-row sm:items-center">
+            <li key={item.id} className="flex flex-col gap-4 rounded-3xl border border-navy/8 bg-white p-4 shadow-soft sm:flex-row sm:items-center">
               <Thumb item={item} className="size-20" />
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
-                  <h2 className="font-sans text-base font-bold text-heading">{item.title}</h2>
+                  <h2 className="font-sans text-base font-bold text-navy">{item.title}</h2>
                   <StatusBadge status={item.status} />
                 </div>
-                <p className="mt-1 line-clamp-2 text-sm text-body/65">{item.body || item.fileName}</p>
-                <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-body/50">
+                <p className="mt-1 line-clamp-2 text-sm text-ink/65">{item.body || item.fileName}</p>
+                <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-ink/50">
                   {isTeacher && <span>{item.authorName}</span>}
                   {item.phase && <span>{t('phases.phase')} {item.phase}</span>}
                   {item.libraryKind && <span>{t(`admin.libraryKinds.${item.libraryKind}`)}</span>}
@@ -82,7 +82,7 @@ export default function ContentAdminPage({ type }: { type: ContentType }) {
                   <span>{formatDateTime(item.updatedAt, i18n.resolvedLanguage ?? 'en')}</span>
                 </p>
                 {item.status === 'rejected' && item.feedback && (
-                  <p className="mt-2 rounded-xl bg-danger-soft px-3 py-2 text-xs text-danger">
+                  <p className="mt-2 rounded-xl bg-[#fbeceb] px-3 py-2 text-xs text-[#8f2c22]">
                     <strong>{t('admin.review.feedback')}:</strong> {item.feedback}
                   </p>
                 )}
@@ -108,7 +108,7 @@ export default function ContentAdminPage({ type }: { type: ContentType }) {
                   </Button>
                 )}
                 {can.remove(user, item) && (
-                  <Button size="sm" variant="ghost" className="text-danger hover:bg-danger-soft" onClick={() => remove(item)} aria-label={`${t('admin.common.delete')}: ${item.title}`}>
+                  <Button size="sm" variant="ghost" className="text-[#a3362b] hover:bg-[#fbeceb]" onClick={() => remove(item)} aria-label={`${t('admin.common.delete')}: ${item.title}`}>
                     <Trash2 className="size-4" aria-hidden />
                     <span className="sm:sr-only">{t('admin.common.delete')}</span>
                   </Button>
