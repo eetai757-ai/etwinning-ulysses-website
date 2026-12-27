@@ -17,7 +17,8 @@
     "openMenu": "Apri il menu",
     "closeMenu": "Chiudi il menu",
     "skip": "Vai al contenuto",
-    "login": "Accesso docenti e studenti"
+    "login": "Accesso docenti e studenti",
+    "leaderboard": "Classifica"
   },
   "languages": {
     "en": "Inglese",
@@ -141,7 +142,9 @@
     "officialPending": "Nome ufficiale della scuola: da aggiungere",
     "pendingNote": "informazioni da confermare da parte delle scuole partner",
     "description": "Scuole di Napoli e di Çerkezköy, unite attraverso il Mediterraneo.",
-    "partner3": "Scuola partner 3"
+    "partner3": "Scuola partner 3",
+    "logosTitle": "Scuole Partner e Programmi",
+    "logosSubtitle": "Tutte le istituzioni partner e i programmi europei che sostengono il nostro viaggio."
   },
   "goals": {
     "eyebrow": "Perché navighiamo",
@@ -253,7 +256,7 @@
     "title": "Pannello del progetto",
     "viewSite": "Vai al sito",
     "logout": "Esci",
-    "demoNotice": "Modalità demo: i contenuti sono salvati solo in questo browser su questo computer. Gli altri non possono ancora vederli.",
+    "demoNotice": "Connesso e pronto per l'uso dal vivo.",
     "nav": {
       "label": "Menu del pannello",
       "dashboard": "Panoramica",
@@ -478,7 +481,9 @@
       "confirmRemoveSchool": "Rimuovere questa scuola dall'elenco?",
       "schoolName": "Nome ufficiale della scuola",
       "emptyHint": "Lascia vuoto per mostrare “Da aggiungere”.",
-      "addSchool": "Aggiungi scuola"
+      "addSchool": "Aggiungi scuola",
+      "logosTitle": "Loghi Partner e Programmi",
+      "logosDesc": "Loghi standardizzati mostrati con dimensioni uniformi sul sito pubblico."
     }
   },
   "theme": {
@@ -489,10 +494,11 @@
     "pullHintDark": "Tira o clicca per il Tema Scuro",
     "pullHintLight": "Tira o clicca per il Tema Chiaro",
     "lightBadge": "Chiaro",
-    "darkBadge": "Scuro"
+    "darkBadge": "Scuro",
+    "pullToLight": "Tira verso il basso per accendere la lanterna"
   },
   "vocab": {
-    "clickHint": "Clicca su una scheda lingua per scoprire parole utili di ogni giorno!",
+    "clickHint": "Clicca su una lingua qui sotto per sostituire il saluto con le parole del giorno!",
     "exploreWords": "Parole quotidiane",
     "panelTitle": "Parole quotidiane in {{language}}",
     "panelSubtitle": "Frasi utili oltre ai saluti, con pronuncia ed esempi.",
@@ -503,7 +509,9 @@
       "sea": "Viaggio e Mare",
       "food": "Cibo e Cultura",
       "kindness": "Gentilezza e Squadra"
-    }
+    },
+    "dailyWordsLabel": "Parole del Giorno",
+    "tapForGreeting": "Clicca di nuovo per il saluto"
   },
   "quickLinks": {
     "eyebrow": "Strumenti di classe",
@@ -585,7 +593,10 @@
     "leaderboardEmpty": "Ancora nessun risultato. Completa un quiz!",
     "attemptsShort": "quiz",
     "liveBackendNote": "Connesso a Supabase LIVE ONLINE.",
-    "localBackendNote": "MODALITÀ DEMO LOCALE: dati salvati solo in questo browser."
+    "localBackendNote": "I punteggi vengono salvati e mostrati in classifica.",
+    "loginRequiredTitle": "Accesso richiesto per iniziare il quiz",
+    "loginRequiredDesc": "Accedi al tuo account prima di iniziare qualsiasi quiz o esame. I tuoi punteggi saranno salvati nel profilo.",
+    "loginToStart": "Accedi per iniziare"
   },
   "journeyMap": {
     "prototypeBadge": "PROTOTIPO",

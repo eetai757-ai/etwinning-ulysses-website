@@ -1,9 +1,9 @@
-import { BookOpen, Sparkles, Volume2, X } from 'lucide-react'
+import { RotateCcw, Sparkles, Volume2 } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { languages } from '../../data/project'
-import { everydayVocabulary, type VocabCategory } from '../../data/vocabulary'
+import { everydayVocabulary } from '../../data/vocabulary'
 import { cn } from '../../lib/cn'
 import type { LanguageCode } from '../../types'
 import { Flag } from '../common/Flag'
@@ -13,26 +13,40 @@ import { Section } from '../ui/Section'
 import { SectionHeading } from '../ui/SectionHeading'
 
 const cardTints = ['bg-[#eef4f8]', 'bg-[#eef7f4]', 'bg-[#fbefe9]', 'bg-[#fbf3e4]']
-const categories: VocabCategory[] = ['basics', 'school', 'sea', 'food', 'kindness']
 
+/**
+ * Interactive In-Place Daily Words (all 4 languages):
+ * Clicking directly on a language card smoothly swaps the greeting text
+ * IN PLACE to show the daily words for that language — no extra panel
+ * opens underneath.
+ */
 export function WelcomeSection() {
   const { t, i18n } = useTranslation()
   const activeSiteLang = (['en', 'it', 'tr', 'es'].includes(i18n.resolvedLanguage ?? '') ? i18n.resolvedLanguage : 'en') as LanguageCode
-  const [selectedLang, setSelectedLang] = useState<LanguageCode>('it')
-  const [drawerOpen, setDrawerOpen] = useState(true)
-  const [activeCategory, setActiveCategory] = useState<VocabCategory | 'all'>('all')
+
+  // Track which language cards are showing daily words and which word index each is on
+  const [cardState, setCardState] = useState<Record<LanguageCode, { open: boolean; index: number }>>({
+    en: { open: false, index: 0 },
+    it: { open: false, index: 0 },
+    tr: { open: false, index: 0 },
+    es: { open: false, index: 0 },
+  })
 
   const handleCardClick = (code: LanguageCode) => {
-    if (selectedLang === code && drawerOpen) {
-      setActiveCategory('all')
-    } else {
-      setSelectedLang(code)
-      setDrawerOpen(true)
-    }
+    setCardState((prev) => {
+      const current = prev[code]
+      const poolLen = everydayVocabulary[code].length
+      if (!current.open) {
+        return { ...prev, [code]: { open: true, index: 0 } }
+      }
+      // Advance to next daily word, wrapping back to the greeting after the last word
+      const nextIdx = current.index + 1
+      if (nextIdx >= poolLen) {
+        return { ...prev, [code]: { open: false, index: 0 } }
+      }
+      return { ...prev, [code]: { open: true, index: nextIdx } }
+    })
   }
-
-  const words = everydayVocabulary[selectedLang].filter((w) => activeCategory === 'all' || w.category === activeCategory)
-  const selectedLangObj = languages.find((l) => l.code === selectedLang) ?? languages[0]
 
   return (
     <Section id="welcome" labelledBy="welcome-title" className="pt-4 sm:pt-8">
@@ -51,46 +65,98 @@ export function WelcomeSection() {
           </p>
         </Reveal>
 
-        <ul className="perspective-1000 grid grid-cols-2 gap-4">
+        <ul className="perspective-1000 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {languages.map((lang, i) => {
-            const isSelected = drawerOpen && selectedLang === lang.code
+            const state = cardState[lang.code]
+            const words = everydayVocabulary[lang.code]
+            const entry = words[state.index] ?? words[0]
+
             return (
               <li key={lang.code}>
                 <Reveal delay={i * 0.06}>
                   <button
                     type="button"
                     onClick={() => handleCardClick(lang.code)}
-                    aria-expanded={isSelected}
+                    aria-pressed={state.open}
                     className="w-full text-left"
                   >
                     <Card
                       interactive
                       className={cn(
-                        `${cardTints[i]} card-3d group relative overflow-hidden border-2 p-5 transition-all sm:p-6`,
-                        isSelected ? 'border-terracotta ring-4 ring-terracotta/15' : 'border-transparent',
+                        `${cardTints[i]} card-3d group relative flex min-h-[11.5rem] flex-col justify-between overflow-hidden border-2 p-5 transition-all sm:p-6`,
+                        state.open ? 'border-terracotta ring-4 ring-terracotta/15' : 'border-transparent hover:border-navy/15',
                       )}
                     >
                       <span
                         aria-hidden
-                        className="absolute -right-3 -bottom-6 font-display text-[5.5rem] leading-none font-semibold text-navy/[0.06] transition-transform duration-500 group-hover:-translate-y-1"
+                        className="pointer-events-none absolute -right-3 -bottom-6 font-display text-[5.5rem] leading-none font-semibold text-navy/[0.06] transition-transform duration-500 group-hover:-translate-y-1"
                       >
                         {lang.label}
                       </span>
-                      <div className="flex items-center justify-between gap-2">
+
+                      <div className="relative z-10 flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
                           <Flag code={lang.flag} className="h-5 w-7" />
                           <span className="text-xs font-bold tracking-widest text-ink/60">{lang.label}</span>
                         </div>
-                        <BookOpen className={cn('size-4 transition-colors', isSelected ? 'text-terracotta' : 'text-ink/35')} aria-hidden />
+                        {state.open ? (
+                          <span className="inline-flex items-center gap-1 rounded-full bg-terracotta/12 px-2 py-0.5 text-[0.65rem] font-extrabold text-terracotta">
+                            {state.index + 1}/{words.length}
+                          </span>
+                        ) : (
+                          <RotateCcw className="size-3.5 text-ink/35 transition-transform duration-300 group-hover:rotate-45 group-hover:text-terracotta" aria-hidden />
+                        )}
                       </div>
-                      <p lang={lang.code} className="mt-4 font-display text-3xl font-semibold text-navy sm:text-4xl">
-                        {lang.greeting}
-                      </p>
-                      <p lang={lang.code} className="mt-1 text-sm font-medium text-ink/65">
-                        {lang.nativeName}
-                      </p>
-                      <p className="mt-3 text-[0.7rem] font-bold tracking-wide text-sea uppercase">
-                        {t('vocab.exploreWords')} →
+
+                      <div className="relative z-10 mt-3 min-h-[4.6rem]">
+                        <AnimatePresence mode="wait">
+                          {!state.open ? (
+                            <motion.div
+                              key="greeting"
+                              initial={{ opacity: 0, y: 8 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              exit={{ opacity: 0, y: -8 }}
+                              transition={{ duration: 0.22 }}
+                            >
+                              <p lang={lang.code} className="font-display text-3xl font-semibold text-navy sm:text-4xl">
+                                {lang.greeting}
+                              </p>
+                              <p lang={lang.code} className="mt-1 text-sm font-medium text-ink/65">
+                                {lang.nativeName}
+                              </p>
+                            </motion.div>
+                          ) : (
+                            <motion.div
+                              key={`word-${state.index}`}
+                              initial={{ opacity: 0, y: 8 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              exit={{ opacity: 0, y: -8 }}
+                              transition={{ duration: 0.22 }}
+                            >
+                              <p className="text-[0.65rem] font-extrabold tracking-wider text-sea uppercase">
+                                {t('vocab.dailyWordsLabel')} · {t(`vocab.categories.${entry.category}`)}
+                              </p>
+                              <p lang={lang.code} className="mt-0.5 font-display text-xl leading-snug font-semibold text-navy sm:text-2xl">
+                                {entry.word}
+                              </p>
+                              <p className="mt-1 inline-flex items-center gap-1 text-[0.72rem] font-medium text-ink/60 italic">
+                                <Volume2 className="size-3 shrink-0 text-terracotta" aria-hidden />
+                                {entry.pronunciation}
+                              </p>
+                              <p className="mt-1.5 text-xs font-semibold text-ink/85">
+                                {entry.meanings[activeSiteLang]}
+                              </p>
+                            </motion.div>
+                          )}
+                        </AnimatePresence>
+                      </div>
+
+                      <p className="relative z-10 mt-3 text-[0.7rem] font-bold tracking-wide text-sea uppercase">
+                        {state.open
+                          ? state.index + 1 >= words.length
+                            ? `${t('vocab.tapForGreeting')} →`
+                            : `${t('vocab.exploreWords')} (${state.index + 2}/${words.length}) →`
+                          : `${t('vocab.exploreWords')} →`}
                       </p>
                     </Card>
                   </button>
@@ -100,96 +166,6 @@ export function WelcomeSection() {
           })}
         </ul>
       </div>
-
-      {/* Expandable Interactive Everyday Vocabulary Panel */}
-      <AnimatePresence mode="wait">
-        {drawerOpen && (
-          <motion.div
-            key={selectedLang}
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-10 rounded-[2rem] border border-navy/10 bg-white p-6 shadow-lift sm:p-8"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-navy/8 pb-5">
-              <div className="flex items-center gap-3">
-                <Flag code={selectedLangObj.flag} className="h-7 w-10 rounded-md" />
-                <div>
-                  <h3 className="text-xl font-semibold sm:text-2xl">
-                    {t('vocab.panelTitle', { language: selectedLangObj.nativeName })}
-                  </h3>
-                  <p className="text-sm text-ink/65">{t('vocab.panelSubtitle')}</p>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => setDrawerOpen(false)}
-                aria-label={t('admin.common.close')}
-                className="inline-flex size-9 items-center justify-center rounded-full border border-navy/15 text-navy hover:bg-navy/5"
-              >
-                <X className="size-4" aria-hidden />
-              </button>
-            </div>
-
-            {/* Category filter chips */}
-            <div className="mt-5 flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={() => setActiveCategory('all')}
-                className={cn(
-                  'rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors',
-                  activeCategory === 'all' ? 'bg-navy text-ivory' : 'bg-sand-light text-navy hover:bg-sand',
-                )}
-              >
-                {t('vocab.allCategories')}
-              </button>
-              {categories.map((cat) => (
-                <button
-                  key={cat}
-                  type="button"
-                  onClick={() => setActiveCategory(cat)}
-                  className={cn(
-                    'rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors',
-                    activeCategory === cat ? 'bg-terracotta text-white' : 'bg-sand-light text-navy hover:bg-sand',
-                  )}
-                >
-                  {t(`vocab.categories.${cat}`)}
-                </button>
-              ))}
-            </div>
-
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {words.map((entry, idx) => (
-                <motion.article
-                  key={`${selectedLang}-${entry.word}`}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: idx * 0.05 }}
-                  className="flex flex-col rounded-2xl border border-navy/10 bg-sand-light/45 p-5"
-                >
-                  <span className="self-start rounded-full bg-white px-2.5 py-0.5 text-[0.68rem] font-bold tracking-wider text-sea uppercase shadow-xs">
-                    {t(`vocab.categories.${entry.category}`)}
-                  </span>
-                  <h4 lang={selectedLang} className="mt-3 font-display text-xl font-semibold text-navy">
-                    {entry.word}
-                  </h4>
-                  <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-ink/60 italic">
-                    <Volume2 className="size-3.5 text-terracotta" aria-hidden />
-                    {entry.pronunciation}
-                  </p>
-                  <p className="mt-3 text-sm font-semibold text-ink">
-                    {entry.meanings[activeSiteLang]}
-                  </p>
-                  <p lang={selectedLang} className="mt-auto pt-3 text-xs leading-relaxed text-ink/65">
-                    “{entry.example}”
-                  </p>
-                </motion.article>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
     </Section>
   )
 }

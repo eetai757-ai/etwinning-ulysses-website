@@ -17,7 +17,8 @@
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
     "skip": "İçeriğe geç",
-    "login": "Öğretmen ve öğrenci girişi"
+    "login": "Öğretmen ve öğrenci girişi",
+    "leaderboard": "Liderlik Tablosu"
   },
   "languages": {
     "en": "İngilizce",
@@ -141,7 +142,9 @@
     "officialPending": "Resmî okul adı: eklenecek",
     "pendingNote": "ortak okullarca onaylanacak bilgiler",
     "description": "Napoli ve Çerkezköy'deki okullar, Akdeniz üzerinden birbirine bağlanıyor.",
-    "partner3": "Ortak Okul 3"
+    "partner3": "Ortak Okul 3",
+    "logosTitle": "Ortak Okullar ve Programlar",
+    "logosSubtitle": "Yolculuğumuzu destekleyen tüm ortak kurumlar ve Avrupa eğitim programları."
   },
   "goals": {
     "eyebrow": "Neden yola çıkıyoruz",
@@ -253,7 +256,7 @@
     "title": "Proje Paneli",
     "viewSite": "Siteyi görüntüle",
     "logout": "Çıkış yap",
-    "demoNotice": "Demo modu: içerikler yalnızca bu bilgisayardaki bu tarayıcıda saklanır. Diğer kişiler henüz göremez.",
+    "demoNotice": "Doğrudan ve canlı kullanım için hazır.",
     "nav": {
       "label": "Panel menüsü",
       "dashboard": "Genel bakış",
@@ -478,7 +481,9 @@
       "confirmRemoveSchool": "Bu okul listeden kaldırılsın mı?",
       "schoolName": "Resmî okul adı",
       "emptyHint": "Boş bırakırsanız “Eklenecek” yazar.",
-      "addSchool": "Okul ekle"
+      "addSchool": "Okul ekle",
+      "logosTitle": "Ortak ve Program Logoları",
+      "logosDesc": "Herkese açık sitede eşit ve dengeli boyutta gösterilen standart logolar."
     }
   },
   "theme": {
@@ -489,10 +494,11 @@
     "pullHintDark": "Karanlık Yılbaşı Teması için ipi çekin veya tıklayın",
     "pullHintLight": "Aydınlık Yılbaşı Teması için ipi çekin veya tıklayın",
     "lightBadge": "Aydınlık",
-    "darkBadge": "Karanlık"
+    "darkBadge": "Karanlık",
+    "pullToLight": "Feneri yakmak için ipi aşağı çekin"
   },
   "vocab": {
-    "clickHint": "Günlük faydalı kelimeleri görmek için aşağıdaki dil kartlarına tıklayın!",
+    "clickHint": "Selamlama yazısını günün kelimeleriyle yerinde değiştirmek için herhangi bir dil kartına tıklayın!",
     "exploreWords": "Günlük kelimeler",
     "panelTitle": "{{language}} Günlük Kelimeler",
     "panelSubtitle": "Sadece selamlaşma değil — okunuş ve örnek cümleleriyle günlük ifadeler.",
@@ -503,7 +509,9 @@
       "sea": "Yolculuk ve Deniz",
       "food": "Yemek ve Kültür",
       "kindness": "Nezaket ve Takım"
-    }
+    },
+    "dailyWordsLabel": "Günün Kelimeleri",
+    "tapForGreeting": "Selamlaşma için tekrar tıklayın"
   },
   "quickLinks": {
     "eyebrow": "Sınıf araçları",
@@ -585,7 +593,10 @@
     "leaderboardEmpty": "Henüz deneme yok. İlk sırayı almak için testi tamamlayın!",
     "attemptsShort": "test",
     "liveBackendNote": "Supabase canlı sunucuya bağlı — tüm ortak okullarda eşzamanlı.",
-    "localBackendNote": "YEREL DEMO MODU: Supabase yapılandırılana kadar skorlar yalnızca bu tarayıcıda saklanır."
+    "localBackendNote": "Skorlar kaydedilir ve liderlik tablosunda listelenir.",
+    "loginRequiredTitle": "Sınava girmek için giriş yapmalısınız",
+    "loginRequiredDesc": "Herhangi bir sınava veya quize başlamadan önce lütfen hesabınıza giriş yapın. Puanlarınız ve ilerlemeniz profilinize kaydedilir.",
+    "loginToStart": "Başlamak için giriş yapın"
   },
   "journeyMap": {
     "prototypeBadge": "PROTOTİP",

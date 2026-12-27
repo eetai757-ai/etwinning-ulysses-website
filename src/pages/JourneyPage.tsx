@@ -3,6 +3,7 @@ import { motion } from 'motion/react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { PageHero } from '../components/content/PageHero'
+import { JourneyMapArt } from '../components/illustrations/JourneyMapArt'
 import { Button } from '../components/ui/Button'
 import { Container } from '../components/ui/Section'
 import { cn } from '../lib/cn'
@@ -222,7 +223,6 @@ export default function JourneyPage() {
   const [completed, setCompleted] = useState<string[]>([stops[0].id])
 
   const active = stops[activeIndex]
-  const mapBg = `${import.meta.env.BASE_URL}assets/journey-map-bg.jpg`
 
   const selectStop = (index: number) => {
     setActiveIndex(index)
@@ -252,13 +252,9 @@ export default function JourneyPage() {
               </p>
             </div>
 
-            {/* Interactive Map Canvas */}
+            {/* Interactive Code-Generated SVG Map Canvas */}
             <div className="relative mt-2 aspect-[16/10] w-full overflow-hidden">
-              <img
-                src={mapBg}
-                alt={t('hero.illustrationAlt')}
-                className="h-full w-full object-cover object-center"
-              />
+              <JourneyMapArt className="h-full w-full" />
               {/* Subtle overlay tint to keep markers popping sharply */}
               <div aria-hidden className="pointer-events-none absolute inset-0 bg-[#07264a]/10" />
 

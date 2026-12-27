@@ -5,6 +5,7 @@ import { languages } from '../../data/project'
 import { useTheme } from '../../hooks/useTheme'
 import { cn } from '../../lib/cn'
 import { Flag } from '../common/Flag'
+import { HeroSceneArt } from '../illustrations/HeroSceneArt'
 import { ButtonLink } from '../ui/Button'
 import { Container } from '../ui/Section'
 
@@ -19,7 +20,6 @@ const ease = [0.22, 1, 0.36, 1] as const
 export function HeroSection() {
   const { t } = useTranslation()
   const { isDark } = useTheme()
-  const heroBg = `${import.meta.env.BASE_URL}assets/hero-scene.jpg`
 
   return (
     <section aria-labelledby="hero-title" className="relative overflow-hidden pt-4 pb-12 sm:pb-16">
@@ -30,16 +30,11 @@ export function HeroSection() {
             isDark ? 'border-[#f0c975]/25 bg-[#061831]' : 'border-navy/15 bg-[#082c58]',
           )}
         >
-          {/* Right-side coastal sunset illustration from ÇBN reference */}
+          {/* Code-generated SVG coastal sunset illustration recreating ÇBN */}
           <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            <img
-              src={heroBg}
-              alt=""
-              aria-hidden
-              className={cn(
-                'h-full w-full object-cover object-[78%_52%] transition-all duration-700',
-                isDark ? 'brightness-[0.68] contrast-110 saturate-95' : 'brightness-95 saturate-105',
-              )}
+            <HeroSceneArt
+              isDark={isDark}
+              className="h-full w-full transition-all duration-700"
             />
             {/* Smooth navy-blue left gradient scrim matching ÇBN composition for effortless text legibility */}
             <div

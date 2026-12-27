@@ -4,6 +4,7 @@ import { useSettings } from '../../hooks/useSettings'
 import { cn } from '../../lib/cn'
 import type { PartnerCountry } from '../../types'
 import { Flag } from '../common/Flag'
+import { PartnerLogos } from '../common/PartnerLogos'
 import { Reveal } from '../ui/Reveal'
 import { Section } from '../ui/Section'
 import { SectionHeading } from '../ui/SectionHeading'
@@ -90,6 +91,19 @@ export function PartnersSection() {
       <p className="mt-8 text-center text-sm text-ivory/50">
         <Pending>{t('common.toBeAdded')}</Pending> <span className="ml-1">= {t('partners.pendingNote')}</span>
       </p>
+
+      {/* Standardized 6 Partner & Program Logos */}
+      <div className="mt-14 border-t border-ivory/15 pt-12">
+        <div className="mx-auto mb-8 max-w-2xl text-center">
+          <h3 className="font-display text-2xl font-semibold text-ivory sm:text-3xl">
+            {t('partners.logosTitle')}
+          </h3>
+          <p className="mt-2 text-sm text-ivory/70">
+            {t('partners.logosSubtitle')}
+          </p>
+        </div>
+        <PartnerLogos tone="dark" />
+      </div>
     </Section>
   )
 }

@@ -1,7 +1,8 @@
-import { Award, CheckCircle2, Clock, RefreshCw, ShieldCheck, Timer, Trophy, Wifi, WifiOff, XCircle } from 'lucide-react'
+import { Award, CheckCircle2, Clock, Lock, LogIn, RefreshCw, ShieldCheck, Timer, Trophy, XCircle } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Link, Navigate, useLocation, useNavigate } from 'react-router'
 import { PageHero } from '../components/content/PageHero'
 import { Button } from '../components/ui/Button'
 import { Container } from '../components/ui/Section'
@@ -10,7 +11,6 @@ import { useAuth } from '../hooks/useAuth'
 import { useLive } from '../hooks/useLive'
 import { cn } from '../lib/cn'
 import { computeRoleModifier, getQuestionStats, listLeaderboard, listRoles, submitQuizAttempt } from '../services/api'
-import { getBackendStatus } from '../services/backendConfig'
 import type { LanguageCode } from '../types'
 
 function shuffleArray<T>(arr: T[]): T[] {
@@ -46,8 +46,10 @@ const difficulties: (QuizDifficulty | 'all')[] = ['all', 'beginner', 'intermedia
 export default function QuizPage() {
   const { t, i18n } = useTranslation()
   const lang = (['en', 'it', 'tr', 'es'].includes(i18n.resolvedLanguage ?? '') ? i18n.resolvedLanguage : 'en') as LanguageCode
-  const { user } = useAuth()
-  const backend = getBackendStatus()
+  const { user, loading } = useAuth()
+  const navigate = useNavigate()
+  const location = useLocation()
+  const viewingLeaderboardOnly = location.hash === '#leaderboard'
 
   const { data: roles = [] } = useLive(listRoles, ['roles'])
   const { data: leaderboard = [] } = useLive(listLeaderboard, ['quiz', 'roles'])
@@ -78,6 +80,10 @@ export default function QuizPage() {
   )
 
   const startQuiz = () => {
+    if (!user) {
+      navigate('/admin/login?reason=quiz&next=/quiz')
+      return
+    }
     const pool = filteredPool.length > 0 ? filteredPool : quizQuestions
     setQuestions(prepareQuestions(pool, lang))
     setCurrentIdx(0)
@@ -141,27 +147,40 @@ export default function QuizPage() {
   const correctCount = answers.filter((a) => a.correct).length
   const accuracy = questions.length > 0 ? Math.round((correctCount / questions.length) * 100) : 0
 
+  if (loading) return <div className="min-h-[60vh] bg-ivory" />
+  // Enforce authentication before starting/entering the exam directly.
+  // Guests arriving specifically via the Leaderboard link (#leaderboard) may still view rankings.
+  if (!user && !viewingLeaderboardOnly) {
+    return <Navigate to="/admin/login?reason=quiz&next=/quiz" replace />
+  }
+
   return (
     <>
-      <PageHero icon={Trophy} title={t('quiz.pageTitle')} intro={t('quiz.pageIntro')}>
-        <div className="mt-6 flex justify-center">
-          <span
-            className={cn(
-              'inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-extrabold tracking-wider uppercase ring-1',
-              backend.mode === 'live'
-                ? 'bg-emerald-50 text-emerald-800 ring-emerald-300'
-                : 'bg-amber-50 text-amber-900 ring-amber-300',
-            )}
-          >
-            {backend.mode === 'live' ? <Wifi className="size-3.5" aria-hidden /> : <WifiOff className="size-3.5" aria-hidden />}
-            {backend.label}
-          </span>
-        </div>
-      </PageHero>
+      <PageHero icon={Trophy} title={t('quiz.pageTitle')} intro={t('quiz.pageIntro')} />
 
       <Container className="grid gap-8 py-12 lg:grid-cols-[1.25fr_1fr]">
         {/* Interactive Quiz Area */}
         <section className="rounded-[2rem] border border-navy/10 bg-white p-6 shadow-lift sm:p-8">
+          {!user ? (
+            <div className="flex flex-col items-center justify-center py-10 text-center">
+              <span className="inline-flex size-16 items-center justify-center rounded-3xl bg-navy/8 text-navy">
+                <Lock className="size-8" aria-hidden />
+              </span>
+              <h2 className="mt-5 font-display text-2xl font-semibold text-navy sm:text-3xl">
+                {t('quiz.loginRequiredTitle')}
+              </h2>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-ink/70">
+                {t('quiz.loginRequiredDesc')}
+              </p>
+              <Link
+                to="/admin/login?reason=quiz&next=/quiz"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#f06e22] px-6 py-3 text-sm font-bold text-white shadow-[0_10px_24px_-6px_rgba(240,110,34,0.55)] transition-colors hover:bg-[#d95b13]"
+              >
+                <LogIn className="size-4" aria-hidden />
+                {t('quiz.loginToStart')}
+              </Link>
+            </div>
+          ) : (
           <AnimatePresence mode="wait">
             {phase === 'setup' && (
               <motion.div key="setup" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}>
@@ -378,10 +397,11 @@ export default function QuizPage() {
               </motion.div>
             )}
           </AnimatePresence>
+          )}
         </section>
 
         {/* Dynamic Role-Aware Leaderboard */}
-        <aside className="rounded-[2rem] border border-navy/10 bg-white p-6 shadow-lift sm:p-8">
+        <aside id="leaderboard" className="scroll-mt-28 rounded-[2rem] border border-navy/10 bg-white p-6 shadow-lift sm:p-8">
           <div className="flex items-center justify-between gap-2">
             <div>
               <h2 className="flex items-center gap-2 text-2xl font-semibold text-navy">
@@ -444,7 +464,7 @@ export default function QuizPage() {
           )}
 
           <p className="mt-6 text-[0.72rem] leading-relaxed text-ink/55">
-            {backend.mode === 'live' ? t('quiz.liveBackendNote') : t('quiz.localBackendNote')}
+            {t('quiz.localBackendNote')}
           </p>
         </aside>
       </Container>

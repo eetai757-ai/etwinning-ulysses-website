@@ -25,6 +25,7 @@ export const navItems: NavItem[] = [
   { key: 'gallery', to: '/gallery' },
   { key: 'library', to: '/library' },
   { key: 'about', to: '/about' },
+  { key: 'leaderboard', to: '/quiz#leaderboard' },
 ]
 
 export const stats: StatItem[] = [

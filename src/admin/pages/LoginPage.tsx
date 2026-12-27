@@ -1,7 +1,7 @@
 import { ArrowLeft, CheckCircle2, KeyRound, LogIn, ShieldCheck, Ticket, UserPlus } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Link, Navigate, useNavigate } from 'react-router'
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
 import { ThemeSyncToggle } from '../../components/common/LanternPullCord'
 import { LogoMark } from '../../components/common/Logo'
 import { LanguageSwitcher } from '../../components/layout/LanguageSwitcher'
@@ -21,6 +21,10 @@ export default function LoginPage() {
   const { t } = useTranslation()
   const { user } = useAuth()
   const navigate = useNavigate()
+  const [searchParams] = useSearchParams()
+  const reason = searchParams.get('reason')
+  const nextPath = searchParams.get('next')
+  const safeNext = nextPath && nextPath.startsWith('/') && !nextPath.startsWith('//') ? nextPath : '/admin'
   const errorMessage = useApiErrorMessage()
   const backend = getBackendStatus()
   const { data: anyUser } = useLive(hasAnyUser, ['users'])
@@ -42,9 +46,9 @@ export default function LoginPage() {
 
   // If teacher logged in with OTP and needs to complete Initial Setup Wizard
   if (user && user.mustCompleteSetup) {
-    return <TeacherSetupWizard user={user} onDone={() => navigate('/admin')} />
+    return <TeacherSetupWizard user={user} onDone={() => navigate(safeNext)} />
   }
-  if (user) return <Navigate to="/admin" replace />
+  if (user) return <Navigate to={safeNext} replace />
 
   const firstRun = anyUser === false
 
@@ -62,7 +66,7 @@ export default function LoginPage() {
           country: form.country,
           schoolName: form.schoolName,
         })
-        navigate('/admin')
+        navigate(safeNext)
       } else if (mode === 'otp') {
         await loginWithOtp(otpCode)
       } else if (mode === 'register') {
@@ -79,7 +83,7 @@ export default function LoginPage() {
         setMode('login')
       } else {
         await login(form.username, form.password)
-        navigate('/admin')
+        navigate(safeNext)
       }
     } catch (err) {
       setError(errorMessage(err))
@@ -115,14 +119,18 @@ export default function LoginPage() {
               <span className="font-display text-base font-semibold text-navy">{t('brand.short')}</span>
             </Link>
             <span
-              className={cn(
-                'rounded-full px-2.5 py-0.5 text-[0.62rem] font-extrabold tracking-wider uppercase',
-                backend.mode === 'live' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-900',
-              )}
+              className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[0.62rem] font-extrabold tracking-wider text-emerald-800 uppercase"
             >
-              {backend.mode === 'live' ? 'LIVE' : 'LOCAL DEMO'}
+              {backend.label}
             </span>
           </div>
+
+          {reason === 'quiz' && (
+            <Notice tone="info" className="mt-4">
+              <strong className="block">{t('quiz.loginRequiredTitle')}</strong>
+              <span className="mt-0.5 block text-xs">{t('quiz.loginRequiredDesc')}</span>
+            </Notice>
+          )}
 
           <h1 className="mt-5 text-2xl font-semibold text-navy">
             {firstRun

@@ -2,6 +2,7 @@ import { Plus, Save, Trash2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Flag } from '../../components/common/Flag'
+import { PartnerLogos } from '../../components/common/PartnerLogos'
 import { Button } from '../../components/ui/Button'
 import { phases } from '../../data/phases'
 import { useLive } from '../../hooks/useLive'
@@ -151,6 +152,12 @@ export default function SettingsPage() {
           </Panel>
         ))}
       </div>
+
+      <Panel className="mt-6">
+        <h2 className="text-xl font-semibold">{t('admin.settings.logosTitle')}</h2>
+        <p className="mt-1 text-sm text-ink/60">{t('admin.settings.logosDesc')}</p>
+        <PartnerLogos tone="light" showAdminControls className="mt-5" />
+      </Panel>
 
       <div className="mt-8 flex justify-end">
         <Button size="lg" onClick={save}><Save className="size-4" aria-hidden /> {t('admin.common.save')}</Button>

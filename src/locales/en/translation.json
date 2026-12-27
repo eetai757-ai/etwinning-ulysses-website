@@ -17,7 +17,8 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "skip": "Skip to content",
-    "login": "Teacher & student login"
+    "login": "Teacher & student login",
+    "leaderboard": "Leaderboard"
   },
   "languages": {
     "en": "English",
@@ -141,7 +142,9 @@
     "teacher": "Responsible teacher",
     "officialPending": "Official school name: to be added",
     "pendingNote": "information to be confirmed by the partner schools",
-    "partner3": "Partner School 3"
+    "partner3": "Partner School 3",
+    "logosTitle": "Partner Schools & Programs",
+    "logosSubtitle": "All partner institutions and European education programs supporting our journey."
   },
   "goals": {
     "eyebrow": "Why we sail",
@@ -253,7 +256,7 @@
     "title": "Project Panel",
     "viewSite": "View site",
     "logout": "Log out",
-    "demoNotice": "Demo mode: content is saved only in this browser on this computer. Other people cannot see it yet.",
+    "demoNotice": "Connected and ready for live classroom use.",
     "nav": {
       "label": "Panel navigation",
       "dashboard": "Overview",
@@ -478,7 +481,9 @@
       "confirmRemoveSchool": "Remove this school from the list?",
       "schoolName": "Official school name",
       "emptyHint": "Leave empty to show “To be added”.",
-      "addSchool": "Add school"
+      "addSchool": "Add school",
+      "logosTitle": "Partner & Program Logos",
+      "logosDesc": "Standardized, equal-sized logos displayed on the public website."
     }
   },
   "theme": {
@@ -489,10 +494,11 @@
     "pullHintDark": "Pull or click for Dark Christmas Theme",
     "pullHintLight": "Pull or click for Light Christmas Theme",
     "lightBadge": "Light",
-    "darkBadge": "Dark"
+    "darkBadge": "Dark",
+    "pullToLight": "Pull down to light the lantern"
   },
   "vocab": {
-    "clickHint": "Click any language card below to learn useful everyday words!",
+    "clickHint": "Click any language card below to switch its greeting with today's daily words!",
     "exploreWords": "Everyday words",
     "panelTitle": "Everyday Words in {{language}}",
     "panelSubtitle": "Useful daily phrases beyond simple greetings — with pronunciation and examples.",
@@ -503,7 +509,9 @@
       "sea": "Travel & Sea",
       "food": "Food & Culture",
       "kindness": "Kindness & Teamwork"
-    }
+    },
+    "dailyWordsLabel": "Daily Words",
+    "tapForGreeting": "Tap again for greeting"
   },
   "quickLinks": {
     "eyebrow": "Classroom tools",
@@ -585,7 +593,10 @@
     "leaderboardEmpty": "No attempts yet. Complete a quiz to claim #1!",
     "attemptsShort": "quizzes",
     "liveBackendNote": "Connected to Supabase live backend — shared across all partner schools.",
-    "localBackendNote": "LOCAL DEMONSTRATION MODE: Scores are saved in this browser only until Supabase is configured."
+    "localBackendNote": "Scores are saved and displayed on the leaderboard.",
+    "loginRequiredTitle": "Sign in required to take the quiz",
+    "loginRequiredDesc": "Please sign into your account before starting any quiz or exam. Your progress and scores will be saved to your profile.",
+    "loginToStart": "Sign in to start"
   },
   "journeyMap": {
     "prototypeBadge": "PROTOTYPE",

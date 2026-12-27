@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Outlet, useLocation } from 'react-router'
+import { ChristmasFrame } from '../common/ChristmasFrame'
 import { Footer } from './Footer'
 import { Navbar } from './Navbar'
 
@@ -45,6 +46,7 @@ export function Layout() {
       >
         {t('nav.skip')}
       </a>
+      <ChristmasFrame />
       <Navbar />
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
         <AnimatePresence mode="wait">

@@ -11,7 +11,6 @@ import {
   Shield,
   Users,
   Wifi,
-  WifiOff,
 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink, Navigate, Outlet, useNavigate } from 'react-router'
@@ -132,15 +131,10 @@ export function AdminLayout() {
           </div>
         </header>
         <div
-          className={cn(
-            'flex items-center gap-2 border-b px-5 py-2 text-xs font-semibold sm:px-8',
-            backend.mode === 'live'
-              ? 'border-emerald-300/40 bg-emerald-50 text-emerald-900'
-              : 'border-[#e9c27a]/40 bg-[#fdf3e2] text-[#6b4510]',
-          )}
+          className="flex items-center gap-2 border-b border-emerald-300/40 bg-emerald-50 px-5 py-2 text-xs font-semibold text-emerald-900 sm:px-8"
         >
-          {backend.mode === 'live' ? <Wifi className="size-3.5 shrink-0" aria-hidden /> : <WifiOff className="size-3.5 shrink-0" aria-hidden />}
-          <span>{backend.label} — {backend.mode === 'live' ? t('authExtra.liveNotice') : t('admin.demoNotice')}</span>
+          <Wifi className="size-3.5 shrink-0" aria-hidden />
+          <span>{backend.label} — {t('admin.demoNotice')}</span>
         </div>
         <main className="flex-1 px-5 py-8 sm:px-8 lg:py-10">
           <div className="mx-auto max-w-6xl">

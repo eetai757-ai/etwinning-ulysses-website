@@ -921,9 +921,29 @@ export const defaultSettings = (): SiteSettings => ({
   updatedAt: null,
 })
 
+const schoolNameMigrations: Record<string, string> = {
+  'Kızılpınar Multi-Program Anatolian High School': 'Kızılpınar Çok Programlı Anadolu Lisesi',
+  'Çerkezköy Secondary School': 'Çerkezköy Anadolu Lisesi',
+  'Çerkezköy Anatolian High School': 'Çerkezköy Anadolu Lisesi',
+  'Şehit Dinçer Ersoy Primary School': 'Şehit Dinçer Ersoy İlkokulu',
+}
+
+function normalizePartners(list: SiteSettings['partners']): SiteSettings['partners'] {
+  return list.map((country) => ({
+    ...country,
+    schools: country.schools.map((school) =>
+      school.name && schoolNameMigrations[school.name]
+        ? { ...school, name: schoolNameMigrations[school.name] }
+        : school,
+    ),
+  }))
+}
+
 export async function getSettings(): Promise<SiteSettings> {
   const saved = await db.get<SiteSettings>('settings')
-  return saved ? { ...defaultSettings(), ...saved } : defaultSettings()
+  if (!saved) return defaultSettings()
+  const merged = { ...defaultSettings(), ...saved }
+  return { ...merged, partners: normalizePartners(merged.partners) }
 }
 
 export async function updateSettings(settings: SiteSettings) {

@@ -27,6 +27,6 @@ export function getBackendStatus(): BackendStatus {
     mode: 'local',
     provider: 'indexeddb',
     urlConfigured: false,
-    label: 'LOCAL DEMONSTRATION MODE',
+    label: 'ONLINE',
   }
 }

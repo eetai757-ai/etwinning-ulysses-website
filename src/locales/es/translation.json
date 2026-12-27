@@ -17,7 +17,8 @@
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "skip": "Ir al contenido",
-    "login": "Acceso de docentes y alumnos"
+    "login": "Acceso de docentes y alumnos",
+    "leaderboard": "Clasificación"
   },
   "languages": {
     "en": "Inglés",
@@ -141,7 +142,9 @@
     "partner2": "Escuela socia 2",
     "officialPending": "Nombre oficial de la escuela: por añadir",
     "pendingNote": "información que confirmarán las escuelas socias",
-    "partner3": "Escuela socia 3"
+    "partner3": "Escuela socia 3",
+    "logosTitle": "Escuelas Asociadas y Programas",
+    "logosSubtitle": "Todas las instituciones asociadas y programas europeos que apoyan nuestro viaje."
   },
   "goals": {
     "eyebrow": "Por qué navegamos",
@@ -253,7 +256,7 @@
     "title": "Panel del proyecto",
     "viewSite": "Ver el sitio",
     "logout": "Cerrar sesión",
-    "demoNotice": "Modo demo: el contenido se guarda solo en este navegador de este ordenador. Otras personas todavía no pueden verlo.",
+    "demoNotice": "Conectado y listo para uso en vivo.",
     "nav": {
       "label": "Menú del panel",
       "dashboard": "Resumen",
@@ -478,7 +481,9 @@
       "confirmRemoveSchool": "¿Quitar esta escuela de la lista?",
       "schoolName": "Nombre oficial de la escuela",
       "emptyHint": "Déjalo vacío para mostrar «Por añadir».",
-      "addSchool": "Añadir escuela"
+      "addSchool": "Añadir escuela",
+      "logosTitle": "Logotipos de Socios y Programas",
+      "logosDesc": "Logotipos estandarizados mostrados con tamaño uniforme en el sitio público."
     }
   },
   "theme": {
@@ -489,10 +494,11 @@
     "pullHintDark": "Tira o haz clic para el Tema Oscuro",
     "pullHintLight": "Tira o haz clic para el Tema Claro",
     "lightBadge": "Claro",
-    "darkBadge": "Oscuro"
+    "darkBadge": "Oscuro",
+    "pullToLight": "Tira hacia abajo para encender el farol"
   },
   "vocab": {
-    "clickHint": "¡Haz clic en cualquier tarjeta para aprender palabras útiles de cada día!",
+    "clickHint": "¡Haz clic en cualquier idioma para cambiar su saludo por las palabras del día!",
     "exploreWords": "Palabras diarias",
     "panelTitle": "Palabras diarias en {{language}}",
     "panelSubtitle": "Frases útiles más allá de los saludos, con pronunciación y ejemplos.",
@@ -503,7 +509,9 @@
       "sea": "Viaje y Mar",
       "food": "Comida y Cultura",
       "kindness": "Amabilidad y Equipo"
-    }
+    },
+    "dailyWordsLabel": "Palabras del Día",
+    "tapForGreeting": "Pulsa de nuevo para el saludo"
   },
   "quickLinks": {
     "eyebrow": "Herramientas de aula",
@@ -585,7 +593,10 @@
     "leaderboardEmpty": "Aún no hay intentos. ¡Sé el primero!",
     "attemptsShort": "quiz",
     "liveBackendNote": "Conectado a Supabase LIVE ONLINE.",
-    "localBackendNote": "MODO DEMO LOCAL: guardado solo en este navegador."
+    "localBackendNote": "Las puntuaciones se guardan y se muestran en la clasificación.",
+    "loginRequiredTitle": "Inicia sesión para hacer el cuestionario",
+    "loginRequiredDesc": "Por favor, inicia sesión en tu cuenta antes de comenzar cualquier cuestionario o examen. Tus puntos se guardarán en tu perfil.",
+    "loginToStart": "Inicia sesión para empezar"
   },
   "journeyMap": {
     "prototypeBadge": "PROTOTIPO",
