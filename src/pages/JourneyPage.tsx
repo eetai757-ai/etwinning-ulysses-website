@@ -3,7 +3,7 @@ import { motion } from 'motion/react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { PageHero } from '../components/content/PageHero'
-import { JourneyMapArt } from '../components/illustrations/JourneyMapArt'
+import { getJourneyMapPosition, JourneyMapArt } from '../components/illustrations/JourneyMapArt'
 import { Button } from '../components/ui/Button'
 import { Container } from '../components/ui/Section'
 import { cn } from '../lib/cn'
@@ -12,8 +12,8 @@ import type { LanguageCode } from '../types'
 interface JourneyStop {
   id: string
   number: number
-  leftPct: number
-  topPct: number
+  coordinates: [number, number]
+  markerOffset?: { x: number; y: number }
   icon: typeof Landmark
   title: Record<LanguageCode, string>
   coordsNote: string
@@ -27,8 +27,8 @@ const stops: JourneyStop[] = [
   {
     id: 'canakkale',
     number: 1,
-    leftPct: 16,
-    topPct: 58,
+    coordinates: [26.41, 40.15],
+    markerOffset: { x: 18, y: -12 },
     icon: Landmark,
     title: {
       en: 'Çanakkale / Dardanelles',
@@ -36,7 +36,7 @@ const stops: JourneyStop[] = [
       tr: 'Çanakkale Boğazı',
       es: 'Çanakkale / Dardanelos',
     },
-    coordsNote: '40.15° N, 26.41° E (stylized classroom marker)',
+    coordsNote: 'Çanakkale: 40.15° N, 26.41° E',
     history: {
       en: 'The Dardanelles strait connects the Aegean Sea to the Sea of Marmara and has been a vital bridge between Europe and Asia for millennia.',
       it: 'Lo stretto dei Dardanelli collega il Mar Egeo al Mar di Marmara ed è un ponte storico tra Europa e Asia.',
@@ -65,8 +65,8 @@ const stops: JourneyStop[] = [
   {
     id: 'troy',
     number: 2,
-    leftPct: 33,
-    topPct: 67,
+    coordinates: [26.24, 39.96],
+    markerOffset: { x: -18, y: 12 },
     icon: Ship,
     title: {
       en: 'Ancient Troy & Sailing Departure',
@@ -74,7 +74,7 @@ const stops: JourneyStop[] = [
       tr: 'Antik Truva ve Yelken Açış',
       es: 'Antigua Troya y Partida',
     },
-    coordsNote: '39.96° N, 26.24° E (stylized classroom marker)',
+    coordsNote: 'Hisarlık (Ancient Troy): 39.96° N, 26.24° E',
     history: {
       en: 'Archaeological excavations at Hisarlık uncovered nine stacked cities dating back over 4,000 years—inscribed on the UNESCO World Heritage List.',
       it: 'Gli scavi di Hisarlık hanno portato alla luce nove città sovrapposte patrimonio UNESCO.',
@@ -103,8 +103,7 @@ const stops: JourneyStop[] = [
   {
     id: 'crossing',
     number: 3,
-    leftPct: 51,
-    topPct: 68,
+    coordinates: [20.5, 37.0],
     icon: Waves,
     title: {
       en: 'Open Mediterranean Crossing',
@@ -112,7 +111,7 @@ const stops: JourneyStop[] = [
       tr: 'Açık Akdeniz Geçişi',
       es: 'Travesía del Mediterráneo',
     },
-    coordsNote: 'Central Mediterranean Sea (stylized)',
+    coordsNote: 'Central Ionian Sea: 37.00° N, 20.50° E',
     history: {
       en: 'Ancient sailors navigated using stars, sun angles, wind patterns, and coastal landmarks across the calm summer Mediterranean.',
       it: 'Gli antichi marinai navigavano seguendo le stelle, il sole, i venti e i punti costieri.',
@@ -141,8 +140,7 @@ const stops: JourneyStop[] = [
   {
     id: 'isles',
     number: 4,
-    leftPct: 68,
-    topPct: 61,
+    coordinates: [15.2, 38.5],
     icon: Landmark,
     title: {
       en: 'Mythological Isles & Heritage',
@@ -150,7 +148,7 @@ const stops: JourneyStop[] = [
       tr: 'Mitolojik Adalar ve Miras',
       es: 'Islas Mitológicas y Herencia',
     },
-    coordsNote: 'Aegean–Ionian–Tyrrhenian Heritage Arc (stylized)',
+    coordsNote: 'Aeolian Islands, Italy: 38.50° N, 15.20° E',
     history: {
       en: 'Greek colonists built harbors, temples, and theaters across southern Italy (Magna Graecia), sharing language, art, and olive cultivation.',
       it: 'I coloni greci costruirono porti, templi e teatri nell’Italia meridionale (Magna Grecia).',
@@ -179,8 +177,7 @@ const stops: JourneyStop[] = [
   {
     id: 'naples',
     number: 5,
-    leftPct: 84,
-    topPct: 48,
+    coordinates: [14.27, 40.84],
     icon: MapPin,
     title: {
       en: 'Gulf of Naples & Partenope',
@@ -188,7 +185,7 @@ const stops: JourneyStop[] = [
       tr: 'Napoli Körfezi ve Partenope',
       es: 'Golfo de Nápoles y Parténope',
     },
-    coordsNote: '40.85° N, 14.27° E (stylized classroom marker)',
+    coordsNote: 'Gulf of Naples: 40.84° N, 14.27° E',
     history: {
       en: 'Founded by Greek settlers in the 8th–6th centuries BCE as Parthenope and later Neapolis ("New City"), Naples grew into a vibrant Mediterranean capital.',
       it: 'Fondata come Partenope e poi Neapolis ("Città Nuova"), Napoli è diventata una capitale mediterranea.',
@@ -223,6 +220,8 @@ export default function JourneyPage() {
   const [completed, setCompleted] = useState<string[]>([stops[0].id])
 
   const active = stops[activeIndex]
+  const stopPositions = stops.map((stop) => getJourneyMapPosition(stop.coordinates))
+  const activePosition = stopPositions[activeIndex]
 
   const selectStop = (index: number) => {
     setActiveIndex(index)
@@ -258,21 +257,10 @@ export default function JourneyPage() {
               {/* Subtle overlay tint to keep markers popping sharply */}
               <div aria-hidden className="pointer-events-none absolute inset-0 bg-[#07264a]/10" />
 
-              {/* Curved dashed route SVG connecting all 5 stages */}
-              <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden className="pointer-events-none absolute inset-0 h-full w-full">
-                <path
-                  d="M 16 58 Q 25 65 33 67 Q 42 70 51 68 Q 60 66 68 61 Q 76 55 84 48"
-                  fill="none"
-                  stroke="rgba(255,255,255,0.92)"
-                  strokeWidth="0.7"
-                  strokeDasharray="2.2 2"
-                  strokeLinecap="round"
-                />
-              </svg>
 
               {/* Dynamic wooden sailing ship indicator moving along active stage */}
               <motion.div
-                animate={{ left: `${active.leftPct}%`, top: `${active.topPct - 11}%` }}
+                animate={{ left: `${activePosition.left}%`, top: `${activePosition.top - 4}%` }}
                 transition={{ type: 'spring', stiffness: 120, damping: 18 }}
                 aria-hidden
                 className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-1/2"
@@ -292,11 +280,11 @@ export default function JourneyPage() {
                     key={stop.id}
                     type="button"
                     onClick={() => selectStop(idx)}
-                    style={{ left: `${stop.leftPct}%`, top: `${stop.topPct}%` }}
+                    style={{ left: `calc(${stopPositions[idx].left}% + ${stop.markerOffset?.x ?? 0}px)`, top: `calc(${stopPositions[idx].top}% + ${stop.markerOffset?.y ?? 0}px)` }}
                     aria-label={stop.title[lang]}
                     aria-pressed={isSelected}
                     className={cn(
-                      'absolute z-20 flex size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 shadow-lg transition-all duration-200 hover:scale-115 sm:size-12',
+                      'absolute z-20 flex size-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 shadow-lg transition-all duration-200 hover:scale-115 sm:size-9',
                       isSelected
                         ? 'scale-115 border-white bg-[#f06e22] text-white ring-4 ring-white/50'
                         : isDone
@@ -304,7 +292,7 @@ export default function JourneyPage() {
                           : 'border-white/90 bg-[#0d3a6b] text-white',
                     )}
                   >
-                    <Icon className="size-4.5 sm:size-5" aria-hidden />
+                    <Icon className="size-3.5 sm:size-4" aria-hidden />
                     <span className="sr-only">{stop.number}</span>
                   </button>
                 )
