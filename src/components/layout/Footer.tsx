@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import { languages, navItems, project } from '../../data/project'
 import { Flag } from '../common/Flag'
+import { Stocking } from '../seasonal/Decor'
 import { Container } from '../ui/Section'
 import { Brand } from './Navbar'
 
@@ -9,8 +10,9 @@ export function Footer() {
   const { t } = useTranslation()
   return (
     <footer className="wave-pattern-light relative mt-auto bg-navy-deep text-ivory/80">
-      <div className="meander opacity-70" aria-hidden />
-      <Container className="grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr]">
+      <div className="meander snow-edge opacity-70" aria-hidden />
+      <div aria-hidden className="pointer-events-none flex justify-center gap-6 pt-1 sm:gap-10">{['#b22222','#0b3d2e','#b22222'].map((c,i)=><Stocking key={i} color={c} className="w-8 sm:w-10"/>)}</div>
+      <Container className="grid gap-12 pt-10 pb-16 md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr]">
         <div className="max-w-md">
           <Brand tone="light" />
           <p className="mt-6 font-display text-lg leading-snug text-ivory">{project.title}</p>
