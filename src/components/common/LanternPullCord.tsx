@@ -6,7 +6,7 @@ import { cn } from '../../lib/cn'
 
 const PULL_THRESHOLD = 42
 const MAX_PULL = 84
-const ROPE_REST = 28
+const ROPE_REST = 12
 const ROPE_STRETCH = 38
 
 const SPARKLES = [
@@ -198,7 +198,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         </div>
 
         {/* Layer 3: Stretching Vertical Rope */}
-        <div className="relative -mt-1 flex flex-col items-center">
+        <div className="relative mt-3 flex flex-col items-center">
           <motion.div
             style={{ height: ropeHeight }}
             className="relative w-[3px] rounded-full bg-gradient-to-b from-[#9f7644] via-[#1e5b43] to-[#9f7644]"
