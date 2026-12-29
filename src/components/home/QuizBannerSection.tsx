@@ -16,7 +16,7 @@ export function QuizBannerSection() {
         <Reveal>
           <div className="relative isolate overflow-hidden rounded-[2rem] border-2 border-[#3fa5ff]/45 bg-[#0369c9] shadow-[0_20px_50px_-14px_rgba(3,105,201,0.45)]">
             <div aria-hidden className="absolute inset-y-0 right-0 w-full sm:w-[62%]">
-              <img src={`${import.meta.env.BASE_URL}assets/turkey-italy-friendship.jpg`} alt="" width={280} height={210} loading="lazy" decoding="async" className="h-full w-full object-cover object-center" />
+              <img src={`${import.meta.env.BASE_URL}assets/quiz-banner-bg.jpg`} alt="" width={1200} height={900} loading="lazy" decoding="async" className="h-full w-full object-cover object-center" />
             </div>
             <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-[#0260bd] via-[#0674d6]/95 via-48% to-[#0674d6]/15" />
             <div className="relative z-10 max-w-xl px-7 py-10 sm:px-12 sm:py-14">
