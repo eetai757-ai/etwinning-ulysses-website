@@ -14,7 +14,6 @@ import {
 } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink, Navigate, Outlet, useNavigate } from 'react-router'
-import { ThemeSyncToggle } from '../components/common/LanternPullCord'
 import { LogoMark } from '../components/common/Logo'
 import { LanguageSwitcher } from '../components/layout/LanguageSwitcher'
 import { useAuth } from '../hooks/useAuth'
@@ -118,7 +117,6 @@ export function AdminLayout() {
             </div>
           </div>
           <div className="flex items-center gap-2">
-            <ThemeSyncToggle />
             <LanguageSwitcher />
             <Link to="/" className="inline-flex h-10 items-center gap-2 rounded-full border border-navy/15 px-3 text-sm font-semibold text-navy hover:bg-white lg:hidden">
               <ExternalLink className="size-4" aria-hidden />

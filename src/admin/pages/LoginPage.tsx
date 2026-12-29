@@ -2,7 +2,6 @@ import { ArrowLeft, CheckCircle2, KeyRound, LogIn, ShieldCheck, Ticket, UserPlus
 import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
-import { ThemeSyncToggle } from '../../components/common/LanternPullCord'
 import { LogoMark } from '../../components/common/Logo'
 import { LanguageSwitcher } from '../../components/layout/LanguageSwitcher'
 import { Button } from '../../components/ui/Button'
@@ -107,7 +106,6 @@ export default function LoginPage() {
             {t('authExtra.backToSite')}
           </Link>
           <div className="flex items-center gap-2">
-            <ThemeSyncToggle />
             <LanguageSwitcher />
           </div>
         </div>

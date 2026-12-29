@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { Link, NavLink, useLocation } from 'react-router'
 import { navItems } from '../../data/project'
 import { cn } from '../../lib/cn'
-import { LanternPullCord, ThemeSyncToggle } from '../common/LanternPullCord'
+import { LanternPullCord } from '../common/LanternPullCord'
 import { LogoMark } from '../common/Logo'
 import { ButtonLink } from '../ui/Button'
 import { Container } from '../ui/Section'
@@ -88,7 +88,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
-          <ThemeSyncToggle />
           <LanguageSwitcher />
           <Link
             to="/admin"

@@ -255,32 +255,3 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
     </div>
   )
 }
-
-/** Compact button toggle for switching between Light Christmas and Dark Christmas palettes. */
-export function ThemeSyncToggle({ className }: { className?: string }) {
-  const { t } = useTranslation()
-  const { isLight, toggleTheme } = useTheme()
-  return (
-    <button
-      type="button"
-      onClick={toggleTheme}
-      aria-label={isLight ? t('theme.switchToDark') : t('theme.switchToLight')}
-      aria-pressed={!isLight}
-      title={isLight ? t('theme.switchToDark') : t('theme.switchToLight')}
-      className={cn(
-        'inline-flex h-10 items-center gap-2 rounded-full border px-3 text-xs font-bold transition-all',
-        isLight
-          ? 'border-[#b42336]/25 bg-[#fff6eb] text-[#b42336] hover:bg-[#ffe9d6]'
-          : 'border-[#f0c975]/35 bg-[#142c49] text-[#f0c975] hover:bg-[#1c3b61]',
-        className,
-      )}
-    >
-      <img
-        src={`${import.meta.env.BASE_URL}assets/lantern.png`}
-        alt=""
-        className={cn('h-6 w-auto object-contain transition-all', !isLight && 'brightness-75')}
-      />
-      <span className="hidden sm:inline">{isLight ? t('theme.lightBadge') : t('theme.darkBadge')}</span>
-    </button>
-  )
-}
