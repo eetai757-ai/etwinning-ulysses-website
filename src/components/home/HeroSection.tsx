@@ -30,7 +30,7 @@ export function HeroSection() {
               <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65, delay: 0.24, ease }} className="mt-5 max-w-lg text-base leading-relaxed text-white/90 drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] sm:text-[1.05rem]">{t('hero.description')}</motion.p>
             </div>
             <motion.figure initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.12, ease }} className="relative mt-8 aspect-[10/7] w-full self-center overflow-hidden rounded-3xl shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 lg:-mr-6 lg:w-[calc(100%+1.5rem)]">
-              <img src={`${import.meta.env.BASE_URL}assets/hero-scene.jpg`} alt={t('hero.photoAlt')} width={1400} height={660} fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover object-center" />
+              <img src={`${import.meta.env.BASE_URL}assets/hero-mediterranean.jpg`} alt={t('hero.photoAlt')} width={320} height={151} fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover object-center" />
               <div aria-hidden className={cn('absolute inset-0 hidden bg-gradient-to-r to-transparent to-20% md:block', isDark ? 'from-[#061831]' : 'from-[#082c58]')} />
             </motion.figure>
             <div className="min-w-0 md:col-start-1 md:self-start">
