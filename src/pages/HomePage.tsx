@@ -9,6 +9,7 @@ import { QuickLinksSection } from '../components/home/QuickLinksSection'
 import { QuizBannerSection } from '../components/home/QuizBannerSection'
 import { StudentGroups } from '../components/home/StudentGroups'
 import { WelcomeSection } from '../components/home/WelcomeSection'
+import { FestiveDivider } from '../components/seasonal/Decor'
 
 export default function HomePage() {
   return (
@@ -18,9 +19,10 @@ export default function HomePage() {
       <ProjectStats />
       <QuickLinksSection />
       <QuizBannerSection />
-      <div className="h-8 sm:h-12" />
+      <FestiveDivider />
       <ProjectTimeline />
       <LatestUpdates />
+      <FestiveDivider />
       <StudentGroups />
       <PartnersSection />
       <EducationalGoals />
