@@ -1,11 +1,13 @@
-import { motion, useAnimation, useMotionValue, useReducedMotion, useTransform } from 'motion/react'
-import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
+import { animate, motion, useAnimation, useMotionValue, useReducedMotion, useTransform } from 'motion/react'
+import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useTheme } from '../../hooks/useTheme'
 import { cn } from '../../lib/cn'
 
 const PULL_THRESHOLD = 42
 const MAX_PULL = 84
+const ROPE_REST = 28
+const ROPE_STRETCH = 38
 
 const SPARKLES = [
   { id: 1, x: -24, y: 12, delay: 0 },
@@ -23,35 +25,32 @@ const SPARKLES = [
  * 4. Santa Claus character layer holding the rope (follows pull with subtle downward motion)
  *
  * Behavior:
- * - Idle: Lantern stays unlit; Santa & rope rest naturally.
- * - Pull down (mouse/touch via Pointer Events): Rope stretches, Santa descends slightly;
- *   crossing PULL_THRESHOLD immediately lights up the lantern with warm golden glow & sparkles.
- * - Release (pointerup/cancel/lostpointercapture): Lantern immediately turns off,
- *   glow fades smoothly, and rope/Santa spring back to resting position.
- * - Theme switches reset interaction state cleanly.
+ * - Pull down (mouse/touch/keyboard): rope stretches and Santa descends; crossing
+ *   PULL_THRESHOLD lights the lantern and toggles the site theme once per gesture.
+ * - Release: lantern turns off and rope/Santa spring back. The theme stays.
  */
 export function LanternPullCord({ compact = false }: { compact?: boolean }) {
   const { t } = useTranslation()
-  const { theme, isLight } = useTheme()
+  const { isLight, toggleTheme } = useTheme()
   const prefersReducedMotion = useReducedMotion()
 
   const pullY = useMotionValue(0)
-  const ropeScaleY = useTransform(pullY, [0, MAX_PULL], [1, 1.5])
-  const santaY = useTransform(pullY, [0, MAX_PULL], [0, 38])
+  const ropeHeight = useTransform(pullY, [0, MAX_PULL], [ROPE_REST, ROPE_REST + ROPE_STRETCH])
   const swingControls = useAnimation()
 
-  const dragging = useRef(false)
+  const pointerId = useRef<number | null>(null)
+  const keyHeld = useRef(false)
+  const toggled = useRef(false) // one theme change per gesture
   const startY = useRef(0)
   const [pulling, setPulling] = useState(false)
   const [lanternLit, setLanternLit] = useState(false)
 
-  // Reset interaction state cleanly whenever theme changes
+  // Santa art differs per theme; load both so the swap mid-drag doesn't flicker.
   useEffect(() => {
-    dragging.current = false
-    setPulling(false)
-    setLanternLit(false)
-    pullY.set(0)
-  }, [theme, pullY])
+    for (const name of ['santa-lights.png', 'santa-rope.png']) {
+      new Image().src = `${import.meta.env.BASE_URL}assets/${name}`
+    }
+  }, [])
 
   const triggerSpringSwing = (direction = 1) => {
     if (prefersReducedMotion) return
@@ -61,49 +60,76 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
     })
   }
 
+  const toggleOnce = () => {
+    setLanternLit(true)
+    if (toggled.current) return
+    toggled.current = true
+    toggleTheme()
+  }
+
+  const release = () => {
+    const didToggle = toggled.current
+    toggled.current = false
+    setPulling(false)
+    setLanternLit(false)
+    if (prefersReducedMotion) pullY.set(0)
+    else animate(pullY, 0, { type: 'spring', stiffness: 320, damping: 20 })
+    triggerSpringSwing(didToggle ? 1 : -1)
+  }
+
   const handlePointerDown = (e: PointerEvent<HTMLButtonElement>) => {
+    if (e.button !== 0 || pointerId.current !== null || keyHeld.current) return
     e.currentTarget.setPointerCapture(e.pointerId)
-    dragging.current = true
+    pointerId.current = e.pointerId
     startY.current = e.clientY
+    pullY.stop()
     setPulling(true)
   }
 
   const handlePointerMove = (e: PointerEvent<HTMLButtonElement>) => {
-    if (!dragging.current) return
+    if (pointerId.current !== e.pointerId) return
     const delta = Math.max(0, e.clientY - startY.current)
     const resisted = delta < MAX_PULL ? delta : MAX_PULL + Math.log1p(delta - MAX_PULL) * 6
     pullY.set(Math.min(resisted, MAX_PULL + 14))
-    setLanternLit(delta >= PULL_THRESHOLD)
+    if (delta >= PULL_THRESHOLD) toggleOnce()
+    else setLanternLit(false)
   }
 
-  const handlePointerEnd = (e?: PointerEvent<HTMLButtonElement>) => {
-    if (!dragging.current) return
-    if (e && e.currentTarget.hasPointerCapture(e.pointerId)) {
-      e.currentTarget.releasePointerCapture(e.pointerId)
-    }
-    const wasLit = lanternLit
-    dragging.current = false
-    setPulling(false)
-    setLanternLit(false)
-    pullY.set(0)
-    triggerSpringSwing(wasLit ? 1 : -1)
+  // Also runs on lostpointercapture; the id check makes the second call a no-op.
+  const handlePointerEnd = (e: PointerEvent<HTMLButtonElement>) => {
+    if (pointerId.current !== e.pointerId) return
+    pointerId.current = null
+    release()
   }
 
   const handleKeyDown = (e: KeyboardEvent<HTMLButtonElement>) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault()
-      setLanternLit(true)
-      pullY.set(PULL_THRESHOLD + 8)
-      triggerSpringSwing(1)
-    }
+    if (e.key !== 'Enter' && e.key !== ' ') return
+    e.preventDefault()
+    if (e.repeat || keyHeld.current || pointerId.current !== null) return
+    keyHeld.current = true
+    pullY.stop()
+    pullY.set(PULL_THRESHOLD + 8)
+    toggleOnce()
+  }
+
+  const handleKeyEnd = () => {
+    if (!keyHeld.current) return
+    keyHeld.current = false
+    release()
   }
 
   const handleKeyUp = (e: KeyboardEvent<HTMLButtonElement>) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      setLanternLit(false)
-      pullY.set(0)
-    }
+    if (e.key !== 'Enter' && e.key !== ' ') return
+    e.preventDefault()
+    handleKeyEnd()
   }
+
+  // Screen readers activate with a synthetic click (detail 0) and no pointer or key events.
+  const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
+    if (e.detail === 0 && !keyHeld.current && pointerId.current === null) toggleTheme()
+  }
+
+  const ropeLabel = isLight ? t('theme.switchToDark') : t('theme.switchToLight')
 
   const assetBase = `${import.meta.env.BASE_URL}assets`
 
@@ -126,7 +152,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         <span
           aria-hidden
           className={cn(
-            'pointer-events-none absolute top-[46px] left-1/2 -z-10 size-28 -translate-x-1/2 rounded-full blur-2xl transition-all duration-300',
+            'pointer-events-none absolute top-[46px] left-1/2 -z-10 size-28 -translate-x-1/2 rounded-full blur-2xl transition-all duration-300 motion-reduce:transition-none',
             lanternLit
               ? 'scale-125 bg-amber-300/90 opacity-100'
               : 'scale-75 bg-amber-200/0 opacity-0',
@@ -150,10 +176,10 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         <div className={cn('relative flex flex-col items-center', compact ? 'w-12' : 'w-[3.4rem] sm:w-[4.1rem]')}>
           <img
             src={`${assetBase}/lantern.png`}
-            alt={lanternLit ? t('theme.lanternLit') : t('theme.lanternOff')}
+            alt=""
             draggable={false}
             className={cn(
-              'h-auto w-full object-contain transition-all duration-300',
+              'h-auto w-full object-contain transition-all duration-300 motion-reduce:transition-none',
               lanternLit
                 ? 'brightness-115 saturate-125 drop-shadow-[0_0_18px_rgba(255,202,88,0.85)]'
                 : 'brightness-[0.58] contrast-105 saturate-75 drop-shadow-md',
@@ -163,7 +189,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
           <span
             aria-hidden
             className={cn(
-              'pointer-events-none absolute top-[62%] left-1/2 h-[22%] w-[36%] -translate-x-1/2 rounded-md transition-all duration-300',
+              'pointer-events-none absolute top-[62%] left-1/2 h-[22%] w-[36%] -translate-x-1/2 rounded-md transition-all duration-300 motion-reduce:transition-none',
               lanternLit
                 ? 'bg-amber-300/65 shadow-[inset_0_0_10px_#fff3b0] mix-blend-screen'
                 : 'bg-slate-950/65 mix-blend-multiply',
@@ -172,48 +198,45 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         </div>
 
         {/* Layer 3: Stretching Vertical Rope */}
-        <motion.div
-          style={{ scaleY: ropeScaleY, transformOrigin: '50% 0%' }}
-          className="relative -mt-1 flex flex-col items-center"
-        >
-          <div className="relative h-7 w-[3px] rounded-full bg-gradient-to-b from-[#9f7644] via-[#1e5b43] to-[#9f7644]">
+        <div className="relative -mt-1 flex flex-col items-center">
+          <motion.div
+            style={{ height: ropeHeight }}
+            className="relative w-[3px] rounded-full bg-gradient-to-b from-[#9f7644] via-[#1e5b43] to-[#9f7644]"
+          >
             <span
               aria-hidden
               className={cn(
-                'absolute top-1 -left-1.5 size-2 rounded-full transition-all duration-300',
+                'absolute top-1 -left-1.5 size-2 rounded-full transition-all duration-300 motion-reduce:transition-none',
                 lanternLit ? 'bg-amber-300 shadow-[0_0_8px_#fcd34d]' : 'bg-red-900/60',
               )}
             />
             <span
               aria-hidden
               className={cn(
-                'absolute top-4 -right-1.5 size-2 rounded-full transition-all duration-300',
+                'absolute top-4 -right-1.5 size-2 rounded-full transition-all duration-300 motion-reduce:transition-none',
                 lanternLit ? 'bg-red-400 shadow-[0_0_8px_#f87171]' : 'bg-emerald-950/60',
               )}
             />
-          </div>
-        </motion.div>
+          </motion.div>
+        </div>
 
         {/* Layer 4: Interactive Santa Claus Pull Handle */}
-        <motion.div
-          style={{ y: santaY }}
-          transition={{ type: 'spring', stiffness: 320, damping: 20 }}
-          className="-mt-1"
-        >
+        <div className="-mt-1">
           <button
             type="button"
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={handlePointerEnd}
             onPointerCancel={handlePointerEnd}
-            onLostPointerCapture={() => handlePointerEnd()}
+            onLostPointerCapture={handlePointerEnd}
             onKeyDown={handleKeyDown}
             onKeyUp={handleKeyUp}
-            aria-label={t('theme.pullToLight')}
-            aria-pressed={lanternLit}
-            title={t('theme.pullToLight')}
+            onBlur={handleKeyEnd}
+            onClick={handleClick}
+            aria-label={ropeLabel}
+            title={ropeLabel}
             className={cn(
-              'group relative flex touch-none flex-col items-center rounded-2xl p-0.5 transition-transform focus-visible:outline-2 focus-visible:outline-amber-400',
+              'group relative flex touch-none flex-col items-center rounded-2xl p-0.5 transition-transform motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-amber-400',
               pulling ? 'cursor-grabbing scale-105' : 'cursor-grab hover:scale-105',
             )}
           >
@@ -222,12 +245,12 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
               alt=""
               draggable={false}
               className={cn(
-                'pointer-events-none h-auto object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.3)] transition-all duration-300',
+                'pointer-events-none h-auto object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.3)] transition-all duration-300 motion-reduce:transition-none',
                 compact ? 'w-10' : 'w-[2.6rem] sm:w-[3rem]',
               )}
             />
           </button>
-        </motion.div>
+        </div>
       </motion.div>
     </div>
   )
