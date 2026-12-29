@@ -259,3 +259,25 @@
 .animate-drift { animation: drift 9s ease-in-out infinite; }
 .animate-flicker { animation: lanternFlicker 2.8s ease-in-out infinite; }
 .animate-twinkle { animation: snowTwinkle 3.8s ease-in-out infinite; }
+
+
+/* ---------- Winter: settled snow and fairy lights ---------- */
+:root { --snow-depth: 0.3; }
+@layer components {
+  .snow-edge,
+  main :is(div, article, section, aside, a, ul):is(.shadow-soft, .shadow-lift):not(.rounded-full) { position: relative; }
+}
+.snow-edge::after,
+main :is(div, article, section, aside, a, ul):is(.shadow-soft, .shadow-lift):not(.rounded-full)::after {
+  content: ""; position: absolute; z-index: 20; top: -10px; left: 1.25rem; right: 1.25rem;
+  height: 22px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='22' viewBox='0 0 240 14' preserveAspectRatio='none'%3E%3Cpath d='M0 6Q15 0 34 3T74 4Q92 0 112 3T156 4Q178 0 198 3T240 6V8Q232 9 226 8Q222 14 217 8Q196 11 176 8Q170 12 164 8Q132 10 108 8Q101 14 95 8Q68 11 48 8Q43 12 37 8Q18 10 0 8Z' fill='%23e3f2ff' stroke='%2376b2e0' stroke-width='.9'/%3E%3C/svg%3E") repeat-x 0 0 / 240px 22px;
+  filter: drop-shadow(0 2px 1px rgb(7 26 51 / 0.18)); transform: scaleY(var(--snow-depth)); transform-origin: 50% 10px; transition: transform 3s linear;
+}
+main :is(div, article, section, aside, a, ul).overflow-hidden:is(.shadow-soft, .shadow-lift):not(.rounded-full)::after { top: 0; transform-origin: top; }
+.snow-edge::after { left: 0; right: 0; }
+.fairy-lights {
+  background: radial-gradient(circle at 20px 11px,#fff6d0 0 2.5px,rgb(255 198 92 / .55) 3.5px,transparent 8px) 0 0 / 80px 20px repeat-x,
+  radial-gradient(circle at 60px 13px,#ff8a80 0 2.5px,rgb(178 34 34 / .5) 3.5px,transparent 8px) 0 0 / 80px 20px repeat-x;
+  animation: snowTwinkle 3.8s ease-in-out infinite;
+}
