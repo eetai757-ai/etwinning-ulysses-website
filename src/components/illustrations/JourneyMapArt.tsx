@@ -51,6 +51,13 @@ export function JourneyMapArt({ className }: { className?: string }) {
     { at: point(CANAKKALE), name: 'Çanakkale', labelY: -43 },
     { at: point(NAPLES), name: NAPLES_NAME[lang] ?? 'Naples', labelY: 53 },
   ]
+  const seaLabels: Record<string, { aegean: string; ionian: string; mediterranean: string }> = {
+    en: { aegean: 'AEGEAN SEA', ionian: 'IONIAN SEA', mediterranean: 'MEDITERRANEAN' },
+    tr: { aegean: 'EGE DENİZİ', ionian: 'İYON DENİZİ', mediterranean: 'AKDENİZ' },
+    it: { aegean: 'MAR EGEO', ionian: 'MAR IONIO', mediterranean: 'MEDITERRANEO' },
+    es: { aegean: 'MAR EGEO', ionian: 'MAR JÓNICO', mediterranean: 'MEDITERRÁNEO' },
+  }
+  const sea = seaLabels[lang] ?? seaLabels.en
 
   return (
     <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={t('hero.journeyMapAlt', { defaultValue: 'Mediterranean map showing the sea journey from Çanakkale in Türkiye to the Gulf of Naples in Italy' })} className={className}>
@@ -130,9 +137,9 @@ export function JourneyMapArt({ className }: { className?: string }) {
       </g>
 
       <g fill="#d4f3ec" opacity=".56" fontSize="22" fontWeight="700" letterSpacing="4">
-        <text x={point([25.2, 36.8])[0]} y={point([25.2, 36.8])[1]} textAnchor="middle">AEGEAN SEA</text>
-        <text x={point([19.5, 38.2])[0]} y={point([19.5, 38.2])[1]} textAnchor="middle">IONIAN SEA</text>
-        <text x={point([15.8, 36.2])[0]} y={point([15.8, 36.2])[1]} textAnchor="middle">MEDITERRANEAN</text>
+        <text x={point([25.2, 36.8])[0]} y={point([25.2, 36.8])[1]} textAnchor="middle">{sea.aegean}</text>
+        <text x={point([19.5, 38.2])[0]} y={point([19.5, 38.2])[1]} textAnchor="middle">{sea.ionian}</text>
+        <text x={point([15.8, 36.2])[0]} y={point([15.8, 36.2])[1]} textAnchor="middle">{sea.mediterranean}</text>
       </g>
 
       <path d={`M 35 80 H 1565 V 920 H 35 Z`} fill="none" stroke="#f7e6c7" strokeOpacity=".16" strokeWidth="2" />
