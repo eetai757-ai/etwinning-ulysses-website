@@ -60,6 +60,10 @@ export function ChristmasFrame() {
           fill="url(#cf-pine)"
         />
 
+        <g stroke={isDark ? '#2f7a58' : '#3d946c'} strokeWidth="1.4" strokeLinecap="round" opacity="0.8">
+          {Array.from({ length: 48 }, (_, i) => <path key={i} d={`M${i * 30 + 8} 2 l-7 ${8 + (i % 3) * 3} m7 -${8 + (i % 3) * 3} l9 ${7 + (i % 2) * 3}`} />)}
+        </g>
+
         {/* Subtle snow dusting along top edge */}
         <path
           d="M0 3 Q80 12 160 5 T320 6 T480 4 T640 5 T800 4 T960 6 T1120 5 T1280 7 T1440 3"
