@@ -5,6 +5,7 @@ import { Link, NavLink, useLocation } from 'react-router'
 import { navItems } from '../../data/project'
 import { cn } from '../../lib/cn'
 import { LanternPullCord } from '../common/LanternPullCord'
+import { FairyLights } from '../seasonal/Decor'
 import { LogoMark } from '../common/Logo'
 import { ButtonLink } from '../ui/Button'
 import { Container } from '../ui/Section'
@@ -113,6 +114,8 @@ export function Navbar() {
           </button>
         </div>
       </Container>
+
+      <FairyLights />
 
       {/* Festive Hanging Red Christmas Lantern & Pull-Cord Toggle */}
       <LanternPullCord />
