@@ -27,10 +27,10 @@
     "es": "Spanish"
   },
   "hero": {
-    "title": "From the Dardanelles to the Gulf of Naples",
-    "subtitle": "Sailing with Ulysses, Troy and Partenope",
-    "description": "Two countries. Four languages. One Mediterranean journey. Discover the myths, geography, history, and creativity connecting students from Türkiye and Italy.",
-    "ctaJourney": "Explore Our Journey",
+    "title": "From the Dardanelles to the Bay of Naples",
+    "subtitle": "Set sail through the stories of Ulysses, Troy and Parthenope!",
+    "description": "Students from Türkiye and Italy explore Mediterranean myths, history and cultural heritage together. We research, create and learn from one another across four languages.",
+    "ctaJourney": "Start the Journey",
     "ctaProject": "Discover the Project",
     "italy": "Italy",
     "turkiye": "Türkiye",
@@ -38,6 +38,7 @@
     "naples": "Gulf of Naples",
     "troy": "Troy · Dardanelles",
     "sea": "Mediterranean Sea",
+    "photoAlt": "The Mediterranean at sunset: a sailing ship flying the Turkish flag, historic shores and a leaping dolphin",
     "illustrationAlt": "Illustration of Ulysses' ship sailing along a dotted route across the Mediterranean, from the walls of Troy and the wooden horse near the Dardanelles to Mount Vesuvius and the Gulf of Naples, where a seashell recalls the Siren Partenope."
   },
   "welcome": {

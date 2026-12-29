@@ -5,17 +5,15 @@ import { languages } from '../../data/project'
 import { useTheme } from '../../hooks/useTheme'
 import { cn } from '../../lib/cn'
 import { Flag } from '../common/Flag'
-import { HeroSceneArt } from '../illustrations/HeroSceneArt'
 import { ButtonLink } from '../ui/Button'
 import { Container } from '../ui/Section'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
 /**
- * Redesigned Homepage Hero inspired directly by the ÇBN reference image:
- * - Deep Mediterranean navy framing seamlessly blended into the sunlit coastal sunset scene on the right.
- * - Left column: flag pills, bold Fraunces display heading, warm italic sand subtitle, dual pill CTAs, language indicator strip.
- * - Adapts gracefully to Light & Dark Christmas themes.
+ * Homepage hero: text and CTAs on the left, Mediterranean image on the right.
+ * Mobile order is text, image, CTAs. To swap the artwork, replace
+ * public/assets/hero-mediterranean.jpg.
  */
 export function HeroSection() {
   const { t } = useTranslation()
@@ -30,28 +28,10 @@ export function HeroSection() {
             isDark ? 'border-[#f0c975]/25 bg-[#061831]' : 'border-navy/15 bg-[#082c58]',
           )}
         >
-          {/* Code-generated SVG coastal sunset illustration recreating ÇBN */}
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            <HeroSceneArt
-              isDark={isDark}
-              className="h-full w-full transition-all duration-700"
-            />
-            {/* Smooth navy-blue left gradient scrim matching ÇBN composition for effortless text legibility */}
-            <div
-              aria-hidden
-              className={cn(
-                'absolute inset-0 transition-all duration-700',
-                isDark
-                  ? 'bg-gradient-to-r from-[#041226] via-[#061b36]/92 via-42% to-[#041226]/20'
-                  : 'bg-gradient-to-r from-[#062752] via-[#093266]/90 via-40% to-transparent',
-              )}
-            />
-            {/* Subtle festive night stars layer in Dark Christmas mode */}
-            {isDark && <div aria-hidden className="winter-stars animate-twinkle absolute inset-0 opacity-75" />}
-          </div>
+          {isDark && <div aria-hidden className="winter-stars animate-twinkle pointer-events-none absolute inset-0 opacity-75" />}
 
-          <div className="relative z-10 px-6 py-12 sm:px-12 sm:py-16 lg:px-16 lg:py-20">
-            <div className="max-w-[35rem]">
+          <div className="relative z-10 grid px-6 py-10 sm:px-10 sm:py-14 md:grid-cols-2 md:gap-x-8 lg:grid-cols-[9fr_11fr] lg:px-14 lg:py-16">
+            <div className="min-w-0 md:col-start-1 md:self-end">
               <motion.div
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -71,7 +51,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.08, ease }}
-                className="mt-7 font-display text-[2.3rem] leading-[1.06] font-semibold text-balance !text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.4)] sm:text-5xl lg:text-[3.5rem]"
+                className="mt-7 font-display text-[2.1rem] leading-[1.08] break-words font-semibold text-balance !text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.4)] sm:text-5xl md:text-[2.5rem] lg:text-[3.25rem]"
               >
                 {t('hero.title')}
               </motion.h1>
@@ -94,11 +74,39 @@ export function HeroSection() {
                 {t('hero.description')}
               </motion.p>
 
+            </div>
+
+            <motion.figure
+              initial={{ opacity: 0, scale: 0.97 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.12, ease }}
+              className="relative mt-8 aspect-[10/7] w-full self-center overflow-hidden rounded-3xl shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 lg:-mr-6 lg:w-[calc(100%+1.5rem)]"
+            >
+              <img
+                src={`${import.meta.env.BASE_URL}assets/hero-mediterranean.jpg`}
+                alt={t('hero.photoAlt')}
+                width={632}
+                height={442}
+                fetchPriority="high"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover object-[60%_center]"
+              />
+              {/* Soft navy fade toward the text column */}
+              <div
+                aria-hidden
+                className={cn(
+                  'absolute inset-0 hidden bg-gradient-to-r to-transparent to-20% md:block',
+                  isDark ? 'from-[#061831]' : 'from-[#082c58]',
+                )}
+              />
+            </motion.figure>
+
+            <div className="min-w-0 md:col-start-1 md:self-start">
               <motion.div
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.32, ease }}
-                className="mt-8 flex flex-col gap-3 sm:flex-row"
+                className="mt-8 flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row lg:flex-wrap"
               >
                 <ButtonLink
                   to="/journey"
@@ -113,7 +121,7 @@ export function HeroSection() {
                   to="/about"
                   variant="light"
                   size="lg"
-                  className="group border-white/45 bg-[#082c58]/55 text-white backdrop-blur-sm hover:bg-white/15"
+                  className="group border border-white/60 bg-transparent text-white backdrop-blur-sm hover:bg-white/15"
                 >
                   {t('hero.ctaProject')}
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />

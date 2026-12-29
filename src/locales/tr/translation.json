@@ -28,16 +28,17 @@
   },
   "hero": {
     "title": "Çanakkale Boğazı'ndan Napoli Körfezi'ne",
-    "subtitle": "Ulysses, Truva ve Partenope ile Yelken Açmak",
-    "description": "İki ülke. Dört dil. Tek bir Akdeniz yolculuğu. Türkiye ve İtalya'daki öğrencileri birbirine bağlayan mitleri, coğrafyayı, tarihi ve yaratıcılığı keşfedin.",
-    "ctaJourney": "Yolculuğumuzu Keşfedin",
-    "ctaProject": "Projeyi Tanıyın",
+    "subtitle": "Ulysses, Troya ve Partenope'nin izinde Akdeniz'e yelken aç!",
+    "description": "Türkiye ve İtalya'dan öğrenciler, Akdeniz'in mitlerini, tarihini ve kültürel mirasını ortak bir yolculukta keşfediyor. Araştırıyor, üretiyor ve dört dilde birbirimizden öğreniyoruz.",
+    "ctaJourney": "Yolculuğa Başla",
+    "ctaProject": "Projeyi Keşfet",
     "italy": "İtalya",
     "turkiye": "Türkiye",
     "languagesLabel": "Çalışma dilleri",
     "naples": "Napoli Körfezi",
     "troy": "Truva · Çanakkale",
     "sea": "Akdeniz",
+    "photoAlt": "Gün batımında Akdeniz: Türk bayraklı bir yelkenli, tarihi kıyılar ve sudan sıçrayan bir yunus",
     "illustrationAlt": "Ulysses'in gemisinin, Çanakkale Boğazı yakınındaki Truva surları ve tahta attan Vezüv Yanardağı'na ve Napoli Körfezi'ne uzanan noktalı bir rota boyunca Akdeniz'de yol aldığı illüstrasyon; körfezdeki deniz kabuğu Siren Partenope'yi hatırlatıyor."
   },
   "welcome": {

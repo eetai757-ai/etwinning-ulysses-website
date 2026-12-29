@@ -27,10 +27,10 @@
     "es": "Spagnolo"
   },
   "hero": {
-    "title": "Dai Dardanelli al Golfo di Napoli",
-    "subtitle": "In viaggio con Ulisse, Troia e Partenope",
-    "description": "Due paesi. Quattro lingue. Un unico viaggio nel Mediterraneo. Scopri i miti, la geografia, la storia e la creatività che uniscono gli studenti della Türkiye e dell'Italia.",
-    "ctaJourney": "Esplora il nostro viaggio",
+    "title": "Dallo Stretto dei Dardanelli al Golfo di Napoli",
+    "subtitle": "Salpiamo sulle tracce di Ulisse, Troia e Partenope!",
+    "description": "Gli studenti di Türkiye e Italia esplorano insieme i miti, la storia e il patrimonio culturale del Mediterraneo. Ricercano, creano e imparano gli uni dagli altri in quattro lingue.",
+    "ctaJourney": "Inizia il viaggio",
     "ctaProject": "Scopri il progetto",
     "italy": "Italia",
     "turkiye": "Türkiye",
@@ -38,6 +38,7 @@
     "naples": "Golfo di Napoli",
     "troy": "Troia · Dardanelli",
     "sea": "Mar Mediterraneo",
+    "photoAlt": "Il Mediterraneo al tramonto: un veliero con la bandiera turca, coste storiche e un delfino che salta",
     "illustrationAlt": "Illustrazione della nave di Ulisse che naviga lungo una rotta tratteggiata nel Mediterraneo, dalle mura di Troia e dal cavallo di legno vicino ai Dardanelli fino al Vesuvio e al Golfo di Napoli, dove una conchiglia ricorda la Sirena Partenope."
   },
   "welcome": {

@@ -27,17 +27,18 @@
     "es": "Español"
   },
   "hero": {
-    "title": "De los Dardanelos al Golfo de Nápoles",
-    "subtitle": "Navegando con Ulises, Troya y Parténope",
-    "description": "Dos países. Cuatro idiomas. Un viaje por el Mediterráneo. Descubre los mitos, la geografía, la historia y la creatividad que unen a estudiantes de Türkiye e Italia.",
-    "ctaJourney": "Explora nuestro viaje",
-    "ctaProject": "Descubre el proyecto",
+    "title": "Del estrecho de los Dardanelos al golfo de Nápoles",
+    "subtitle": "¡Navegamos tras las huellas de Ulises, Troya y Parténope!",
+    "description": "Estudiantes de Türkiye e Italia exploran juntos los mitos, la historia y el patrimonio cultural del Mediterráneo. Investigamos, creamos y aprendemos unos de otros en cuatro idiomas.",
+    "ctaJourney": "Iniciar el viaje",
+    "ctaProject": "Conoce el proyecto",
     "italy": "Italia",
     "turkiye": "Türkiye",
     "languagesLabel": "Idiomas de trabajo",
     "naples": "Golfo de Nápoles",
     "troy": "Troya · Dardanelos",
     "sea": "Mar Mediterráneo",
+    "photoAlt": "El Mediterráneo al atardecer: un velero con la bandera turca, costas históricas y un delfín saltando",
     "illustrationAlt": "Ilustración del barco de Ulises navegando por una ruta punteada a través del Mediterráneo, desde las murallas de Troya y el caballo de madera cerca de los Dardanelos hasta el Vesubio y el Golfo de Nápoles, donde una concha recuerda a la Sirena Parténope."
   },
   "welcome": {
