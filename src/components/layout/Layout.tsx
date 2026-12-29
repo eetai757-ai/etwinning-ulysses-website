@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Outlet, useLocation } from 'react-router'
 import { ChristmasFrame } from '../common/ChristmasFrame'
+import { VillageScene } from '../seasonal/Decor'
 import { Footer } from './Footer'
 import { Navbar } from './Navbar'
 
@@ -61,6 +62,7 @@ export function Layout() {
           </motion.div>
         </AnimatePresence>
       </main>
+      <VillageScene />
       <Footer />
     </div>
   )
