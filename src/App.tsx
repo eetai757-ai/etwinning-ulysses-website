@@ -1,6 +1,7 @@
 import { MotionConfig } from 'motion/react'
 import { lazy, Suspense } from 'react'
 import { HashRouter, Route, Routes } from 'react-router'
+import { Snowfall } from './components/seasonal/Snowfall'
 import { Layout } from './components/layout/Layout'
 import { AuthProvider } from './hooks/useAuth'
 import { ThemeProvider } from './hooks/useTheme'
@@ -28,6 +29,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <ThemeProvider>
+        <Snowfall />
         <AuthProvider>
           <HashRouter>
             <Suspense fallback={<div className="min-h-svh bg-ivory" />}>
