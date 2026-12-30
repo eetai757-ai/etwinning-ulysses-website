@@ -21,7 +21,43 @@ export function Gift({ box, ribbon, className }: { box: string; ribbon: string; 
 export function Stocking({ color='#b22222', className }: { color?: string; className?: string }) {
   return <svg aria-hidden viewBox="0 0 50 74" className={cn(quiet,className)}><path d="M25 0 V10" stroke="#d4af37" strokeWidth="2"/><path d="M12 18 H36 V46 C36 66 22 72 10 70 C0 68 0 54 12 50Z" fill={color}/><rect x="9" y="9" width="30" height="13" rx="6" fill="#fff"/><path d="M5 58 Q14 56 16 70" stroke="#d4af37" strokeWidth="3" fill="none"/></svg>
 }
-export function FairyLights() { return <div aria-hidden className={cn(quiet,'fairy-lights absolute inset-x-0 top-full h-5')}/> }
+export function FairyLights() {
+  const bulbs = [
+    [35, 22], [105, 31], [175, 37], [245, 39], [315, 36], [385, 29],
+    [455, 23], [525, 19], [595, 20], [665, 26], [735, 34], [805, 39],
+    [875, 38], [945, 32], [1015, 24], [1085, 19], [1155, 21], [1225, 28],
+    [1295, 36], [1365, 39], [1435, 34],
+  ] as const
+
+  return (
+    <div aria-hidden className={cn(quiet, 'absolute inset-x-0 top-full h-11 overflow-hidden')}>
+      <svg viewBox="0 0 1440 48" preserveAspectRatio="none" className="h-full w-full overflow-visible">
+        <defs>
+          <filter id="nav-led-glow" x="-250%" y="-250%" width="600%" height="600%">
+            <feGaussianBlur stdDeviation="3.2" result="blur" />
+            <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <linearGradient id="nav-led-wire" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#17452f" />
+            <stop offset="50%" stopColor="#43845a" />
+            <stop offset="100%" stopColor="#123a29" />
+          </linearGradient>
+        </defs>
+        <path d="M-10 14 C105 15 125 39 245 39 S385 14 525 19 S665 42 805 39 S945 14 1085 19 S1225 42 1450 34"
+          fill="none" stroke="url(#nav-led-wire)" strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M-10 13 C105 14 125 38 245 38 S385 13 525 18 S665 41 805 38 S945 13 1085 18 S1225 41 1450 33"
+          fill="none" stroke="#9dbb83" strokeOpacity=".55" strokeWidth=".65" />
+        {bulbs.map(([x, y], i) => (
+          <g key={x} className="nav-led-bulb" style={{ animationDelay: `${(i % 7) * -0.42}s` }}>
+            <path d={`M${x} ${y - 1} l0 5`} stroke="#d8c99a" strokeWidth="1.4" strokeLinecap="round" />
+            <ellipse cx={x} cy={y + 5} rx="4.1" ry="5.1" fill="var(--led-color, #f7d36a)" filter="url(#nav-led-glow)" />
+            <ellipse cx={x - 1} cy={y + 3.5} rx="1.2" ry="1.8" fill="#fff" opacity=".85" />
+          </g>
+        ))}
+      </svg>
+    </div>
+  )
+}
 export function VillageScene() {
   return <div aria-hidden className={cn(quiet,'relative mt-6 h-36 overflow-hidden sm:h-52')}>
     <svg viewBox="0 0 1440 90" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-16 w-full sm:h-24"><path d="M0 50 Q200 0 430 44 T900 38 T1440 30 V90 H0Z" fill="#bfe8ff" opacity=".8"/><path d="M0 66 Q260 34 560 66 T1100 60 T1440 64 V90 H0Z" fill="#fff"/></svg>
