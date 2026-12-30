@@ -198,7 +198,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         </div>
 
         {/* Layer 3: Stretching Vertical Rope */}
-        <div className="relative -top-[20px] mt-6 flex flex-col items-center">
+        <div className="relative -top-[25px] mt-6 flex flex-col items-center">
           <motion.div
             style={{ height: ropeHeight }}
             className="relative w-[3px] rounded-full bg-gradient-to-b from-[#9f7644] via-[#1e5b43] to-[#9f7644]"
