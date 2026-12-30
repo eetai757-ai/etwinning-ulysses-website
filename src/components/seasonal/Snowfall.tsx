@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useTheme } from '../../hooks/useTheme'
 import { createAccumulation } from './snowAccumulation'
+import { catchFlake } from './snowman'
 
 const started = Date.now()
 
@@ -164,7 +165,7 @@ export function Snowfall() {
         flake.x += (Math.sin(now / 7000) * 18 + Math.sin(now / 1400 + flake.phase) * 14) * dt
         flake.rotation += flake.spin * dt
         flake.x = (flake.x + w) % w
-        if (flake.y > h + flake.size || snow.collide(flake.x, fromY, flake.y, flake.size)) {
+        if (flake.y > h + flake.size || snow.collide(flake.x, fromY, flake.y, flake.size) || catchFlake(flake.x, fromY, flake.y)) {
           flake.y = -flake.size
           flake.x = Math.random() * w
         }

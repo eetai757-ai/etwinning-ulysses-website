@@ -1,4 +1,5 @@
 import { cn } from '../../lib/cn'
+import { Snowman } from './Snowman'
 const quiet = 'pointer-events-none select-none'
 export function Tree({ className }: { className?: string }) {
   return <svg aria-hidden viewBox="0 0 120 170" className={cn(quiet,'drop-shadow-[0_8px_10px_rgba(7,26,51,0.3)]',className)}>
@@ -67,6 +68,7 @@ export function VillageScene() {
     <svg viewBox="0 0 1440 90" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-16 w-full sm:h-24"><path d="M0 50 Q200 0 430 44 T900 38 T1440 30 V90 H0Z" fill="#bfe8ff" opacity=".8"/><path d="M0 66 Q260 34 560 66 T1100 60 T1440 64 V90 H0Z" fill="#fff"/></svg>
     <div className="absolute bottom-3 left-[3%] flex items-end"><Tree className="h-32 sm:h-48"/><Gift box="#b22222" ribbon="#d4af37" className="-ml-5 w-10 sm:w-16"/><Gift box="#0b3d2e" ribbon="#fff" className="-ml-1 w-7 sm:w-11"/></div>
     <div className="absolute right-[3%] bottom-3 flex items-end"><Gift box="#d4af37" ribbon="#0b3d2e" className="w-7 sm:w-11"/><Tree className="h-28 sm:h-40"/><Tree className="-ml-6 h-20 sm:h-28"/></div>
+    <Snowman />
   </div>
 }
 export function FestiveDivider() {
