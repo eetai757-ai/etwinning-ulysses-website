@@ -1,37 +1,164 @@
 import { useEffect, useRef } from 'react'
 import { useTheme } from '../../hooks/useTheme'
+
 const started = Date.now()
+
+type Snowflake = {
+  x: number
+  y: number
+  size: number
+  speed: number
+  phase: number
+  alpha: number
+  rotation: number
+  spin: number
+  branchScale: number
+}
+
+/** Draw a small six-fold ice crystal with delicate, backward-facing side branches. */
+function drawSnowflake(ctx: CanvasRenderingContext2D, flake: Snowflake) {
+  const armLength = flake.size * 0.58
+  const branchScale = flake.branchScale
+
+  ctx.save()
+  ctx.translate(flake.x, flake.y)
+  ctx.rotate(flake.rotation)
+  ctx.lineCap = 'round'
+  ctx.lineJoin = 'round'
+  ctx.lineWidth = Math.max(0.65, flake.size * 0.085)
+  ctx.beginPath()
+
+  // Natural snow crystals share a six-fold structure, while their small branches vary.
+  for (let arm = 0; arm < 6; arm++) {
+    const angle = (Math.PI * 2 * arm) / 6
+    const ux = Math.cos(angle)
+    const uy = Math.sin(angle)
+    const px = -uy
+    const py = ux
+
+    ctx.moveTo(0, 0)
+    ctx.lineTo(ux * armLength, uy * armLength)
+
+    for (const position of [0.48, 0.74]) {
+      const distance = armLength * position
+      const branchLength = armLength * (position === 0.48 ? 0.3 : 0.21) * branchScale
+      const bx = ux * distance
+      const by = uy * distance
+      const back = branchLength * 0.68
+      const side = branchLength * 0.72
+
+      ctx.moveTo(bx, by)
+      ctx.lineTo(bx - ux * back + px * side, by - uy * back + py * side)
+      ctx.moveTo(bx, by)
+      ctx.lineTo(bx - ux * back - px * side, by - uy * back - py * side)
+    }
+  }
+
+  ctx.stroke()
+  ctx.restore()
+}
+
 export function Snowfall() {
   const ref = useRef<HTMLCanvasElement>(null)
   const { isDark } = useTheme()
+
   useEffect(() => {
-    const root=document.documentElement
-    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)')
-    const update=()=>root.style.setProperty('--snow-depth',(reduced.matches?1:0.3+0.7*Math.min(1,(Date.now()-started)/120000)).toFixed(2))
-    update(); const timer=window.setInterval(update,3000)
-    return ()=>window.clearInterval(timer)
-  },[])
-  useEffect(()=>{
-    const canvas=ref.current,ctx=canvas?.getContext('2d')
-    if(!canvas||!ctx)return
-    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)')
-    let w=0,h=0,raf=0,last=0
-    const flakes:Array<{x:number;y:number;size:number;speed:number;phase:number;alpha:number}>=[]
-    const resize=()=>{
-      const dpr=Math.min(window.devicePixelRatio||1,1.5);w=window.innerWidth;h=window.innerHeight
-      canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)
-      flakes.length=0
-      const count=w<640?45:Math.min(150,Math.round(w/10))
-      for(let i=0;i<count;i++)flakes.push({x:Math.random()*w,y:Math.random()*h,size:3+Math.random()*7,speed:20+Math.random()*35,phase:Math.random()*6.28,alpha:.35+Math.random()*.5})
+    const root = document.documentElement
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const update = () =>
+      root.style.setProperty(
+        '--snow-depth',
+        (reduced.matches ? 1 : 0.3 + 0.7 * Math.min(1, (Date.now() - started) / 120000)).toFixed(2),
+      )
+
+    update()
+    const timer = window.setInterval(update, 3000)
+    return () => window.clearInterval(timer)
+  }, [])
+
+  useEffect(() => {
+    const canvas = ref.current
+    const ctx = canvas?.getContext('2d')
+    if (!canvas || !ctx) return
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
+    let w = 0
+    let h = 0
+    let raf = 0
+    let last = 0
+    const flakes: Snowflake[] = []
+
+    const resize = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
+      w = window.innerWidth
+      h = window.innerHeight
+      canvas.width = w * dpr
+      canvas.height = h * dpr
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+      flakes.length = 0
+
+      // Keep the existing particle count, size range and fall-speed range unchanged.
+      const count = w < 640 ? 45 : Math.min(150, Math.round(w / 10))
+      for (let i = 0; i < count; i++) {
+        flakes.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          size: 3 + Math.random() * 7,
+          speed: 20 + Math.random() * 35,
+          phase: Math.random() * 6.28,
+          alpha: 0.35 + Math.random() * 0.5,
+          rotation: Math.random() * 6.28,
+          spin: (Math.random() - 0.5) * 0.22,
+          branchScale: 0.82 + Math.random() * 0.36,
+        })
+      }
     }
-    const draw=(now:number)=>{
-      const dt=Math.min((now-last)/1000,.05);last=now;ctx.clearRect(0,0,w,h)
-      for(const f of flakes){f.y+=f.speed*dt;f.x+=(Math.sin(now/7000)*18+Math.sin(now/1400+f.phase)*14)*dt;if(f.y>h+f.size){f.y=-f.size;f.x=Math.random()*w}f.x=(f.x+w)%w;ctx.globalAlpha=f.alpha;ctx.fillStyle=isDark?'#fff':'#8fc4ea';ctx.beginPath();ctx.arc(f.x,f.y,f.size/2,0,Math.PI*2);ctx.fill()}
-      raf=requestAnimationFrame(draw)
+
+    const draw = (now: number) => {
+      const dt = Math.min((now - last) / 1000, 0.05)
+      last = now
+      ctx.clearRect(0, 0, w, h)
+      ctx.strokeStyle = isDark ? '#ffffff' : '#8fc4ea'
+
+      for (const flake of flakes) {
+        flake.y += flake.speed * dt
+        flake.x += (Math.sin(now / 7000) * 18 + Math.sin(now / 1400 + flake.phase) * 14) * dt
+        flake.rotation += flake.spin * dt
+
+        if (flake.y > h + flake.size) {
+          flake.y = -flake.size
+          flake.x = Math.random() * w
+        }
+
+        flake.x = (flake.x + w) % w
+        ctx.globalAlpha = flake.alpha
+        drawSnowflake(ctx, flake)
+      }
+
+      ctx.globalAlpha = 1
+      raf = requestAnimationFrame(draw)
     }
-    const start=()=>{cancelAnimationFrame(raf);ctx.clearRect(0,0,w,h);if(!reduced.matches){last=performance.now();raf=requestAnimationFrame(draw)}}
-    resize();start();window.addEventListener('resize',resize);reduced.addEventListener('change',start)
-    return ()=>{cancelAnimationFrame(raf);window.removeEventListener('resize',resize);reduced.removeEventListener('change',start)}
-  },[isDark])
-  return <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[65] h-full w-full"/>
+
+    const start = () => {
+      cancelAnimationFrame(raf)
+      ctx.clearRect(0, 0, w, h)
+      if (!reduced.matches) {
+        last = performance.now()
+        raf = requestAnimationFrame(draw)
+      }
+    }
+
+    resize()
+    start()
+    window.addEventListener('resize', resize)
+    reduced.addEventListener('change', start)
+
+    return () => {
+      cancelAnimationFrame(raf)
+      window.removeEventListener('resize', resize)
+      reduced.removeEventListener('change', start)
+    }
+  }, [isDark])
+
+  return <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[65] h-full w-full" />
 }
