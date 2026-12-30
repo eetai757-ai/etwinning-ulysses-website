@@ -221,7 +221,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         </div>
 
         {/* Layer 4: Interactive Santa Claus Pull Handle */}
-        <div className="-mt-1">
+        <div className="-mt-1 relative -top-[10px]">
           <button
             type="button"
             onPointerDown={handlePointerDown}
