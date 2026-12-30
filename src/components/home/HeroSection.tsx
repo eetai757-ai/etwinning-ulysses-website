@@ -30,7 +30,13 @@ export function HeroSection() {
               <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65, delay: 0.16, ease }} className="mt-4 font-display text-xl text-[#f7d893] italic drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] sm:text-2xl">{t('hero.subtitle')}</motion.p>
               <motion.p initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65, delay: 0.24, ease }} className="mt-5 max-w-lg text-base leading-relaxed text-white/90 drop-shadow-[0_1px_6px_rgba(0,0,0,0.45)] sm:text-[1.05rem]">{t('hero.description')}</motion.p>
             </div>
-            <motion.figure initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.12, ease }} className="relative mt-8 aspect-[10/7] w-full self-center overflow-hidden rounded-3xl shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 lg:-mr-6 lg:w-[calc(100%+1.5rem)]">
+            <motion.figure
+              data-snow-surface=""
+              initial={{ opacity: 0, scale: 0.97 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.12, ease }}
+              className="relative mt-8 aspect-[10/7] w-full self-center overflow-hidden rounded-3xl shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 lg:-mr-6 lg:w-[calc(100%+1.5rem)]"
+            >
               <JourneyMapArt className="absolute inset-0 h-full w-full" />
               <div aria-hidden className={cn('absolute inset-0 hidden bg-gradient-to-r to-transparent to-20% md:block', isDark ? 'from-[#061831]' : 'from-[#082c58]')} />
             </motion.figure>
