@@ -23,15 +23,15 @@ export function Stocking({ color='#b22222', className }: { color?: string; class
 }
 export function FairyLights() {
   const bulbs = [
-    [35, 22], [105, 31], [175, 37], [245, 39], [315, 36], [385, 29],
-    [455, 23], [525, 19], [595, 20], [665, 26], [735, 34], [805, 39],
-    [875, 38], [945, 32], [1015, 24], [1085, 19], [1155, 21], [1225, 28],
-    [1295, 36], [1365, 39], [1435, 34],
+    [35, 5], [105, 9], [175, 11], [245, 10], [315, 7], [385, 4],
+    [455, 3], [525, 5], [595, 8], [665, 11], [735, 10], [805, 7],
+    [875, 4], [945, 3], [1015, 5], [1085, 8], [1155, 11], [1225, 10],
+    [1295, 7], [1365, 4], [1435, 5],
   ] as const
 
   return (
-    <div aria-hidden className={cn(quiet, 'absolute inset-x-0 top-full h-11 overflow-hidden')}>
-      <svg viewBox="0 0 1440 48" preserveAspectRatio="none" className="h-full w-full overflow-visible">
+    <div aria-hidden className={cn(quiet, 'absolute inset-x-0 top-full -mt-2 h-8 overflow-hidden')}>
+      <svg viewBox="0 0 1440 32" preserveAspectRatio="none" className="h-full w-full overflow-visible">
         <defs>
           <filter id="nav-led-glow" x="-250%" y="-250%" width="600%" height="600%">
             <feGaussianBlur stdDeviation="3.2" result="blur" />
@@ -43,15 +43,19 @@ export function FairyLights() {
             <stop offset="100%" stopColor="#123a29" />
           </linearGradient>
         </defs>
-        <path d="M-10 14 C105 15 125 39 245 39 S385 14 525 19 S665 42 805 39 S945 14 1085 19 S1225 42 1450 34"
-          fill="none" stroke="url(#nav-led-wire)" strokeWidth="2.4" strokeLinecap="round" />
-        <path d="M-10 13 C105 14 125 38 245 38 S385 13 525 18 S665 41 805 38 S945 13 1085 18 S1225 41 1450 33"
-          fill="none" stroke="#9dbb83" strokeOpacity=".55" strokeWidth=".65" />
+        {/* The cable weaves over and under the navbar's bottom edge, as if wrapped around it. */}
+        <path d="M-10 4 C35 -3 65 13 105 7 S175 -2 245 8 S315 15 385 4 S455 -3 525 7 S595 15 665 8 S735 -2 805 6 S875 14 945 7 S1015 -2 1085 7 S1155 15 1225 8 S1295 -2 1365 6 S1410 9 1450 4"
+          fill="none" stroke="#0b2e20" strokeWidth="4" strokeLinecap="round" />
+        <path d="M-10 3 C35 -4 65 12 105 6 S175 -3 245 7 S315 14 385 3 S455 -4 525 6 S595 14 665 7 S735 -3 805 5 S875 13 945 6 S1015 -3 1085 6 S1155 14 1225 7 S1295 -3 1365 5 S1410 8 1450 3"
+          fill="none" stroke="url(#nav-led-wire)" strokeWidth="2.1" strokeLinecap="round" />
+        {/* Small wrap loops make the wire visibly coil around the straight header seam. */}
+        <path d="M0 0 C8 -3 15 14 23 10 S38 -4 46 1 M210 1 C218 -3 225 14 233 10 S248 -4 256 1 M420 0 C428 -3 435 14 443 10 S458 -4 466 1 M630 1 C638 -3 645 14 653 10 S668 -4 676 1 M840 0 C848 -3 855 14 863 10 S878 -4 886 1 M1050 1 C1058 -3 1065 14 1073 10 S1088 -4 1096 1 M1260 0 C1268 -3 1275 14 1283 10 S1298 -4 1306 1"
+          fill="none" stroke="#6d9b6e" strokeWidth="1.6" strokeLinecap="round" />
         {bulbs.map(([x, y], i) => (
           <g key={x} className="nav-led-bulb" style={{ animationDelay: `${(i % 7) * -0.42}s` }}>
-            <path d={`M${x} ${y - 1} l0 5`} stroke="#d8c99a" strokeWidth="1.4" strokeLinecap="round" />
-            <ellipse cx={x} cy={y + 5} rx="4.1" ry="5.1" fill="var(--led-color, #f7d36a)" filter="url(#nav-led-glow)" />
-            <ellipse cx={x - 1} cy={y + 3.5} rx="1.2" ry="1.8" fill="#fff" opacity=".85" />
+            <path d={`M${x} ${y} l0 7`} stroke="#d8c99a" strokeWidth="1.4" strokeLinecap="round" />
+            <ellipse cx={x} cy={y + 10} rx="4.1" ry="5.1" fill="var(--led-color, #f7d36a)" filter="url(#nav-led-glow)" />
+            <ellipse cx={x - 1} cy={y + 8.5} rx="1.2" ry="1.8" fill="#fff" opacity=".85" />
           </g>
         ))}
       </svg>
