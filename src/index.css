@@ -281,3 +281,18 @@ main :is(div, article, section, aside, a, ul).overflow-hidden:is(.shadow-soft, .
   radial-gradient(circle at 60px 13px,#ff8a80 0 2.5px,rgb(178 34 34 / .5) 3.5px,transparent 8px) 0 0 / 80px 20px repeat-x;
   animation: snowTwinkle 3.8s ease-in-out infinite;
 }
+
+/* Color-cycling bulbs on the Christmas LED string below the navbar. */
+@keyframes navLedColor {
+  0%, 100% { --led-color: #ff334f; }
+  20% { --led-color: #31e889; }
+  40% { --led-color: #36baff; }
+  60% { --led-color: #ffd45c; }
+  80% { --led-color: #d58aff; }
+}
+.nav-led-bulb {
+  animation: navLedColor 5.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-led-bulb { animation: none; --led-color: #ffcf68; }
+}
