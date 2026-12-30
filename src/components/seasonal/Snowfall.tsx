@@ -58,6 +58,15 @@ function drawSnowflake(ctx: CanvasRenderingContext2D, flake: Snowflake) {
   ctx.restore()
 }
 
+/** Fade the snowfall gently at the extreme edges without leaving empty side bands. */
+function edgeDensity(x: number, width: number) {
+  const distance = Math.min(x, width - x)
+  const fadeRange = Math.max(1, width * 0.18)
+  const t = Math.max(0, Math.min(1, distance / fadeRange))
+  const smooth = t * t * (3 - 2 * t)
+  return 0.58 + smooth * 0.42
+}
+
 export function Snowfall() {
   const ref = useRef<HTMLCanvasElement>(null)
   const { isDark } = useTheme()
@@ -65,11 +74,13 @@ export function Snowfall() {
   useEffect(() => {
     const root = document.documentElement
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const update = () =>
-      root.style.setProperty(
-        '--snow-depth',
-        (reduced.matches ? 1 : 0.3 + 0.7 * Math.min(1, (Date.now() - started) / 120000)).toFixed(2),
-      )
+    const update = () => {
+      const elapsed = Math.min(1, (Date.now() - started) / 150000)
+      // Snow settles gradually, with a gentle ease-in rather than appearing all at once.
+      const settled = 1 - Math.pow(1 - elapsed, 1.65)
+      const depth = reduced.matches ? 0.52 : 0.18 + settled * 0.82
+      root.style.setProperty('--snow-depth', depth.toFixed(3))
+    }
 
     update()
     const timer = window.setInterval(update, 3000)
@@ -97,11 +108,12 @@ export function Snowfall() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       flakes.length = 0
 
-      // Keep the existing particle count, size range and fall-speed range unchanged.
+      // Preserve the existing count, sizes and speed; spread flakes across the full width.
       const count = w < 640 ? 45 : Math.min(150, Math.round(w / 10))
       for (let i = 0; i < count; i++) {
         flakes.push({
-          x: Math.random() * w,
+          // Stratified starting positions prevent random gaps, especially near the sides.
+          x: ((i + Math.random()) / count) * w,
           y: Math.random() * h,
           size: 3 + Math.random() * 7,
           speed: 20 + Math.random() * 35,
@@ -122,6 +134,7 @@ export function Snowfall() {
 
       for (const flake of flakes) {
         flake.y += flake.speed * dt
+        // A restrained breeze and small individual flutter keep the crystals from falling mechanically.
         flake.x += (Math.sin(now / 7000) * 18 + Math.sin(now / 1400 + flake.phase) * 14) * dt
         flake.rotation += flake.spin * dt
 
@@ -131,7 +144,7 @@ export function Snowfall() {
         }
 
         flake.x = (flake.x + w) % w
-        ctx.globalAlpha = flake.alpha
+        ctx.globalAlpha = flake.alpha * edgeDensity(flake.x, w)
         drawSnowflake(ctx, flake)
       }
 
