@@ -81,6 +81,7 @@ export function WelcomeSection() {
                     className="w-full text-left"
                   >
                     <Card
+                      data-snow-surface
                       interactive
                       className={cn(
                         `${cardTints[i]} card-3d group relative flex min-h-[11.5rem] flex-col justify-between overflow-hidden border-2 p-5 transition-all sm:p-6`,
