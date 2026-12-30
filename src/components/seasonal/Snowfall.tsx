@@ -30,7 +30,6 @@ function drawSnowflake(ctx: CanvasRenderingContext2D, flake: Snowflake) {
   ctx.lineWidth = Math.max(0.65, flake.size * 0.085)
   ctx.beginPath()
 
-  // Natural snow crystals share a six-fold structure, while their small branches vary.
   for (let arm = 0; arm < 6; arm++) {
     const angle = (Math.PI * 2 * arm) / 6
     const ux = Math.cos(angle)
@@ -85,7 +84,6 @@ export function Snowfall() {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
     const update = () => {
       const elapsed = Math.min(1, (Date.now() - started) / 150000)
-      // Snow settles gradually, with a gentle ease-in rather than appearing all at once.
       const settled = 1 - Math.pow(1 - elapsed, 1.65)
       const depth = reduced.matches ? 0.52 : 0.18 + settled * 0.82
       root.style.setProperty('--snow-depth', depth.toFixed(3))
@@ -102,8 +100,8 @@ export function Snowfall() {
     if (!canvas || !ctx) return
 
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
-    let w = 0
-    let h = 0
+    let width = 0
+    let height = 0
     let raf = 0
     let last = 0
     const flakes: Snowflake[] = []
@@ -115,20 +113,19 @@ export function Snowfall() {
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
-      w = window.innerWidth
-      h = window.innerHeight
-      canvas.width = w * dpr
-      canvas.height = h * dpr
+      width = window.innerWidth
+      height = window.innerHeight
+      canvas.width = width * dpr
+      canvas.height = height * dpr
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       flakes.length = 0
 
-      // Preserve the existing count, sizes and speed; spread flakes across the full width.
-      const count = w < 640 ? 45 : Math.min(150, Math.round(w / 10))
+      // Scale particle count with screen area so snowfall remains visible on phones and desktops.
+      const count = Math.max(72, Math.min(240, Math.round((width * height) / 4500)))
       for (let i = 0; i < count; i++) {
         flakes.push({
-          // Stratified starting positions prevent random gaps, especially near the sides.
-          x: ((i + Math.random()) / count) * w,
-          y: Math.random() * h,
+          x: ((i + Math.random()) / count) * width,
+          y: Math.random() * height,
           size: 3 + Math.random() * 7,
           speed: 20 + Math.random() * 35,
           phase: Math.random() * 6.28,
@@ -157,21 +154,30 @@ export function Snowfall() {
         lastSync = now
         snow.sync()
       }
-      ctx.clearRect(0, 0, w, h)
+
+      ctx.clearRect(0, 0, width, height)
       ctx.strokeStyle = darkRef.current ? '#ffffff' : '#8fc4ea'
+
       for (const flake of flakes) {
         const fromY = flake.y
         flake.y += flake.speed * dt
         flake.x += (Math.sin(now / 7000) * 18 + Math.sin(now / 1400 + flake.phase) * 14) * dt
         flake.rotation += flake.spin * dt
-        flake.x = (flake.x + w) % w
-        if (flake.y > h + flake.size || snow.collide(flake.x, fromY, flake.y, flake.size) || catchFlake(flake.x, fromY, flake.y)) {
+        flake.x = (flake.x + width) % width
+
+        if (
+          flake.y > height + flake.size ||
+          snow.collide(flake.x, fromY, flake.y, flake.size) ||
+          catchFlake(flake.x, fromY, flake.y, flake.size)
+        ) {
           flake.y = -flake.size
-          flake.x = Math.random() * w
+          flake.x = Math.random() * width
         }
-        ctx.globalAlpha = flake.alpha * edgeDensity(flake.x, w)
+
+        ctx.globalAlpha = flake.alpha * edgeDensity(flake.x, width)
         drawSnowflake(ctx, flake)
       }
+
       ctx.globalAlpha = 1
       snow.drizzle(dt)
       if (now - lastPaint > 150) {
@@ -183,14 +189,16 @@ export function Snowfall() {
 
     const start = () => {
       cancelAnimationFrame(raf)
-      ctx.clearRect(0, 0, w, h)
+      ctx.clearRect(0, 0, width, height)
       if (document.hidden) return
-      if (reduced.matches) sync()
-      else {
+      if (reduced.matches) {
+        sync()
+      } else {
         last = performance.now()
         raf = requestAnimationFrame(draw)
       }
     }
+
     const onResize = () => {
       resize()
       sync()
@@ -205,6 +213,7 @@ export function Snowfall() {
     resize()
     start()
     sync()
+
     const sizes = new ResizeObserver(sync)
     sizes.observe(document.body)
     const dom = new MutationObserver((records) => {
