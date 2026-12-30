@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useTheme } from '../../hooks/useTheme'
+import { createAccumulation } from './snowAccumulation'
 
 const started = Date.now()
 
@@ -70,6 +71,13 @@ function edgeDensity(x: number, width: number) {
 export function Snowfall() {
   const ref = useRef<HTMLCanvasElement>(null)
   const { isDark } = useTheme()
+  const darkRef = useRef(isDark)
+  const repaint = useRef<() => void>(() => {})
+
+  useEffect(() => {
+    darkRef.current = isDark
+    repaint.current()
+  }, [isDark])
 
   useEffect(() => {
     const root = document.documentElement
@@ -98,6 +106,11 @@ export function Snowfall() {
     let raf = 0
     let last = 0
     const flakes: Snowflake[] = []
+    const snow = createAccumulation()
+    let syncRaf = 0
+    let lastSync = 0
+    let lastPaint = 0
+    let hotUntil = 0
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
@@ -126,52 +139,95 @@ export function Snowfall() {
       }
     }
 
+    const sync = () => {
+      cancelAnimationFrame(syncRaf)
+      syncRaf = requestAnimationFrame(() => {
+        snow.sync()
+        if (reduced.matches) snow.prefill()
+        snow.paint(darkRef.current)
+      })
+    }
+    repaint.current = () => snow.paint(darkRef.current, true)
+
     const draw = (now: number) => {
       const dt = Math.min((now - last) / 1000, 0.05)
       last = now
+      if (now < hotUntil || now - lastSync > 400) {
+        lastSync = now
+        snow.sync()
+      }
       ctx.clearRect(0, 0, w, h)
-      ctx.strokeStyle = isDark ? '#ffffff' : '#8fc4ea'
-
+      ctx.strokeStyle = darkRef.current ? '#ffffff' : '#8fc4ea'
       for (const flake of flakes) {
+        const fromY = flake.y
         flake.y += flake.speed * dt
-        // A restrained breeze and small individual flutter keep the crystals from falling mechanically.
         flake.x += (Math.sin(now / 7000) * 18 + Math.sin(now / 1400 + flake.phase) * 14) * dt
         flake.rotation += flake.spin * dt
-
-        if (flake.y > h + flake.size) {
+        flake.x = (flake.x + w) % w
+        if (flake.y > h + flake.size || snow.collide(flake.x, fromY, flake.y, flake.size)) {
           flake.y = -flake.size
           flake.x = Math.random() * w
         }
-
-        flake.x = (flake.x + w) % w
         ctx.globalAlpha = flake.alpha * edgeDensity(flake.x, w)
         drawSnowflake(ctx, flake)
       }
-
       ctx.globalAlpha = 1
+      snow.drizzle(dt)
+      if (now - lastPaint > 150) {
+        lastPaint = now
+        snow.paint(darkRef.current)
+      }
       raf = requestAnimationFrame(draw)
     }
 
     const start = () => {
       cancelAnimationFrame(raf)
       ctx.clearRect(0, 0, w, h)
-      if (!reduced.matches) {
+      if (document.hidden) return
+      if (reduced.matches) sync()
+      else {
         last = performance.now()
         raf = requestAnimationFrame(draw)
       }
     }
+    const onResize = () => {
+      resize()
+      sync()
+    }
+    const heat = (event: Event) => {
+      const target = event.target as Element | null
+      if (!target?.closest?.('[data-snow-surface], button')) return
+      hotUntil = performance.now() + 600
+      if (reduced.matches) sync()
+    }
 
     resize()
     start()
-    window.addEventListener('resize', resize)
+    sync()
+    const sizes = new ResizeObserver(sync)
+    sizes.observe(document.body)
+    const dom = new MutationObserver((records) => {
+      if (records.some((record) => !(record.target as Element).closest?.('[aria-hidden="true"]'))) sync()
+    })
+    dom.observe(document.getElementById('root') ?? document.body, { childList: true, subtree: true })
+    const hotEvents = ['pointerover', 'pointerout', 'click', 'transitionend'] as const
+    hotEvents.forEach((event) => document.addEventListener(event, heat, { passive: true }))
+    window.addEventListener('resize', onResize)
     reduced.addEventListener('change', start)
+    document.addEventListener('visibilitychange', start)
 
     return () => {
       cancelAnimationFrame(raf)
-      window.removeEventListener('resize', resize)
+      cancelAnimationFrame(syncRaf)
+      sizes.disconnect()
+      dom.disconnect()
+      hotEvents.forEach((event) => document.removeEventListener(event, heat))
+      window.removeEventListener('resize', onResize)
       reduced.removeEventListener('change', start)
+      document.removeEventListener('visibilitychange', start)
+      snow.destroy()
     }
-  }, [isDark])
+  }, [])
 
   return <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[65] h-full w-full" />
 }
