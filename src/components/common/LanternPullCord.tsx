@@ -139,7 +139,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         'pointer-events-none select-none',
         compact
           ? 'relative flex flex-col items-center'
-          : 'fixed top-28 right-2 z-[70] flex flex-col items-center md:top-28 md:right-4 lg:top-28 lg:right-6',
+          : 'fixed top-[-60px] right-2 z-[70] flex flex-col items-center md:top-[-60px] md:right-4 lg:top-[-60px] lg:right-6',
       )}
     >
       {/* Layer 0: Whole hanging assembly with pendulum origin at top edge */}
