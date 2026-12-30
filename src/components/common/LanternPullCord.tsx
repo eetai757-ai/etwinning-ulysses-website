@@ -6,7 +6,7 @@ import { cn } from '../../lib/cn'
 
 const PULL_THRESHOLD = 42
 const MAX_PULL = 84
-const ROPE_REST = 12
+const ROPE_REST = 42
 const ROPE_STRETCH = 38
 
 const SPARKLES = [
@@ -139,7 +139,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
         'pointer-events-none select-none',
         compact
           ? 'relative flex flex-col items-center'
-          : 'fixed top-0 right-2 z-[70] flex flex-col items-center md:right-4 lg:right-6',
+          : 'fixed top-28 right-2 z-[70] flex flex-col items-center md:top-28 md:right-4 lg:top-28 lg:right-6',
       )}
     >
       {/* Layer 0: Whole hanging assembly with pendulum origin at top edge */}
