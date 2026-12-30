@@ -261,52 +261,7 @@
 .animate-twinkle { animation: snowTwinkle 3.8s ease-in-out infinite; }
 
 
-/* ---------- Winter: settled snow and fairy lights ---------- */
-:root { --snow-depth: 0.18; }
-
-@layer components {
-  .snow-edge,
-  main :is(div, article, section, aside, a, ul):is(.shadow-soft, .shadow-lift):not(.rounded-full) {
-    position: relative;
-  }
-}
-
-/* A soft, uneven snow cap sits on horizontal top edges instead of reading as a straight blue rule. */
-.snow-edge::after,
-main :is(div, article, section, aside, a, ul):is(.shadow-soft, .shadow-lift):not(.rounded-full)::after {
-  content: "";
-  position: absolute;
-  z-index: 20;
-  top: -7px;
-  left: 0.5rem;
-  right: 0.5rem;
-  height: 25px;
-  pointer-events: none;
-  background:
-    linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0) 72%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='28' viewBox='0 0 420 28'%3E%3Cpath d='M0 13 C9 9 15 7 25 9 C35 3 46 5 55 9 C67 4 78 6 88 10 C100 5 110 4 120 9 C132 3 144 5 152 10 C164 5 174 7 184 11 C196 5 207 5 217 10 C229 6 240 7 250 12 C262 6 273 8 283 11 C295 7 306 7 316 12 C329 7 340 9 350 13 C362 8 374 10 384 14 C397 9 409 11 420 14 L420 22 C401 24 384 21 365 23 C345 25 329 22 309 24 C289 26 271 22 251 24 C231 26 213 22 193 24 C174 26 154 22 135 24 C115 26 96 22 77 24 C57 26 38 22 19 24 L0 22 Z' fill='%23d8e7f2' opacity='.8'/%3E%3Cpath d='M0 10 C9 6 15 5 25 7 C35 1 46 3 55 7 C67 2 78 4 88 8 C100 3 110 2 120 7 C132 1 144 3 152 8 C164 3 174 5 184 9 C196 3 207 3 217 8 C229 4 240 5 250 10 C262 4 273 6 283 9 C295 5 306 5 316 10 C329 5 340 7 350 11 C362 6 374 8 384 12 C397 7 409 9 420 12 L420 19 C400 21 383 18 364 20 C344 22 328 19 308 21 C288 23 270 19 250 21 C230 23 212 19 192 21 C173 23 153 19 134 21 C114 23 95 19 76 21 C56 23 37 19 18 21 L0 19 Z' fill='%23f7fbff' stroke='%23ffffff' stroke-width='1.1'/%3E%3Cpath d='M8 12 C35 7 42 11 62 10 M146 11 C168 7 180 12 198 11 M285 12 C307 8 320 12 338 11' fill='none' stroke='%23ffffff' stroke-width='1.4' stroke-linecap='round' opacity='.9'/%3E%3C/svg%3E")
-      repeat-x 0 0 / 420px 25px;
-  opacity: 0.97;
-  filter: drop-shadow(0 2px 2px rgba(5, 20, 38, 0.2));
-  transform: scaleY(var(--snow-depth));
-  transform-origin: 50% 0;
-  transition: transform 4s ease-out, opacity 2s ease-out;
-}
-
-/* Cards with clipped contents keep the snow cap just inside their top edge. */
-main :is(div, article, section, aside, a, ul).overflow-hidden:is(.shadow-soft, .shadow-lift):not(.rounded-full)::after {
-  top: 0;
-  left: 0;
-  right: 0;
-  transform-origin: top center;
-}
-
-/* Explicit snow-edge elements can receive a full-width cap. */
-.snow-edge::after {
-  left: 0;
-  right: 0;
-}
-
+/* ---------- Winter: fairy lights (kar birikimi: seasonal/snowAccumulation.ts) ---------- */
 .fairy-lights {
   background: radial-gradient(circle at 20px 11px,#fff6d0 0 2.5px,rgb(255 198 92 / .55) 3.5px,transparent 8px) 0 0 / 80px 20px repeat-x,
   radial-gradient(circle at 60px 13px,#ff8a80 0 2.5px,rgb(178 34 34 / .5) 3.5px,transparent 8px) 0 0 / 80px 20px repeat-x;
