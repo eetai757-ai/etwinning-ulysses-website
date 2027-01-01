@@ -148,7 +148,10 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
 
   // Screen readers activate with a synthetic click (detail 0) and no pointer or key events.
   const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
-    if (e.detail === 0 && !keyHeld.current && pointerId.current === null) toggleTheme()
+    if (e.detail === 0 && !keyHeld.current && pointerId.current === null) {
+      dismissPullHint()
+      toggleTheme()
+    }
   }
 
   const ropeLabel = isLight ? t('theme.switchToDark') : t('theme.switchToLight')
