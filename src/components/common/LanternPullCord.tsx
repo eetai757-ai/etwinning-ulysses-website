@@ -44,6 +44,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
   const startY = useRef(0)
   const [pulling, setPulling] = useState(false)
   const [lanternLit, setLanternLit] = useState(false)
+  const [showPullHint, setShowPullHint] = useState(false)
 
   // Santa art differs per theme; load both so the swap mid-drag doesn't flicker.
   useEffect(() => {
@@ -51,6 +52,26 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
       new Image().src = `${import.meta.env.BASE_URL}assets/${name}`
     }
   }, [])
+
+  // Show the small pull hint once per browser, without affecting the theme preference.
+  useEffect(() => {
+    try {
+      if (localStorage.getItem('etwinning-pull-hint-seen') === '1') return
+    } catch {
+      // If storage is unavailable, still show the hint for this visit.
+    }
+    const timer = window.setTimeout(() => setShowPullHint(true), 1100)
+    return () => window.clearTimeout(timer)
+  }, [])
+
+  const dismissPullHint = () => {
+    setShowPullHint(false)
+    try {
+      localStorage.setItem('etwinning-pull-hint-seen', '1')
+    } catch {
+      // The hint will simply be eligible to appear on a later visit.
+    }
+  }
 
   const triggerSpringSwing = (direction = 1) => {
     if (prefersReducedMotion) return
@@ -64,6 +85,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
     setLanternLit(true)
     if (toggled.current) return
     toggled.current = true
+    dismissPullHint()
     toggleTheme()
   }
 
@@ -142,6 +164,30 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
           : 'fixed top-[80px] right-2 z-[70] flex flex-col items-center md:top-[80px] md:right-4 lg:top-[80px] lg:right-6',
       )}
     >
+      {showPullHint && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="pointer-events-auto absolute top-[112px] right-[38px] z-[80] w-[min(232px,calc(100vw-88px))] animate-[hint-pop_420ms_cubic-bezier(0.22,1,0.36,1)]"
+        >
+          <div className="relative rounded-2xl border border-amber-200/70 bg-[#071a34]/95 px-3.5 py-3 pr-8 text-center shadow-[0_8px_28px_rgba(0,0,0,0.35),0_0_18px_rgba(245,190,82,0.16)] backdrop-blur-md">
+            <span aria-hidden className="absolute -top-1.5 right-5 size-3 rotate-45 border-t border-l border-amber-200/70 bg-[#071a34]" />
+            <p className="text-[12px] font-semibold leading-snug tracking-wide text-white sm:text-[13px]">
+              {t(isLight ? 'theme.pullHintDark' : 'theme.pullHintLight')}
+            </p>
+            <span aria-hidden className="mt-1 block text-[11px] font-bold text-amber-300">↓</span>
+            <button
+              type="button"
+              onClick={dismissPullHint}
+              aria-label={t('admin.common.close')}
+              className="absolute top-1.5 right-1.5 flex size-6 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-amber-300"
+            >
+              <span aria-hidden>×</span>
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Layer 0: Whole hanging assembly with pendulum origin at top edge */}
       <motion.div
         animate={swingControls}
