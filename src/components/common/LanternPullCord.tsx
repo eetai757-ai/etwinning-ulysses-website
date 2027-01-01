@@ -165,10 +165,13 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
       )}
     >
       {showPullHint && (
-        <div
+        <motion.div
           role="status"
           aria-live="polite"
-          className="pointer-events-auto absolute top-[112px] right-[38px] z-[80] w-[min(232px,calc(100vw-88px))] animate-[hint-pop_420ms_cubic-bezier(0.22,1,0.36,1)]"
+          initial={{ opacity: 0, y: 8, scale: 0.96 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.38, ease: [0.22, 1, 0.36, 1] }}
+          className="pointer-events-auto absolute top-[112px] right-[38px] z-[80] w-[min(232px,calc(100vw-88px))]"
         >
           <div className="relative rounded-2xl border border-amber-200/70 bg-[#071a34]/95 px-3.5 py-3 pr-8 text-center shadow-[0_8px_28px_rgba(0,0,0,0.35),0_0_18px_rgba(245,190,82,0.16)] backdrop-blur-md">
             <span aria-hidden className="absolute -top-1.5 right-5 size-3 rotate-45 border-t border-l border-amber-200/70 bg-[#071a34]" />
@@ -185,7 +188,7 @@ export function LanternPullCord({ compact = false }: { compact?: boolean }) {
               <span aria-hidden>×</span>
             </button>
           </div>
-        </div>
+        </motion.div>
       )}
 
       {/* Layer 0: Whole hanging assembly with pendulum origin at top edge */}
